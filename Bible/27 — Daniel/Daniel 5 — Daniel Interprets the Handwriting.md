@@ -1,0 +1,17 @@
+---
+id: "Daniel Interprets the Handwriting"
+type: passage
+book: "[[Daniel]]"
+translation: ESV
+aliases:
+  - "Daniel 5:13-31"
+  - "Daniel Interprets the Handwriting"
+  - "Daniel 5:13-31 (Daniel Interprets the Handwriting)"
+status: draft
+---
+#### Daniel Interprets the Handwriting
+<sup>13</sup> Then Daniel was brought in before the king. The king answered and said to Daniel, “You are that Daniel, one of the exiles of Judah, whom the king my father brought from Judah. <sup>14</sup> I have heard of you that the spirit of the gods is in you, and that light and understanding and excellent wisdom are found in you. <sup>15</sup> Now the wise men, the enchanters, have been brought in before me to read this writing and make known to me its interpretation, but they could not show the interpretation of the matter. <sup>16</sup> But I have heard that you can give interpretations and solve problems. Now if you can read the writing and make known to me its interpretation, you shall be clothed with purple and have a chain of gold around your neck and shall be the third ruler in the kingdom.” 
+<sup>17</sup> Then Daniel answered and said before the king, “Let your gifts be for yourself, and give your rewards to another. Nevertheless, I will read the writing to the king and make known to him the interpretation. <sup>18</sup> O king, the Most High God gave Nebuchadnezzar your father kingship and greatness and glory and majesty. <sup>19</sup> And because of the greatness that he gave him, all peoples, nations, and languages trembled and feared before him. Whom he would, he killed, and whom he would, he kept alive; whom he would, he raised up, and whom he would, he humbled. <sup>20</sup> But when his heart was lifted up and his spirit was hardened so that he dealt proudly, he was brought down from his kingly throne, and his glory was taken from him. <sup>21</sup> He was driven from among the children of mankind, and his mind was made like that of a beast, and his dwelling was with the wild donkeys. He was fed grass like an ox, and his body was wet with the dew of heaven, until he knew that the Most High God rules the kingdom of mankind and sets over it whom he will. <sup>22</sup> And you his son, Belshazzar, have not humbled your heart, though you knew all this, <sup>23</sup> but you have lifted up yourself against the Lord of heaven. And the vessels of his house have been brought in before you, and you and your lords, your wives, and your concubines have drunk wine from them. And you have praised the gods of silver and gold, of bronze, iron, wood, and stone, which do not see or hear or know, but the God in whose hand is your breath, and whose are all your ways, you have not honored. 
+<sup>24</sup> “Then from his presence the hand was sent, and this writing was inscribed. <sup>25</sup> And this is the writing that was inscribed: MENE, MENE, TEKEL, and PARSIN. <sup>26</sup> This is the interpretation of the matter: MENE, God has numbered the days of your kingdom and brought it to an end; <sup>27</sup> TEKEL, you have been weighed in the balances and found wanting; <sup>28</sup> PERES, your kingdom is divided and given to the Medes and Persians.” 
+<sup>29</sup> Then Belshazzar gave the command, and Daniel was clothed with purple, a chain of gold was put around his neck, and a proclamation was made about him, that he should be the third ruler in the kingdom. 
+<sup>30</sup> That very night Belshazzar the Chaldean king was killed. <sup>31</sup>  And Darius the Mede received the kingdom, being about sixty-two years old.

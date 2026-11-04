@@ -1,6 +1,6 @@
 # Vault Guide
 
-Last updated: November 3, 2026.
+Last updated: November 4, 2026.
 
 This is the working reference for continuing development of Biblical Theology & Apologetics. Read it before proposing or applying vault changes. The owner's current instructions take precedence over older plans, generated tools, templates, and audit recommendations.
 
@@ -17,12 +17,12 @@ This is the working reference for continuing development of Biblical Theology & 
 
 | Collection | Directories, including root | Markdown files | Current intended contents |
 |---|---:|---:|---|
-| Ontology | 160 | 858 | Blank properties block only |
-| Lexicon | 38 | 236 | Blank properties block only |
-| Other Literature | 151 | 355 | Blank properties block only |
-| **Total** | **349** | **1,449** | **1,449 properties-only scaffolds** |
+| Ontology | 151 | 1370 | Properties-only notes; populate only as requested |
+| Lexicon | 36 | 139 | Properties-only notes; populate only as requested |
+| Other Literature | 118 | 210 | Properties-only notes; populate only as requested |
+| **Total** | **305** | **1719** | **Properties-only notes** |
 
-All 1,449 files were checked during the properties update. Nine remaining assistant-authored research bodies were removed; the owner had already cleared Divine Council. No user-authored research body was found in those three collections during that update. This records a point-in-time result; preserve any content the owner adds later rather than assuming it can be cleared again.
+Verified November 4, 2026, within these three collections only, after the Deuteronomy indexing pass. Earlier counts below are historical. Preserve subsequent owner additions.
 
 The standard block is YAML frontmatter, displayed by Obsidian as Properties:
 
@@ -79,7 +79,7 @@ The properties remain blank by default. The following describes future choices, 
 
 | Property | Meaning when the owner chooses to use it |
 |---|---|
-| id | Unique, stable local record identifier; retain it through renames/moves |
+| id | Graph display title when populated; use readable punctuation here while keeping filenames Windows-safe |
 | type | Kind of record, such as subject, lexical-entry, ancient-work, textual-witness, source, passage-study, or lesson |
 | aliases | Confirmed alternative names for the same scoped subject or work |
 | status | Research progress, such as draft, in-progress, or reviewed; never proof of truth |
@@ -188,3 +188,125 @@ External diagnostic files belong outside the active vault unless the owner reque
 - Finish with the concrete changes, verified scope, and any material limitation. Update this guide when the owner changes the workflow or the architecture.
 
 The practical goal is a stable, expandable research environment whose notes the owner develops through study. Counts, properties, folders, and graph density are organizational aids, not completed scholarship.
+
+## Genesis explicit-name indexing — November 4, 2026
+
+The owner expressly authorized finding Genesis proper nouns on ESV.org, creating missing Markdown notes, and populating standard properties only. This is an exception to blank metadata, not permission to write research bodies or extend the pass to another book. No local Bible folder was accessed for this pass.
+
+All 50 chapters (1,533 verses) were retrieved from ESV.org. The pass created 465 notes and populated 22 existing notes, covering 487 named records and 2,659 explicit name–verse associations. These records include people, places, peoples, divine titles, and explicitly named features/designations; the number is not a count of distinct people. One canonical home is used per scoped record. Other names elsewhere in Scripture have not been exhaustively resolved.
+
+Populated fields are `id` (readable graph title), `type: subject`, confirmed `aliases`, `status: references-indexed`, descriptive `kind`, and plain-text `passages`. This status means references were indexed, not that research is complete. No biographies, doctrinal conclusions, or research sections were added. Existing values and bodies were preserved. Future records remain blank unless population is requested.
+
+Primary source: https://www.esv.org/Genesis+1/ through chapter 50. A reference requires a literal name form in that verse, not a pronoun, implied appearance, or later identification. Explicit renamings share a record; different people with the same name use qualified filenames and display IDs. Pharaoh is a royal-title record, not an inferred single individual. Spirit of God is indexed as that explicit designation, without equating it to Holy Spirit. God/LORD and compound titles can overlap in a verse without asserting different divine persons.
+
+Anah and Zibeon retain explicit name references without adjudicating disputed genealogical identities. The existing unqualified Deborah note was preserved; the Genesis nurse has a qualified note. Review these scopes before adding later-book identities. `Named Sites and Landmarks` under Biblical Geography and Sites houses named wells, trees, heaps, and other landmarks that do not fit the city/region branches. This pass adds no Theology hierarchy.
+
+Candidate discovery and name disambiguation were assisted by STEPBible TIPNR (Translators Individualised Proper Names with all References), STEPBible.org, CC BY 4.0, repository https://github.com/STEPBible/STEPBible-Data, commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c. Adaptation: Genesis-only candidates, ESV.org literal-form verification, explicit-renaming merges, and qualified scopes. Its generated descriptions were not imported. Attribution/license: https://creativecommons.org/licenses/by/4.0/ .
+
+The external Genesis audit includes a name/path/reference index, identity-review notes, source manifest, change plan, and before-change backups. Do not restore old scaffolding counts or replay prior tools. Continue one explicitly requested book at a time, preserve existing non-Genesis references, and check aliases and scopes before creating any new subject.
+
+## Exodus explicit-name indexing — November 4, 2026
+
+The owner authorized the same properties-only pass for Exodus using ESV.org. All 40 chapters (1,213 verses) were retrieved and checked for complete coverage. This pass created 72 notes and updated 64 existing notes, covering 136 named records and 1,605 explicit name–verse associations. The categories include people, peoples, places, divine names/designations, named festivals/times, texts, sacred spaces, and named objects. These counts are not a count of distinct people.
+
+Existing Genesis references, populated metadata, and bodies were preserved. No research prose was added to subject notes, and the local Bible folder was not accessed. Only Ontology notes and this guide were changed. Lexicon and Other Literature were checked for potential matches and preservation; their contents were unchanged. The standard six properties remain the format; new records use subject, references-indexed, a descriptive kind, readable graph id, confirmed literal aliases, and plain Exodus references.
+
+Canonical continuity: qualified Genesis person records were matched by identity, rather than creating another copy under an unqualified name. Jacob/Israel refers to the patriarch in Exodus 1:1, 6:14, and 32:13; the national designation Israel is recorded under Israelites elsewhere. Dan, Judah, and Levi references were separated from explicit tribal/collective usage. Amalek in the Exodus battle is indexed under Amalekites, not the Genesis individual. Pharaoh remains a royal-title record. The Exodus Succoth campsite is separate from the Genesis Succoth location. Holy Place excludes the inner Most Holy Place, which uses the existing Holy of Holies record. The named altar The LORD Is My Banner is not filed as a separate deity.
+
+Alternate names are kept together: Jethro/Reuel, Rameses/Raamses, Mount Sinai/Horeb, Feast of Weeks/Feast of Harvest, and Feast of Booths/Feast of Ingathering. These conventional naming equivalences do not identify modern archaeological locations. The wilderness of Sinai is scoped separately from the mountain. Book of the Covenant is the named written document in Exodus 24:7; the existing Covenant Code study is a separate literary/legal subject and was not populated by inference. Bread of the Presence is distinct from the existing table object. Asherim records the cult objects in Exodus 34:13 without assigning them a personal identity. Urim and Thummim each have one record.
+
+Hur is deliberately a proper-name reference record: Exodus 17/24 appearances and the ancestor of Bezalel in Exodus 31/35/38 are not adjudicated as one biographical individual. Review this scope before expanding his biography or adding later-book identities. Other homonymous personal names use qualified filenames when needed. No pronoun-only or inferred appearances were added.
+
+Primary source: https://www.esv.org/Exodus+1/ through chapter 40. Candidate aid: STEPBible TIPNR, STEPBible.org, CC BY 4.0, https://github.com/STEPBible/STEPBible-Data, commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c. Adaptation: Exodus-only candidates, literal ESV.org verification, corrected person/group/place scopes, canonical matching, and naming-equivalence merges; generated descriptions were not imported. License: https://creativecommons.org/licenses/by/4.0/ .
+
+The external Exodus audit contains all note paths and references, source manifest, change plan, and before-change backups. Continue with another book only when requested. Use the current notes and both Genesis/Exodus scoped records for matching; never recreate all notes from a title list or replace existing passage lists.
+
+## Leviticus explicit-name indexing — November 4, 2026
+
+The owner authorized the same ESV.org properties-only indexing pass for Leviticus. All 27 chapters (859 verses) were retrieved with no gaps or conflicting overlaps. The pass created 4 notes and updated 33 existing notes: 37 named records and 648 explicit name–verse associations. As in earlier passes, this includes people, peoples, places, divine designations, named festivals/times, and sacred spaces/items, rather than only personal names. New notes: Dibri, Shelomith (person — Leviticus 24:11), Molech, and The Name. No directories were added.
+
+Only standard properties were populated. Existing Genesis/Exodus references and metadata were preserved; no research bodies were added. The 1,349 other pre-existing notes in the three permitted collections were unchanged. The local Bible folder was not accessed. Current collection counts above supersede older inventory totals.
+
+Canonical matching uses both Genesis and Exodus identity/path indexes. Israel/Israelite/Israelites is the national or people designation in this book; Jacob in Leviticus 26:42 is the patriarch. Dan in Leviticus 24:11 is the tribe, not a geographic site or an additional reference to the individual. The unnamed blasphemer and unnamed Egyptian father were not given invented identities or individual notes. Egyptians records the explicit gentilic, not an identification of a named person.
+
+Sacred-space context matters: Holy Place in Leviticus 6:30 updates the existing Holy Place record. The seven occurrences in chapter 16 refer to the inner sanctuary and update Holy of Holies. The wording Holy Place is retained in the evidence index for those seven references without adding that ambiguous alias to Holy of Holies. Mount Sinai and its wilderness are separate scoped records, both explicitly named in Leviticus 7:38.
+
+Azazel's three explicit verses update the existing Azazel note with kind proper name; no personal nature, demon identification, or etymology is asserted by this indexing pass. Its pre-existing filing location was preserved. Molech's five explicit verses are recorded with the neutral kind named entity; no further historical identification was added. The capitalized Name in Leviticus 24:11 and 24:16 has the designation record The Name, without adding other implied divine-name occurrences.
+
+Only explicit names are attached to festivals. Day of Atonement receives Leviticus 23:27, 23:28, and 25:9; chapter 16 was not added merely because it describes the ritual. Feast of Weeks and Feast of Trumpets were not populated from descriptions that lack those names. Jubilee Year records the explicit jubilee wording (18 verses), despite its lowercase rendering; Sabbaths remain under the existing Sabbath record. No ritual summaries or doctrinal prose were added.
+
+Primary source: https://www.esv.org/Leviticus+1/ through chapter 27. Candidate aid: STEPBible TIPNR, STEPBible.org, CC BY 4.0, https://github.com/STEPBible/STEPBible-Data, commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c. Adaptation: Leviticus-only candidates, literal ESV.org verification, corrected individual/group scopes, contextual sacred-space matching, and reuse of existing canonical notes. Generated descriptions were not imported. License: https://creativecommons.org/licenses/by/4.0/ .
+
+The external Leviticus audit contains all paths and references, source manifest, change plan, and before-change backups. Continue another book only when requested. Match against current notes and all completed book indexes, preserve existing passage lists, and keep reference indexing separate from interpretive research.
+
+## Numbers explicit-name indexing — November 4, 2026
+
+The owner authorized the ESV.org properties-only pass for Numbers. All 36 chapters (1,288 verses) were retrieved with no gaps or conflicting overlaps. This pass creates 299 notes and updates 151 existing notes: 450 scoped naming records and 2,241 explicit name–verse associations. Categories include 204 personal-name records, 124 place records, 99 people/clan records, and 23 other named subjects. These are naming records, not a verified count of distinct historical people.
+
+Only standard properties are populated; no research bodies or directories are added. Existing metadata and Genesis, Exodus, and Leviticus references are preserved. The 1,235 other pre-existing notes in the three permitted collections remain unchanged. The local Bible folder is not accessed. The current inventory table supersedes older counts.
+
+Canonical matching uses all three earlier book indexes and current notes. Imnah and Jahzeel reuse their Genesis records despite differing auxiliary keys. Elizaphan son of Uzziel updates Elzaphan; Elizaphan son of Parnach is separate. Joshua/Hoshea share a record because Numbers 13:16 explicitly gives the renaming. Deuel/Reuel for Eliasaph's father share a record; Reuel in 10:29 updates Jethro instead. The Numbers Noah, Milcah, Beor, and Joseph (Igal's father) are separated from earlier homonyms.
+
+Ancestors, tribes, clans, and places are scoped separately. Jacob/Israel in Balaam's oracles names the people; Jacob in 32:11 and Israel in 1:20/26:5 refer to the patriarch. Hezronites and Zerahites have branch-qualified clan records. Gilead is separated into ancestor, region, and Gileadites. Kittim reuses the existing people-group record without a modern geographical identification. On is indexed only at 16:1, avoiding the sentence-initial preposition. Nephilim receives 13:33 without an origin interpretation.
+
+Geography: Meribah at Kadesh is separate from Exodus's Meribah at Rephidim. Mount Hor on the Edom border is separate from the northern-boundary Mount Hor. Nebo town is separate from Mount Nebo in the Abarim itinerary. Sin and Zin remain distinct. Dibon's references exclude Dibon-gad. Alternate forms share records where appropriate: Kadesh/Kadesh-barnea, Pi-hahiroth/Hahiroth, Iye-abarim/Iyim, Kenath/Nobah (place), Baal-meon/Beon, Beth-nimrah/Nimrah, Sibmah/Sebam, and Shittim/Abel-shittim. Nobah the person is separate. The River in 22:5 updates Euphrates River because ESV.org's footnote explicitly identifies it as the Euphrates.
+
+Identity review: Kain, Sheth, and Zur remain name-level records without an asserted identity with Cain, Seth, or a reconstructed single biography. Parallel genealogy names remain for review: Ahiram/Ehi, Arod/Arodi, Hupham/Huppim, Jashub/Yob, Nemuel/Jemuel, Ozni/Ezbon, Shephupham/Muppim, Shuham/Hushim, Zephon/Ziphion, and Zerah/Zohar. Their scoped notes assert neither distinct historical persons nor a completed identification. Resolve these correspondences before biographical development or merging. The auxiliary index's Nahaliel/Lasha identification was not adopted. Peor the mountain, Baal of Peor, and the Peor incident designation have separate scopes.
+
+Book of the Wars of the LORD is filed under Biblical Literature and Interpretation / Literary Genres and Devices; this does not imply an independently consulted surviving edition. King's Highway is a named route. Bread of the Presence and its table reuse separate existing notes. Passover and Feast of Weeks receive explicit named references; unnamed descriptions do not populate Feast of Booths, Day of Atonement, or Feast of Trumpets. Jubilee Year records the explicit jubilee wording in 36:4. Almighty and Most High update El Shaddai and El Elyon. No doctrinal prose is added.
+
+Primary source: https://www.esv.org/Numbers+1/ through chapter 36. Candidate aid: STEPBible TIPNR, STEPBible.org, CC BY 4.0, https://github.com/STEPBible/STEPBible-Data, commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c. Adaptation: Numbers-only candidates, literal ESV.org checks, reviewed clan/gentilic discovery, contextual scope partitions, selective naming-equivalence merges, and canonical-path matching. Generated descriptions were not imported. License: https://creativecommons.org/licenses/by/4.0/ .
+
+The external Numbers audit includes all paths/references, scope-review notes, source manifest, concrete change plan, and before-change backups. Future work must preserve existing passage lists and inspect all completed book indexes. Resolve uncertain genealogy correspondences before making biographical claims. Continue another book only when requested.
+
+## Deuteronomy explicit-name indexing — November 4, 2026
+
+The owner authorized the same ESV.org properties-only pass for Deuteronomy. All 34 chapters (959 verses) were retrieved with no gaps or conflicting overlaps. This pass creates 34 notes and updates 126 existing notes, covering 160 scoped named records and 1,338 explicit name–verse associations. Records include people, tribes/peoples, places, divine designations, named texts, festivals, and other named subjects; these counts are not counts of distinct people.
+
+Only standard properties are populated. Existing metadata and all Genesis, Exodus, Leviticus, and Numbers references are preserved; no research bodies or directories are added. The 1,559 other pre-existing notes in the permitted collections remain unchanged. The local Bible folder is not accessed. Current inventory totals supersede earlier historical counts.
+
+Canonical matching uses all four previous book indexes and current notes. The tribal blessings and tribal lists are recorded under tribes or Levites rather than automatically under the founding individual. Joseph's tribal blessing uses Tribes of Joseph. Machir in Deuteronomy 3:15 uses Machirites. Dan in 27:13 and 33:22 is tribal; Dan in 34:1 is geographic. The seven oath/remembrance references naming Jacob personally update Jacob; Jacob as the people and Jeshurun update Israelites. Esau in 2:5 is the ancestor; explicit people/sons of Esau wording updates Edomites. Lot remains an explicitly named ancestor.
+
+Divine names/designations: the five capitalized Rock occurrences in chapter 32 form the Rock title record. Ordinary lowercase rock wording is excluded. Most High updates El Elyon. LORD, Lord, God, and small-cap GOD retain their established display distinctions without implying distinct divine persons. Asherah in 16:21 joins Asherim as an explicit cult-object form; it does not populate a goddess biography. Baal of Peor and the Baal-peor incident wording in 4:3 use their respective existing deity-name and incident-designation records. Rephaim uses the people-group note, not Rephaim as Shades; Emim and Zamzummim remain scoped named groups rather than automatically becoming aliases for every Rephaim occurrence.
+
+Geography: Mount Hermon includes Hermon, Sirion, Mount Sirion, and Senir because 3:9 and 4:48 explicitly identify those names. This is not an identification with the northern Mount Hor. Horeb/Sinai reuses Mount Sinai. Mount Seir and Mount Paran have separate mountain scopes from the broader Seir and Paran region records. Mount Nebo reuses the Numbers mountain record. Meribah-kadesh in 32:51 updates Meribah (Kadesh), while Meribah paired with Massah in 33:8 updates the existing Exodus Meribah record. The Plain in 34:3 is explicitly identified as the Valley of Jericho and receives one scoped record. Jericho also retains its explicit city of palm trees designation.
+
+Beeroth Bene-jaakan updates the existing Bene-jaakan record. Gudgodah and Moserah remain named-place records pending comparison with Hor-haggidgad and Moseroth; no itinerary reconciliation or modern site identification is asserted. Ramoth in 4:43 is a city record and was not merged with Galeed merely because an auxiliary index shared a key. Laban in 1:1 is a qualified place record, separate from Laban the person. Rabbah is the named city, not an alias for all Ammon references. Euphrates/River, the Salt Sea/Dead Sea, and Chinnereth/Sea of Galilee reuse established canonical records.
+
+Book of the Law is the named document record with explicit references at 29:21, 30:10, and 31:26; unspecified lower-case law/book wording is not swept into it. Ten Commandments receives explicit named references rather than every verse in the Decalogue. Passover, Feast of Weeks, Feast of Booths, Feast of Unleavened Bread, Abib, and Sabbath use their existing notes. Unnamed descriptions of observances are excluded. No doctrinal or research prose is inserted into subject notes.
+
+Primary source: https://www.esv.org/Deuteronomy+1/ through chapter 34. Candidate aid: STEPBible TIPNR, STEPBible.org, CC BY 4.0, https://github.com/STEPBible/STEPBible-Data, commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c. Adaptation: Deuteronomy-only candidates; literal ESV.org verification; reviewed capitalized-name discovery; contextual ancestor/tribe/place distinctions; selective explicit naming-equivalence merges; and canonical-path matching. Generated descriptions were not imported. Generic translations such as mankind, worthless, villages, wilderness, and lowland were excluded as individual proper-name records. License: https://creativecommons.org/licenses/by/4.0/ .
+
+The external Deuteronomy audit contains paths/references, scope notes, source manifest, concrete change plan, and before-change backups. Future work must use all completed book indexes, preserve existing passage lists, and review unresolved name correspondences before merging or writing biographies. Continue another book only when requested.
+
+## Genesis-indexed subject passage tables - November 4, 2026
+
+The owner requested Abraham's references as a body table below Properties, then authorized the same format for all other ontology notes indexed from Genesis. Converted 487 additional notes, representing 5,874 existing verse associations and 2,166 passage rows. Together with Abraham, 488 Genesis-linked notes now use this format. Existing references from other books were carried forward; this conversion does not constitute a new whole-Bible name audit for each subject. Abraham's separate whole-Bible name search remains specific to Abraham.
+
+For these notes, use a `## Passages` heading and a Markdown table with Book, Chapter, Verses, and Passage link columns. Keep one row per passage, sorted by canonical book and passage order. The chapter and verse columns describe the full passage range, including explicit chapter-qualified segments when a passage spans chapters. Use the existing passage filename as the link target and its passage title as the display text; escape the link separator within Markdown tables. Remove the duplicate `passages` frontmatter property. Preserve all remaining metadata values and any unrelated body content. Existing aliases and subject classifications were not changed.
+
+The owner expressly authorized the passage lookup needed for this work. Passage metadata was read to resolve existing verse references; no Bible files were modified. This is a scoped exception to the earlier access restriction, not standing authorization for unrelated Bible-folder work. All converted references mapped successfully; saved note metadata, table row counts, and remaining Genesis properties were checked. Other subject notes retain their existing conventions until requested.
+
+## Exodus-indexed subject passage tables - November 4, 2026
+
+The owner authorized applying Abraham's passage-table format to the remaining Exodus-indexed ontology notes. Converted 80 notes, mapping all 1,464 existing verse associations into 622 unique passage rows. Preserved references from Leviticus, Numbers, and Deuteronomy, all remaining metadata values, and unrelated content. Notes already converted during the Genesis pass were left unchanged. This is a formatting conversion of existing indexed references, not a new whole-Bible name audit.
+
+These notes now use the same four-column Passages table and filename-target/title-display links documented above, with canonical ordering and no duplicate `passages` frontmatter property. Passage metadata was read as expressly authorized for resolving these links; no Bible files were modified. Saved metadata and row counts were verified, and no Exodus references remain in ontology passages properties. Other books require their own request.
+
+## Leviticus-indexed subject passage tables - November 4, 2026
+
+The owner authorized the same passage-table format for Leviticus-indexed ontology notes. Converted the remaining 7 notes, mapping all 34 existing verse associations into 14 unique passage rows. Existing metadata and unrelated content were preserved; notes already converted in the Genesis and Exodus passes were unchanged. All Leviticus-linked ontology notes now use the four-column Passages table with passage-title links and without the duplicate frontmatter property. This converts existing references rather than performing a new name audit.
+
+Passage metadata was read under the owner's scoped authorization to resolve these references; no Bible files were modified. Saved metadata, passage mappings, and row counts were verified, and no Leviticus references remain in ontology passages properties. Other books require their own request.
+
+## Numbers-indexed subject passage tables - November 4, 2026
+
+The owner authorized applying the same passage-table format to Numbers-indexed ontology notes. Converted the remaining 310 notes, mapping all 943 existing verse associations into 655 unique passage rows, including existing references from other books. Remaining metadata and unrelated content were preserved; previously converted notes were left unchanged. The four-column Passages table uses canonical ordering and passage-title links, with no duplicate `passages` frontmatter property. This converts existing references rather than conducting a new name audit.
+
+Passage metadata was read under the owner's scoped authorization to resolve references; no Bible files were modified. All converted reference mappings, saved metadata, and table row counts were checked. No Numbers references remain in ontology passages properties. Other books require their own request.
+
+## Deuteronomy-indexed subject passage tables - November 4, 2026
+
+The owner authorized the same passage-table format for Deuteronomy-indexed ontology notes. Converted the remaining 34 notes, mapping all 62 existing verse associations into 51 unique passage rows. Other metadata and unrelated content were preserved; notes already converted in preceding book passes were unchanged. All Deuteronomy-linked ontology notes now use the four-column Passages table, canonical ordering, and passage-title links, without the duplicate `passages` frontmatter property. This is a conversion of existing indexed references, not a new name audit.
+
+Passage metadata was read under the owner's scoped authorization to resolve these references; no Bible files were modified. All converted reference mappings, saved metadata, and row counts were checked, and no Deuteronomy references remain in ontology passages properties. Other books require their own request.

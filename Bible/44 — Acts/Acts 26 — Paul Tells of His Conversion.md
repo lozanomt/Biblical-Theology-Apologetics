@@ -1,0 +1,16 @@
+---
+id: "Paul Tells of His Conversion"
+type: passage
+book: "[[Acts]]"
+translation: ESV
+aliases:
+  - "Acts 26:12-32"
+  - "Paul Tells of His Conversion"
+  - "Acts 26:12-32 (Paul Tells of His Conversion)"
+status: draft
+---
+#### Paul Tells of His Conversion
+<sup>12</sup> “In this connection I journeyed to Damascus with the authority and commission of the chief priests. <sup>13</sup> At midday, O king, I saw on the way a light from heaven, brighter than the sun, that shone around me and those who journeyed with me. <sup>14</sup> And when we had all fallen to the ground, I heard a voice saying to me in the Hebrew language, ‘Saul, Saul, why are you persecuting me? It is hard for you to kick against the goads.’ <sup>15</sup> And I said, ‘Who are you, Lord?’ And the Lord said, ‘I am Jesus whom you are persecuting. <sup>16</sup> But rise and stand upon your feet, for I have appeared to you for this purpose, to appoint you as a servant and witness to the things in which you have seen me and to those in which I will appear to you, <sup>17</sup> delivering you from your people and from the Gentiles—to whom I am sending you <sup>18</sup> to open their eyes, so that they may turn from darkness to light and from the power of Satan to God, that they may receive forgiveness of sins and a place among those who are sanctified by faith in me.’ 
+<sup>19</sup> “Therefore, O King Agrippa, I was not disobedient to the heavenly vision, <sup>20</sup> but declared first to those in Damascus, then in Jerusalem and throughout all the region of Judea, and also to the Gentiles, that they should repent and turn to God, performing deeds in keeping with their repentance. <sup>21</sup> For this reason the Jews seized me in the temple and tried to kill me. <sup>22</sup> To this day I have had the help that comes from God, and so I stand here testifying both to small and great, saying nothing but what the prophets and Moses said would come to pass: <sup>23</sup> that the Christ must suffer and that, by being the first to rise from the dead, he would proclaim light both to our people and to the Gentiles.” 
+<sup>24</sup> And as he was saying these things in his defense, Festus said with a loud voice, “Paul, you are out of your mind; your great learning is driving you out of your mind.” <sup>25</sup> But Paul said, “I am not out of my mind, most excellent Festus, but I am speaking true and rational words. <sup>26</sup> For the king knows about these things, and to him I speak boldly. For I am persuaded that none of these things has escaped his notice, for this has not been done in a corner. <sup>27</sup> King Agrippa, do you believe the prophets? I know that you believe.” <sup>28</sup> And Agrippa said to Paul, “In a short time would you persuade me to be a Christian?” <sup>29</sup> And Paul said, “Whether short or long, I would to God that not only you but also all who hear me this day might become such as I am—except for these chains.” 
+<sup>30</sup> Then the king rose, and the governor and Bernice and those who were sitting with them. <sup>31</sup> And when they had withdrawn, they said to one another, “This man is doing nothing to deserve death or imprisonment.” <sup>32</sup> And Agrippa said to Festus, “This man could have been set free if he had not appealed to Caesar.”

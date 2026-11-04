@@ -1,0 +1,15 @@
+---
+id: "Elijah Confronts Ahab"
+type: passage
+book: "[[1 Kings]]"
+translation: ESV
+aliases:
+  - "1 Kings 18:1-19"
+  - "Elijah Confronts Ahab"
+  - "1 Kings 18:1-19 (Elijah Confronts Ahab)"
+status: draft
+---
+#### Elijah Confronts Ahab
+**18** <sup>1</sup> After many days the word of the LORD came to Elijah, in the third year, saying, “Go, show yourself to Ahab, and I will send rain upon the earth.” <sup>2</sup> So Elijah went to show himself to Ahab. Now the famine was severe in Samaria. <sup>3</sup> And Ahab called Obadiah, who was over the household. (Now Obadiah feared the LORD greatly, <sup>4</sup> and when Jezebel cut off the prophets of the LORD, Obadiah took a hundred prophets and hid them by fifties in a cave and fed them with bread and water.) <sup>5</sup> And Ahab said to Obadiah, “Go through the land to all the springs of water and to all the valleys. Perhaps we may find grass and save the horses and mules alive, and not lose some of the animals.” <sup>6</sup> So they divided the land between them to pass through it. Ahab went in one direction by himself, and Obadiah went in another direction by himself. 
+<sup>7</sup> And as Obadiah was on the way, behold, Elijah met him. And Obadiah recognized him and fell on his face and said, “Is it you, my lord Elijah?” <sup>8</sup> And he answered him, “It is I. Go, tell your lord, ‘Behold, Elijah is here.’ ” <sup>9</sup> And he said, “How have I sinned, that you would give your servant into the hand of Ahab, to kill me? <sup>10</sup> As the LORD your God lives, there is no nation or kingdom where my lord has not sent to seek you. And when they would say, ‘He is not here,’ he would take an oath of the kingdom or nation, that they had not found you. <sup>11</sup> And now you say, ‘Go, tell your lord, “Behold, Elijah is here.” ’ <sup>12</sup> And as soon as I have gone from you, the Spirit of the LORD will carry you I know not where. And so, when I come and tell Ahab and he cannot find you, he will kill me, although I your servant have feared the LORD from my youth. <sup>13</sup> Has it not been told my lord what I did when Jezebel killed the prophets of the LORD, how I hid a hundred men of the LORD’s prophets by fifties in a cave and fed them with bread and water? <sup>14</sup> And now you say, ‘Go, tell your lord, “Behold, Elijah is here” ’; and he will kill me.” <sup>15</sup> And Elijah said, “As the LORD of hosts lives, before whom I stand, I will surely show myself to him today.” <sup>16</sup> So Obadiah went to meet Ahab, and told him. And Ahab went to meet Elijah. 
+<sup>17</sup> When Ahab saw Elijah, Ahab said to him, “Is it you, you troubler of Israel?” <sup>18</sup> And he answered, “I have not troubled Israel, but you have, and your father’s house, because you have abandoned the commandments of the LORD and followed the Baals. <sup>19</sup> Now therefore send and gather all Israel to me at Mount Carmel, and the 450 prophets of Baal and the 400 prophets of Asherah, who eat at Jezebel’s table.”

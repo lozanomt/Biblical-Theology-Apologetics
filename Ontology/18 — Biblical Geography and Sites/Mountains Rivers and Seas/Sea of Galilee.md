@@ -1,8 +1,16 @@
 ---
-id:
-type:
-aliases: []
-status:
-kind:
-passages:
+id: "Sea of Galilee"
+type: "subject"
+aliases:
+  - "Sea of Chinnereth"
+  - "Chinnereth"
+status: "references-indexed"
+kind: "place"
 ---
+
+## Passages
+
+| Book | Chapter | Verses | Passage link |
+| --- | --- | --- | --- |
+| Numbers | 34 | 1-15 | [[Numbers 34 — Boundaries of the Land\|Boundaries of the Land]] |
+| Deuteronomy | 3 | 1-22 | [[Deuteronomy 3 — The Defeat of King Og\|The Defeat of King Og]] |

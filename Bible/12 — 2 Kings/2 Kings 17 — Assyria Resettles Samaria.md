@@ -1,0 +1,16 @@
+---
+id: "Assyria Resettles Samaria"
+type: passage
+book: "[[2 Kings]]"
+translation: ESV
+aliases:
+  - "2 Kings 17:24-41"
+  - "Assyria Resettles Samaria"
+  - "2 Kings 17:24-41 (Assyria Resettles Samaria)"
+status: draft
+---
+#### Assyria Resettles Samaria
+<sup>24</sup> And the king of Assyria brought people from Babylon, Cuthah, Avva, Hamath, and Sepharvaim, and placed them in the cities of Samaria instead of the people of Israel. And they took possession of Samaria and lived in its cities. <sup>25</sup> And at the beginning of their dwelling there, they did not fear the LORD. Therefore the LORD sent lions among them, which killed some of them. <sup>26</sup> So the king of Assyria was told, “The nations that you have carried away and placed in the cities of Samaria do not know the law of the god of the land. Therefore he has sent lions among them, and behold, they are killing them, because they do not know the law of the god of the land.” <sup>27</sup> Then the king of Assyria commanded, “Send there one of the priests whom you carried away from there, and let him go and dwell there and teach them the law of the god of the land.” <sup>28</sup> So one of the priests whom they had carried away from Samaria came and lived in Bethel and taught them how they should fear the LORD. 
+<sup>29</sup> But every nation still made gods of its own and put them in the shrines of the high places that the Samaritans had made, every nation in the cities in which they lived. <sup>30</sup> The men of Babylon made Succoth-benoth, the men of Cuth made Nergal, the men of Hamath made Ashima, <sup>31</sup> and the Avvites made Nibhaz and Tartak; and the Sepharvites burned their children in the fire to Adrammelech and Anammelech, the gods of Sepharvaim. <sup>32</sup> They also feared the LORD and appointed from among themselves all sorts of people as priests of the high places, who sacrificed for them in the shrines of the high places. <sup>33</sup> So they feared the LORD but also served their own gods, after the manner of the nations from among whom they had been carried away. 
+<sup>34</sup> To this day they do according to the former manner. They do not fear the LORD, and they do not follow the statutes or the rules or the law or the commandment that the LORD commanded the children of Jacob, whom he named Israel. <sup>35</sup> The LORD made a covenant with them and commanded them, “You shall not fear other gods or bow yourselves to them or serve them or sacrifice to them, <sup>36</sup> but you shall fear the LORD, who brought you out of the land of Egypt with great power and with an outstretched arm. You shall bow yourselves to him, and to him you shall sacrifice. <sup>37</sup> And the statutes and the rules and the law and the commandment that he wrote for you, you shall always be careful to do. You shall not fear other gods, <sup>38</sup> and you shall not forget the covenant that I have made with you. You shall not fear other gods, <sup>39</sup> but you shall fear the LORD your God, and he will deliver you out of the hand of all your enemies.” <sup>40</sup> However, they would not listen, but they did according to their former manner. 
+<sup>41</sup> So these nations feared the LORD and also served their carved images. Their children did likewise, and their children’s children—as their fathers did, so they do to this day.

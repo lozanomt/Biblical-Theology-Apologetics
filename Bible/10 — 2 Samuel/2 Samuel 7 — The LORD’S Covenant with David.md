@@ -1,0 +1,14 @@
+---
+id: "The LORD’S Covenant with David"
+type: passage
+book: "[[2 Samuel]]"
+translation: ESV
+aliases:
+  - "2 Samuel 7:1-17"
+  - "The LORD’S Covenant with David"
+  - "2 Samuel 7:1-17 (The LORD’S Covenant with David)"
+status: draft
+---
+#### The LORD’S Covenant with David
+**7** <sup>1</sup> Now when the king lived in his house and the LORD had given him rest from all his surrounding enemies, <sup>2</sup> the king said to Nathan the prophet, “See now, I dwell in a house of cedar, but the ark of God dwells in a tent.” <sup>3</sup> And Nathan said to the king, “Go, do all that is in your heart, for the LORD is with you.” 
+<sup>4</sup> But that same night the word of the LORD came to Nathan, <sup>5</sup> “Go and tell my servant David, ‘Thus says the LORD: Would you build me a house to dwell in? <sup>6</sup> I have not lived in a house since the day I brought up the people of Israel from Egypt to this day, but I have been moving about in a tent for my dwelling. <sup>7</sup> In all places where I have moved with all the people of Israel, did I speak a word with any of the judges of Israel, whom I commanded to shepherd my people Israel, saying, “Why have you not built me a house of cedar?” ’ <sup>8</sup> Now, therefore, thus you shall say to my servant David, ‘Thus says the LORD of hosts, I took you from the pasture, from following the sheep, that you should be prince over my people Israel. <sup>9</sup> And I have been with you wherever you went and have cut off all your enemies from before you. And I will make for you a great name, like the name of the great ones of the earth. <sup>10</sup> And I will appoint a place for my people Israel and will plant them, so that they may dwell in their own place and be disturbed no more. And violent men shall afflict them no more, as formerly, <sup>11</sup> from the time that I appointed judges over my people Israel. And I will give you rest from all your enemies. Moreover, the LORD declares to you that the LORD will make you a house. <sup>12</sup> When your days are fulfilled and you lie down with your fathers, I will raise up your offspring after you, who shall come from your body, and I will establish his kingdom. <sup>13</sup> He shall build a house for my name, and I will establish the throne of his kingdom forever. <sup>14</sup> I will be to him a father, and he shall be to me a son. When he commits iniquity, I will discipline him with the rod of men, with the stripes of the sons of men, <sup>15</sup> but my steadfast love will not depart from him, as I took it from Saul, whom I put away from before you. <sup>16</sup> And your house and your kingdom shall be made sure forever before me. Your throne shall be established forever.’ ” <sup>17</sup> In accordance with all these words, and in accordance with all this vision, Nathan spoke to David.

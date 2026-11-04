@@ -1,538 +1,545 @@
-Introduction
+---
+id: Song of Solomon
+translation: ESV
+type: scripture
+aliases:
+status: draft
+---
+#### Introduction
 According to the most common interpretation, the Song of Solomon is a collection of love poems between a man and a woman, celebrating the sexual relationship God intended for marriage. God established marriage, including the physical union of a husband and wife (Gen. 2:18–25), and Israelite wisdom literature treasures this aspect of marriage as the appropriate expression of human sexuality (Prov. 5:15–20). The Song of Solomon has also been understood as an illustration of the mutual love of Christ and his church. It is possible that Solomon (tenth century B.C.) is the author (1:1). However, this verse could mean that the Song was dedicated to Solomon or was written about him, and therefore many scholars regard the book as anonymous.
-1 The Song of Songs, which is Solomon’s. 
+**1** <sup>1</sup> The Song of Songs, which is Solomon’s. 
 
-The Bride Confesses Her Love
+#### The Bride Confesses Her Love
 
 SHE
 
-            2       Let him kiss me with the kisses of his mouth! 
-                  For your love is better than wine; 
-            3       your anointing oils are fragrant; 
-                  your name is oil poured out; 
+<sup>2</sup>    Let him kiss me with the kisses of his mouth! 
+        For your love is better than wine; 
+<sup>3</sup>    your anointing oils are fragrant; 
+        your name is oil poured out; 
       therefore virgins love you. 
-            4       Draw me after you; let us run. 
+<sup>4</sup>    Draw me after you; let us run. 
       The king has brought me into his chambers. 
 
 OTHERS
 
-                  We will exult and rejoice in you; 
+        We will exult and rejoice in you; 
       we will extol your love more than wine; 
       rightly do they love you. 
 
 SHE
 
-            5       I am very dark, but lovely, 
+<sup>5</sup>    I am very dark, but lovely, 
       O daughters of Jerusalem, 
-                  like the tents of Kedar, 
+        like the tents of Kedar, 
       like the curtains of Solomon. 
-            6       Do not gaze at me because I am dark, 
+<sup>6</sup>    Do not gaze at me because I am dark, 
       because the sun has looked upon me. 
-                  My mother’s sons were angry with me; 
+        My mother’s sons were angry with me; 
       they made me keeper of the vineyards, 
       but my own vineyard I have not kept! 
-            7       Tell me, you whom my soul loves, 
+<sup>7</sup>    Tell me, you whom my soul loves, 
       where you pasture your flock, 
       where you make it lie down at noon; 
-                  for why should I be like one who veils herself 
+        for why should I be like one who veils herself 
       beside the flocks of your companions? 
 
-Solomon and His Bride Delight in Each Other
+#### Solomon and His Bride Delight in Each Other
 
 HE
 
-            8       If you do not know, 
+<sup>8</sup>    If you do not know, 
       O most beautiful among women, 
-                  follow in the tracks of the flock, 
+        follow in the tracks of the flock, 
       and pasture your young goats 
       beside the shepherds’ tents. 
 
-            9       I compare you, my love, 
+<sup>9</sup>    I compare you, my love, 
       to a mare among Pharaoh’s chariots. 
-            10       Your cheeks are lovely with ornaments, 
+<sup>10</sup>    Your cheeks are lovely with ornaments, 
       your neck with strings of jewels. 
 
 OTHERS
 
-            11       We will make for you ornaments of gold, 
+<sup>11</sup>    We will make for you ornaments of gold, 
       studded with silver. 
 
 SHE
 
-            12       While the king was on his couch, 
+<sup>12</sup>    While the king was on his couch, 
       my nard gave forth its fragrance. 
-            13       My beloved is to me a sachet of myrrh 
+<sup>13</sup>    My beloved is to me a sachet of myrrh 
       that lies between my breasts. 
-            14       My beloved is to me a cluster of henna blossoms 
+<sup>14</sup>    My beloved is to me a cluster of henna blossoms 
       in the vineyards of Engedi. 
 
 HE
 
-            15       Behold, you are beautiful, my love; 
+<sup>15</sup>    Behold, you are beautiful, my love; 
       behold, you are beautiful; 
       your eyes are doves. 
 
 SHE
 
-            16       Behold, you are beautiful, my beloved, truly delightful. 
-                  Our couch is green; 
-            17       the beams of our house are cedar; 
+<sup>16</sup>    Behold, you are beautiful, my beloved, truly delightful. 
+        Our couch is green; 
+<sup>17</sup>    the beams of our house are cedar; 
       our rafters are pine. 
 
-2 I am a rose of Sharon, 
+**2** <sup>1</sup> I am a rose of Sharon, 
       a lily of the valleys. 
 
 HE
 
-            2       As a lily among brambles, 
+<sup>2</sup>    As a lily among brambles, 
       so is my love among the young women. 
 
 SHE
 
-            3       As an apple tree among the trees of the forest, 
+<sup>3</sup>    As an apple tree among the trees of the forest, 
       so is my beloved among the young men. 
-                  With great delight I sat in his shadow, 
+        With great delight I sat in his shadow, 
       and his fruit was sweet to my taste. 
-            4       He brought me to the banqueting house, 
+<sup>4</sup>    He brought me to the banqueting house, 
       and his banner over me was love. 
-            5       Sustain me with raisins; 
+<sup>5</sup>    Sustain me with raisins; 
       refresh me with apples, 
       for I am sick with love. 
-            6       His left hand is under my head, 
+<sup>6</sup>    His left hand is under my head, 
       and his right hand embraces me! 
-            7       I adjure you, O daughters of Jerusalem, 
+<sup>7</sup>    I adjure you, O daughters of Jerusalem, 
       by the gazelles or the does of the field, 
-                  that you not stir up or awaken love 
+        that you not stir up or awaken love 
       until it pleases. 
 
-The Bride Adores Her Beloved
-            8       The voice of my beloved! 
+#### The Bride Adores Her Beloved
+<sup>8</sup>    The voice of my beloved! 
       Behold, he comes, 
-                  leaping over the mountains, 
+        leaping over the mountains, 
       bounding over the hills. 
-            9       My beloved is like a gazelle 
+<sup>9</sup>    My beloved is like a gazelle 
       or a young stag. 
-                  Behold, there he stands 
+        Behold, there he stands 
       behind our wall, 
-                  gazing through the windows, 
+        gazing through the windows, 
       looking through the lattice. 
-            10       My beloved speaks and says to me: 
-                  “Arise, my love, my beautiful one, 
+<sup>10</sup>    My beloved speaks and says to me: 
+        “Arise, my love, my beautiful one, 
       and come away, 
-            11       for behold, the winter is past; 
+<sup>11</sup>    for behold, the winter is past; 
       the rain is over and gone. 
-            12       The flowers appear on the earth, 
+<sup>12</sup>    The flowers appear on the earth, 
       the time of singing has come, 
-                  and the voice of the turtledove 
+        and the voice of the turtledove 
       is heard in our land. 
-            13       The fig tree ripens its figs, 
+<sup>13</sup>    The fig tree ripens its figs, 
       and the vines are in blossom; 
       they give forth fragrance. 
-                  Arise, my love, my beautiful one, 
+        Arise, my love, my beautiful one, 
       and come away. 
-            14       O my dove, in the clefts of the rock, 
+<sup>14</sup>    O my dove, in the clefts of the rock, 
       in the crannies of the cliff, 
-                  let me see your face, 
+        let me see your face, 
       let me hear your voice, 
-                  for your voice is sweet, 
+        for your voice is sweet, 
       and your face is lovely. 
-            15       Catch the foxes for us, 
+<sup>15</sup>    Catch the foxes for us, 
       the little foxes 
-                  that spoil the vineyards, 
+        that spoil the vineyards, 
       for our vineyards are in blossom.” 
 
-            16       My beloved is mine, and I am his; 
+<sup>16</sup>    My beloved is mine, and I am his; 
       he grazes among the lilies. 
-            17       Until the day breathes 
+<sup>17</sup>    Until the day breathes 
       and the shadows flee, 
-                  turn, my beloved, be like a gazelle 
+        turn, my beloved, be like a gazelle 
       or a young stag on cleft mountains. 
 
-The Bride’s Dream
-3 On my bed by night 
-                  I sought him whom my soul loves; 
+#### The Bride’s Dream
+**3** <sup>1</sup> On my bed by night 
+        I sought him whom my soul loves; 
       I sought him, but found him not. 
-            2       I will rise now and go about the city, 
+<sup>2</sup>    I will rise now and go about the city, 
       in the streets and in the squares; 
-                  I will seek him whom my soul loves. 
+        I will seek him whom my soul loves. 
       I sought him, but found him not. 
-            3       The watchmen found me 
+<sup>3</sup>    The watchmen found me 
       as they went about in the city. 
-                  “Have you seen him whom my soul loves?” 
-            4       Scarcely had I passed them 
+        “Have you seen him whom my soul loves?” 
+<sup>4</sup>    Scarcely had I passed them 
       when I found him whom my soul loves. 
-                  I held him, and would not let him go 
+        I held him, and would not let him go 
       until I had brought him into my mother’s house, 
       and into the chamber of her who conceived me. 
-            5       I adjure you, O daughters of Jerusalem, 
+<sup>5</sup>    I adjure you, O daughters of Jerusalem, 
       by the gazelles or the does of the field, 
-                  that you not stir up or awaken love 
+        that you not stir up or awaken love 
       until it pleases. 
 
-Solomon Arrives for the Wedding
-            6       What is that coming up from the wilderness 
+#### Solomon Arrives for the Wedding
+<sup>6</sup>    What is that coming up from the wilderness 
       like columns of smoke, 
-                  perfumed with myrrh and frankincense, 
+        perfumed with myrrh and frankincense, 
       with all the fragrant powders of a merchant? 
-            7       Behold, it is the litter of Solomon! 
-                  Around it are sixty mighty men, 
+<sup>7</sup>    Behold, it is the litter of Solomon! 
+        Around it are sixty mighty men, 
       some of the mighty men of Israel, 
-            8       all of them wearing swords 
+<sup>8</sup>    all of them wearing swords 
       and expert in war, 
-                  each with his sword at his thigh, 
+        each with his sword at his thigh, 
       against terror by night. 
-            9       King Solomon made himself a carriage 
+<sup>9</sup>    King Solomon made himself a carriage 
       from the wood of Lebanon. 
-            10       He made its posts of silver, 
+<sup>10</sup>    He made its posts of silver, 
       its back of gold, its seat of purple; 
-                  its interior was inlaid with love 
+        its interior was inlaid with love 
       by the daughters of Jerusalem. 
-            11       Go out, O daughters of Zion, 
+<sup>11</sup>    Go out, O daughters of Zion, 
       and look upon King Solomon, 
-                  with the crown with which his mother crowned him 
+        with the crown with which his mother crowned him 
       on the day of his wedding, 
       on the day of the gladness of his heart. 
 
-Solomon Admires His Bride’s Beauty
+#### Solomon Admires His Bride’s Beauty
 
 HE
-4 Behold, you are beautiful, my love, 
+**4** <sup>1</sup> Behold, you are beautiful, my love, 
       behold, you are beautiful! 
-                  Your eyes are doves 
+        Your eyes are doves 
       behind your veil. 
-                  Your hair is like a flock of goats 
+        Your hair is like a flock of goats 
       leaping down the slopes of Gilead. 
-            2       Your teeth are like a flock of shorn ewes 
+<sup>2</sup>    Your teeth are like a flock of shorn ewes 
       that have come up from the washing, 
-                  all of which bear twins, 
+        all of which bear twins, 
       and not one among them has lost its young. 
-            3       Your lips are like a scarlet thread, 
+<sup>3</sup>    Your lips are like a scarlet thread, 
       and your mouth is lovely. 
-                  Your cheeks are like halves of a pomegranate 
+        Your cheeks are like halves of a pomegranate 
       behind your veil. 
-            4       Your neck is like the tower of David, 
+<sup>4</sup>    Your neck is like the tower of David, 
       built in rows of stone; 
-                  on it hang a thousand shields, 
+        on it hang a thousand shields, 
       all of them shields of warriors. 
-            5       Your two breasts are like two fawns, 
+<sup>5</sup>    Your two breasts are like two fawns, 
       twins of a gazelle, 
       that graze among the lilies. 
-            6       Until the day breathes 
+<sup>6</sup>    Until the day breathes 
       and the shadows flee, 
-                  I will go away to the mountain of myrrh 
+        I will go away to the mountain of myrrh 
       and the hill of frankincense. 
-            7       You are altogether beautiful, my love; 
+<sup>7</sup>    You are altogether beautiful, my love; 
       there is no flaw in you. 
-            8       Come with me from Lebanon, my bride; 
+<sup>8</sup>    Come with me from Lebanon, my bride; 
       come with me from Lebanon. 
-                  Depart from the peak of Amana, 
+        Depart from the peak of Amana, 
       from the peak of Senir and Hermon, 
-                  from the dens of lions, 
+        from the dens of lions, 
       from the mountains of leopards. 
 
-            9       You have captivated my heart, my sister, my bride; 
+<sup>9</sup>    You have captivated my heart, my sister, my bride; 
       you have captivated my heart with one glance of your eyes, 
       with one jewel of your necklace. 
-            10       How beautiful is your love, my sister, my bride! 
+<sup>10</sup>    How beautiful is your love, my sister, my bride! 
       How much better is your love than wine, 
       and the fragrance of your oils than any spice! 
-            11       Your lips drip nectar, my bride; 
+<sup>11</sup>    Your lips drip nectar, my bride; 
       honey and milk are under your tongue; 
       the fragrance of your garments is like the fragrance of Lebanon. 
-            12       A garden locked is my sister, my bride, 
+<sup>12</sup>    A garden locked is my sister, my bride, 
       a spring locked, a fountain sealed. 
-            13       Your shoots are an orchard of pomegranates 
+<sup>13</sup>    Your shoots are an orchard of pomegranates 
       with all choicest fruits, 
       henna with nard, 
-            14       nard and saffron, calamus and cinnamon, 
+<sup>14</sup>    nard and saffron, calamus and cinnamon, 
       with all trees of frankincense, 
-                  myrrh and aloes, 
+        myrrh and aloes, 
       with all choice spices— 
-            15       a garden fountain, a well of living water, 
+<sup>15</sup>    a garden fountain, a well of living water, 
       and flowing streams from Lebanon. 
 
-            16       Awake, O north wind, 
+<sup>16</sup>    Awake, O north wind, 
       and come, O south wind! 
-                  Blow upon my garden, 
+        Blow upon my garden, 
       let its spices flow. 
 
-Together in the Garden of Love
+#### Together in the Garden of Love
 
 SHE
 
-                  Let my beloved come to his garden, 
+        Let my beloved come to his garden, 
       and eat its choicest fruits. 
 
 HE
-5 I came to my garden, my sister, my bride, 
+**5** <sup>1</sup> I came to my garden, my sister, my bride, 
       I gathered my myrrh with my spice, 
       I ate my honeycomb with my honey, 
       I drank my wine with my milk. 
 
 OTHERS
 
-                  Eat, friends, drink, 
+        Eat, friends, drink, 
       and be drunk with love! 
 
-The Bride Searches for Her Beloved
+#### The Bride Searches for Her Beloved
 
 SHE
 
-            2       I slept, but my heart was awake. 
-                  A sound! My beloved is knocking. 
-                  “Open to me, my sister, my love, 
+<sup>2</sup>    I slept, but my heart was awake. 
+        A sound! My beloved is knocking. 
+        “Open to me, my sister, my love, 
       my dove, my perfect one, 
-                  for my head is wet with dew, 
+        for my head is wet with dew, 
       my locks with the drops of the night.” 
-            3       I had put off my garment; 
+<sup>3</sup>    I had put off my garment; 
       how could I put it on? 
-                  I had bathed my feet; 
+        I had bathed my feet; 
       how could I soil them? 
-            4       My beloved put his hand to the latch, 
+<sup>4</sup>    My beloved put his hand to the latch, 
       and my heart was thrilled within me. 
-            5       I arose to open to my beloved, 
+<sup>5</sup>    I arose to open to my beloved, 
       and my hands dripped with myrrh, 
-                  my fingers with liquid myrrh, 
+        my fingers with liquid myrrh, 
       on the handles of the bolt. 
-            6       I opened to my beloved, 
+<sup>6</sup>    I opened to my beloved, 
       but my beloved had turned and gone. 
-                  My soul failed me when he spoke. 
-                  I sought him, but found him not; 
+        My soul failed me when he spoke. 
+        I sought him, but found him not; 
       I called him, but he gave no answer. 
-            7       The watchmen found me 
+<sup>7</sup>    The watchmen found me 
       as they went about in the city; 
-                  they beat me, they bruised me, 
+        they beat me, they bruised me, 
       they took away my veil, 
       those watchmen of the walls. 
-            8       I adjure you, O daughters of Jerusalem, 
+<sup>8</sup>    I adjure you, O daughters of Jerusalem, 
       if you find my beloved, 
-                  that you tell him 
+        that you tell him 
       I am sick with love. 
 
 OTHERS
 
-            9       What is your beloved more than another beloved, 
+<sup>9</sup>    What is your beloved more than another beloved, 
       O most beautiful among women? 
-                  What is your beloved more than another beloved, 
+        What is your beloved more than another beloved, 
       that you thus adjure us? 
 
-The Bride Praises Her Beloved
+#### The Bride Praises Her Beloved
 
 SHE
 
-            10       My beloved is radiant and ruddy, 
+<sup>10</sup>    My beloved is radiant and ruddy, 
       distinguished among ten thousand. 
-            11       His head is the finest gold; 
+<sup>11</sup>    His head is the finest gold; 
       his locks are wavy, 
       black as a raven. 
-            12       His eyes are like doves 
+<sup>12</sup>    His eyes are like doves 
       beside streams of water, 
-                  bathed in milk, 
+        bathed in milk, 
       sitting beside a full pool. 
-            13       His cheeks are like beds of spices, 
+<sup>13</sup>    His cheeks are like beds of spices, 
       mounds of sweet-smelling herbs. 
-                  His lips are lilies, 
+        His lips are lilies, 
       dripping liquid myrrh. 
-            14       His arms are rods of gold, 
+<sup>14</sup>    His arms are rods of gold, 
       set with jewels. 
-                  His body is polished ivory, 
+        His body is polished ivory, 
       bedecked with sapphires. 
-            15       His legs are alabaster columns, 
+<sup>15</sup>    His legs are alabaster columns, 
       set on bases of gold. 
-                  His appearance is like Lebanon, 
+        His appearance is like Lebanon, 
       choice as the cedars. 
-            16       His mouth is most sweet, 
+<sup>16</sup>    His mouth is most sweet, 
       and he is altogether desirable. 
-                  This is my beloved and this is my friend, 
+        This is my beloved and this is my friend, 
       O daughters of Jerusalem. 
 
 OTHERS
-6 Where has your beloved gone, 
+**6** <sup>1</sup> Where has your beloved gone, 
       O most beautiful among women? 
-                  Where has your beloved turned, 
+        Where has your beloved turned, 
       that we may seek him with you? 
 
-Together in the Garden of Love
+#### Together in the Garden of Love
 
 SHE
 
-            2       My beloved has gone down to his garden 
+<sup>2</sup>    My beloved has gone down to his garden 
       to the beds of spices, 
-                  to graze in the gardens 
+        to graze in the gardens 
       and to gather lilies. 
-            3       I am my beloved’s and my beloved is mine; 
+<sup>3</sup>    I am my beloved’s and my beloved is mine; 
       he grazes among the lilies. 
 
-Solomon and His Bride Delight in Each Other
+#### Solomon and His Bride Delight in Each Other
 
 HE
 
-            4       You are beautiful as Tirzah, my love, 
+<sup>4</sup>    You are beautiful as Tirzah, my love, 
       lovely as Jerusalem, 
       awesome as an army with banners. 
-            5       Turn away your eyes from me, 
+<sup>5</sup>    Turn away your eyes from me, 
       for they overwhelm me— 
-                  Your hair is like a flock of goats 
+        Your hair is like a flock of goats 
       leaping down the slopes of Gilead. 
-            6       Your teeth are like a flock of ewes 
+<sup>6</sup>    Your teeth are like a flock of ewes 
       that have come up from the washing; 
-                  all of them bear twins; 
+        all of them bear twins; 
       not one among them has lost its young. 
-            7       Your cheeks are like halves of a pomegranate 
+<sup>7</sup>    Your cheeks are like halves of a pomegranate 
       behind your veil. 
-            8       There are sixty queens and eighty concubines, 
+<sup>8</sup>    There are sixty queens and eighty concubines, 
       and virgins without number. 
-            9       My dove, my perfect one, is the only one, 
+<sup>9</sup>    My dove, my perfect one, is the only one, 
       the only one of her mother, 
       pure to her who bore her. 
-                  The young women saw her and called her blessed; 
+        The young women saw her and called her blessed; 
       the queens and concubines also, and they praised her. 
 
-            10       “Who is this who looks down like the dawn, 
+<sup>10</sup>    “Who is this who looks down like the dawn, 
       beautiful as the moon, bright as the sun, 
       awesome as an army with banners?” 
 
 SHE
 
-            11       I went down to the nut orchard 
+<sup>11</sup>    I went down to the nut orchard 
       to look at the blossoms of the valley, 
-                  to see whether the vines had budded, 
+        to see whether the vines had budded, 
       whether the pomegranates were in bloom. 
-            12       Before I was aware, my desire set me 
+<sup>12</sup>    Before I was aware, my desire set me 
       among the chariots of my kinsman, a prince. 
 
 OTHERS
 
-            13        Return, return, O Shulammite, 
+<sup>13</sup>    Return, return, O Shulammite, 
       return, return, that we may look upon you. 
 
 HE
 
-                  Why should you look upon the Shulammite, 
+        Why should you look upon the Shulammite, 
       as upon a dance before two armies? 
 
-7 How beautiful are your feet in sandals, 
+**7** <sup>1</sup> How beautiful are your feet in sandals, 
       O noble daughter! 
-                  Your rounded thighs are like jewels, 
+        Your rounded thighs are like jewels, 
       the work of a master hand. 
-            2       Your navel is a rounded bowl 
+<sup>2</sup>    Your navel is a rounded bowl 
       that never lacks mixed wine. 
-                  Your belly is a heap of wheat, 
+        Your belly is a heap of wheat, 
       encircled with lilies. 
-            3       Your two breasts are like two fawns, 
+<sup>3</sup>    Your two breasts are like two fawns, 
       twins of a gazelle. 
-            4       Your neck is like an ivory tower. 
-                  Your eyes are pools in Heshbon, 
+<sup>4</sup>    Your neck is like an ivory tower. 
+        Your eyes are pools in Heshbon, 
       by the gate of Bath-rabbim. 
-                  Your nose is like a tower of Lebanon, 
+        Your nose is like a tower of Lebanon, 
       which looks toward Damascus. 
-            5       Your head crowns you like Carmel, 
+<sup>5</sup>    Your head crowns you like Carmel, 
       and your flowing locks are like purple; 
       a king is held captive in the tresses. 
 
-            6       How beautiful and pleasant you are, 
+<sup>6</sup>    How beautiful and pleasant you are, 
       O loved one, with all your delights! 
-            7       Your stature is like a palm tree, 
+<sup>7</sup>    Your stature is like a palm tree, 
       and your breasts are like its clusters. 
-            8       I say I will climb the palm tree 
+<sup>8</sup>    I say I will climb the palm tree 
       and lay hold of its fruit. 
-                  Oh may your breasts be like clusters of the vine, 
+        Oh may your breasts be like clusters of the vine, 
       and the scent of your breath like apples, 
-            9       and your mouth like the best wine. 
+<sup>9</sup>    and your mouth like the best wine. 
 
 SHE
 
-                  It goes down smoothly for my beloved, 
+        It goes down smoothly for my beloved, 
       gliding over lips and teeth. 
 
-            10       I am my beloved’s, 
+<sup>10</sup>    I am my beloved’s, 
       and his desire is for me. 
 
-The Bride Gives Her Love
-            11       Come, my beloved, 
+#### The Bride Gives Her Love
+<sup>11</sup>    Come, my beloved, 
       let us go out into the fields 
       and lodge in the villages; 
-            12       let us go out early to the vineyards 
+<sup>12</sup>    let us go out early to the vineyards 
       and see whether the vines have budded, 
-                  whether the grape blossoms have opened 
+        whether the grape blossoms have opened 
       and the pomegranates are in bloom. 
-                  There I will give you my love. 
-            13       The mandrakes give forth fragrance, 
+        There I will give you my love. 
+<sup>13</sup>    The mandrakes give forth fragrance, 
       and beside our doors are all choice fruits, 
-                  new as well as old, 
+        new as well as old, 
       which I have laid up for you, O my beloved. 
 
-Longing for Her Beloved
-8 Oh that you were like a brother to me 
+#### Longing for Her Beloved
+**8** <sup>1</sup> Oh that you were like a brother to me 
       who nursed at my mother’s breasts! 
-                  If I found you outside, I would kiss you, 
+        If I found you outside, I would kiss you, 
       and none would despise me. 
-            2       I would lead you and bring you 
+<sup>2</sup>    I would lead you and bring you 
       into the house of my mother— 
       she who used to teach me. 
-                  I would give you spiced wine to drink, 
+        I would give you spiced wine to drink, 
       the juice of my pomegranate. 
-            3       His left hand is under my head, 
+<sup>3</sup>    His left hand is under my head, 
       and his right hand embraces me! 
-            4       I adjure you, O daughters of Jerusalem, 
+<sup>4</sup>    I adjure you, O daughters of Jerusalem, 
       that you not stir up or awaken love 
       until it pleases. 
 
-            5       Who is that coming up from the wilderness, 
+<sup>5</sup>    Who is that coming up from the wilderness, 
       leaning on her beloved? 
 
-                  Under the apple tree I awakened you. 
-                  There your mother was in labor with you; 
+        Under the apple tree I awakened you. 
+        There your mother was in labor with you; 
       there she who bore you was in labor. 
 
-            6       Set me as a seal upon your heart, 
+<sup>6</sup>    Set me as a seal upon your heart, 
       as a seal upon your arm, 
-                  for love is strong as death, 
+        for love is strong as death, 
       jealousy is fierce as the grave. 
-                  Its flashes are flashes of fire, 
+        Its flashes are flashes of fire, 
       the very flame of the LORD. 
-            7       Many waters cannot quench love, 
+<sup>7</sup>    Many waters cannot quench love, 
       neither can floods drown it. 
-                  If a man offered for love 
+        If a man offered for love 
       all the wealth of his house, 
       he would be utterly despised. 
 
-Final Advice
+#### Final Advice
 
 OTHERS
 
-            8       We have a little sister, 
+<sup>8</sup>    We have a little sister, 
       and she has no breasts. 
-                  What shall we do for our sister 
+        What shall we do for our sister 
       on the day when she is spoken for? 
-            9       If she is a wall, 
+<sup>9</sup>    If she is a wall, 
       we will build on her a battlement of silver, 
-                  but if she is a door, 
+        but if she is a door, 
       we will enclose her with boards of cedar. 
 
 SHE
 
-            10       I was a wall, 
+<sup>10</sup>    I was a wall, 
       and my breasts were like towers; 
-                  then I was in his eyes 
+        then I was in his eyes 
       as one who finds peace. 
 
-            11       Solomon had a vineyard at Baal-hamon; 
+<sup>11</sup>    Solomon had a vineyard at Baal-hamon; 
       he let out the vineyard to keepers; 
       each one was to bring for its fruit a thousand pieces of silver. 
-            12       My vineyard, my very own, is before me; 
+<sup>12</sup>    My vineyard, my very own, is before me; 
       you, O Solomon, may have the thousand, 
       and the keepers of the fruit two hundred. 
 
 HE
 
-            13       O you who dwell in the gardens, 
+<sup>13</sup>    O you who dwell in the gardens, 
       with companions listening for your voice; 
       let me hear it. 
 
 SHE
 
-            14       Make haste, my beloved, 
+<sup>14</sup>    Make haste, my beloved, 
       and be like a gazelle 
-                  or a young stag 
+        or a young stag 
       on the mountains of spices. 

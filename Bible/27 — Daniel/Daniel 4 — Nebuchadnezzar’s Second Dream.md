@@ -1,0 +1,14 @@
+---
+id: "Nebuchadnezzar’s Second Dream"
+type: passage
+book: "[[Daniel]]"
+translation: ESV
+aliases:
+  - "Daniel 4:4-18"
+  - "Nebuchadnezzar’s Second Dream"
+  - "Daniel 4:4-18 (Nebuchadnezzar’s Second Dream)"
+status: draft
+---
+#### Nebuchadnezzar’s Second Dream
+<sup>4</sup>  I, Nebuchadnezzar, was at ease in my house and prospering in my palace. <sup>5</sup> I saw a dream that made me afraid. As I lay in bed the fancies and the visions of my head alarmed me. <sup>6</sup> So I made a decree that all the wise men of Babylon should be brought before me, that they might make known to me the interpretation of the dream. <sup>7</sup> Then the magicians, the enchanters, the Chaldeans, and the astrologers came in, and I told them the dream, but they could not make known to me its interpretation. <sup>8</sup> At last Daniel came in before me—he who was named Belteshazzar after the name of my god, and in whom is the spirit of the holy gods—and I told him the dream, saying, <sup>9</sup> “O Belteshazzar, chief of the magicians, because I know that the spirit of the holy gods is in you and that no mystery is too difficult for you, tell me the visions of my dream that I saw and their interpretation. <sup>10</sup> The visions of my head as I lay in bed were these: I saw, and behold, a tree in the midst of the earth, and its height was great. <sup>11</sup> The tree grew and became strong, and its top reached to heaven, and it was visible to the end of the whole earth. <sup>12</sup> Its leaves were beautiful and its fruit abundant, and in it was food for all. The beasts of the field found shade under it, and the birds of the heavens lived in its branches, and all flesh was fed from it. 
+<sup>13</sup> “I saw in the visions of my head as I lay in bed, and behold, a watcher, a holy one, came down from heaven. <sup>14</sup> He proclaimed aloud and said thus: ‘Chop down the tree and lop off its branches, strip off its leaves and scatter its fruit. Let the beasts flee from under it and the birds from its branches. <sup>15</sup> But leave the stump of its roots in the earth, bound with a band of iron and bronze, amid the tender grass of the field. Let him be wet with the dew of heaven. Let his portion be with the beasts in the grass of the earth. <sup>16</sup> Let his mind be changed from a man’s, and let a beast’s mind be given to him; and let seven periods of time pass over him. <sup>17</sup> The sentence is by the decree of the watchers, the decision by the word of the holy ones, to the end that the living may know that the Most High rules the kingdom of men and gives it to whom he will and sets over it the lowliest of men.’ <sup>18</sup> This dream I, King Nebuchadnezzar, saw. And you, O Belteshazzar, tell me the interpretation, because all the wise men of my kingdom are not able to make known to me the interpretation, but you are able, for the spirit of the holy gods is in you.”

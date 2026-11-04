@@ -4,7 +4,11 @@ type: passage-study
 aliases:
   - Ezekiel 36:22-38
 status: draft
-references: "[[Bible/26 — Ezekiel/Ezekiel|Ezekiel]]"
+passages:
+  - "[[Bible/26 — Ezekiel/Ezekiel|Ezekiel]]"
+  - "[[The LORD Will Pour Out His Spirit|Joel 2:28-32]]"
+subjects:
+  - "[[Holy Spirit]]"
 ---
 #### I Will Put My Spirit Within You
 <sup>22</sup> “Therefore say to the house of Israel, Thus says the Lord GOD: It is not for your sake, O house of Israel, that I am about to act, but for the sake of my holy name, which you have profaned among the nations to which you came. <sup>23</sup> And I will vindicate the holiness of my great name, which has been profaned among the nations, and which you have profaned among them. And the nations will know that I am the LORD, declares the Lord GOD, when through you I vindicate my holiness before their eyes. <sup>24</sup> I will take you from the nations and gather you from all the countries and bring you into your own land. <sup>25</sup> I will sprinkle clean water on you, and you shall be clean from all your uncleannesses, and from all your idols I will cleanse you. <sup>26</sup> And I will give you a new heart, and a new spirit I will put within you. And I will remove the heart of stone from your flesh and give you a heart of flesh. <sup>27</sup> And I will put my Spirit within you, and cause you to walk in my statutes and be careful to obey my rules. <sup>28</sup> You shall dwell in the land that I gave to your fathers, and you shall be my people, and I will be your God. <sup>29</sup> And I will deliver you from all your uncleannesses. And I will summon the grain and make it abundant and lay no famine upon you. <sup>30</sup> I will make the fruit of the tree and the increase of the field abundant, that you may never again suffer the disgrace of famine among the nations. <sup>31</sup> Then you will remember your evil ways, and your deeds that were not good, and you will loathe yourselves for your iniquities and your abominations. <sup>32</sup> It is not for your sake that I will act, declares the Lord GOD; let that be known to you. Be ashamed and confounded for your ways, O house of Israel. 

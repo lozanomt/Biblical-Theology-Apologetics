@@ -1,0 +1,15 @@
+---
+id: "Peter and John Before the Council"
+type: passage
+book: "[[Acts]]"
+translation: ESV
+aliases:
+  - "Acts 4:1-22"
+  - "Peter and John Before the Council"
+  - "Acts 4:1-22 (Peter and John Before the Council)"
+status: draft
+---
+#### Peter and John Before the Council
+**4** <sup>1</sup> And as they were speaking to the people, the priests and the captain of the temple and the Sadducees came upon them, <sup>2</sup> greatly annoyed because they were teaching the people and proclaiming in Jesus the resurrection from the dead. <sup>3</sup> And they arrested them and put them in custody until the next day, for it was already evening. <sup>4</sup> But many of those who had heard the word believed, and the number of the men came to about five thousand. 
+<sup>5</sup> On the next day their rulers and elders and scribes gathered together in Jerusalem, <sup>6</sup> with Annas the high priest and Caiaphas and John and Alexander, and all who were of the high-priestly family. <sup>7</sup> And when they had set them in the midst, they inquired, “By what power or by what name did you do this?” <sup>8</sup> Then Peter, filled with the Holy Spirit, said to them, “Rulers of the people and elders, <sup>9</sup> if we are being examined today concerning a good deed done to a crippled man, by what means this man has been healed, <sup>10</sup> let it be known to all of you and to all the people of Israel that by the name of Jesus Christ of Nazareth, whom you crucified, whom God raised from the dead—by him this man is standing before you well. <sup>11</sup> This Jesus is the stone that was rejected by you, the builders, which has become the cornerstone. <sup>12</sup> And there is salvation in no one else, for there is no other name under heaven given among men by which we must be saved.” 
+<sup>13</sup> Now when they saw the boldness of Peter and John, and perceived that they were uneducated, common men, they were astonished. And they recognized that they had been with Jesus. <sup>14</sup> But seeing the man who was healed standing beside them, they had nothing to say in opposition. <sup>15</sup> But when they had commanded them to leave the council, they conferred with one another, <sup>16</sup> saying, “What shall we do with these men? For that a notable sign has been performed through them is evident to all the inhabitants of Jerusalem, and we cannot deny it. <sup>17</sup> But in order that it may spread no further among the people, let us warn them to speak no more to anyone in this name.” <sup>18</sup> So they called them and charged them not to speak or teach at all in the name of Jesus. <sup>19</sup> But Peter and John answered them, “Whether it is right in the sight of God to listen to you rather than to God, you must judge, <sup>20</sup> for we cannot but speak of what we have seen and heard.” <sup>21</sup> And when they had further threatened them, they let them go, finding no way to punish them, because of the people, for all were praising God for what had happened. <sup>22</sup> For the man on whom this sign of healing was performed was more than forty years old.

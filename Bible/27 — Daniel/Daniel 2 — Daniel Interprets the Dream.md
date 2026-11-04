@@ -1,0 +1,14 @@
+---
+id: "Daniel Interprets the Dream"
+type: passage
+book: "[[Daniel]]"
+translation: ESV
+aliases:
+  - "Daniel 2:31-45"
+  - "Daniel Interprets the Dream"
+  - "Daniel 2:31-45 (Daniel Interprets the Dream)"
+status: draft
+---
+#### Daniel Interprets the Dream
+<sup>31</sup> “You saw, O king, and behold, a great image. This image, mighty and of exceeding brightness, stood before you, and its appearance was frightening. <sup>32</sup> The head of this image was of fine gold, its chest and arms of silver, its middle and thighs of bronze, <sup>33</sup> its legs of iron, its feet partly of iron and partly of clay. <sup>34</sup> As you looked, a stone was cut out by no human hand, and it struck the image on its feet of iron and clay, and broke them in pieces. <sup>35</sup> Then the iron, the clay, the bronze, the silver, and the gold, all together were broken in pieces, and became like the chaff of the summer threshing floors; and the wind carried them away, so that not a trace of them could be found. But the stone that struck the image became a great mountain and filled the whole earth. 
+<sup>36</sup> “This was the dream. Now we will tell the king its interpretation. <sup>37</sup> You, O king, the king of kings, to whom the God of heaven has given the kingdom, the power, and the might, and the glory, <sup>38</sup> and into whose hand he has given, wherever they dwell, the children of man, the beasts of the field, and the birds of the heavens, making you rule over them all—you are the head of gold. <sup>39</sup> Another kingdom inferior to you shall arise after you, and yet a third kingdom of bronze, which shall rule over all the earth. <sup>40</sup> And there shall be a fourth kingdom, strong as iron, because iron breaks to pieces and shatters all things. And like iron that crushes, it shall break and crush all these. <sup>41</sup> And as you saw the feet and toes, partly of potter’s clay and partly of iron, it shall be a divided kingdom, but some of the firmness of iron shall be in it, just as you saw iron mixed with the soft clay. <sup>42</sup> And as the toes of the feet were partly iron and partly clay, so the kingdom shall be partly strong and partly brittle. <sup>43</sup> As you saw the iron mixed with soft clay, so they will mix with one another in marriage, but they will not hold together, just as iron does not mix with clay. <sup>44</sup> And in the days of those kings the God of heaven will set up a kingdom that shall never be destroyed, nor shall the kingdom be left to another people. It shall break in pieces all these kingdoms and bring them to an end, and it shall stand forever, <sup>45</sup> just as you saw that a stone was cut from a mountain by no human hand, and that it broke in pieces the iron, the bronze, the clay, the silver, and the gold. A great God has made known to the king what shall be after this. The dream is certain, and its interpretation sure.”

@@ -1,0 +1,16 @@
+---
+id: "The LORD Will Restore Israel"
+type: passage
+book: "[[Ezekiel]]"
+translation: ESV
+aliases:
+  - "Ezekiel 20:33-49"
+  - "The LORD Will Restore Israel"
+  - "Ezekiel 20:33-49 (The LORD Will Restore Israel)"
+status: draft
+---
+#### The LORD Will Restore Israel
+<sup>33</sup> “As I live, declares the Lord GOD, surely with a mighty hand and an outstretched arm and with wrath poured out I will be king over you. <sup>34</sup> I will bring you out from the peoples and gather you out of the countries where you are scattered, with a mighty hand and an outstretched arm, and with wrath poured out. <sup>35</sup> And I will bring you into the wilderness of the peoples, and there I will enter into judgment with you face to face. <sup>36</sup> As I entered into judgment with your fathers in the wilderness of the land of Egypt, so I will enter into judgment with you, declares the Lord GOD. <sup>37</sup> I will make you pass under the rod, and I will bring you into the bond of the covenant. <sup>38</sup> I will purge out the rebels from among you, and those who transgress against me. I will bring them out of the land where they sojourn, but they shall not enter the land of Israel. Then you will know that I am the LORD. 
+<sup>39</sup> “As for you, O house of Israel, thus says the Lord GOD: Go serve every one of you his idols, now and hereafter, if you will not listen to me; but my holy name you shall no more profane with your gifts and your idols. 
+<sup>40</sup> “For on my holy mountain, the mountain height of Israel, declares the Lord GOD, there all the house of Israel, all of them, shall serve me in the land. There I will accept them, and there I will require your contributions and the choicest of your gifts, with all your sacred offerings. <sup>41</sup> As a pleasing aroma I will accept you, when I bring you out from the peoples and gather you out of the countries where you have been scattered. And I will manifest my holiness among you in the sight of the nations. <sup>42</sup> And you shall know that I am the LORD, when I bring you into the land of Israel, the country that I swore to give to your fathers. <sup>43</sup> And there you shall remember your ways and all your deeds with which you have defiled yourselves, and you shall loathe yourselves for all the evils that you have committed. <sup>44</sup> And you shall know that I am the LORD, when I deal with you for my name’s sake, not according to your evil ways, nor according to your corrupt deeds, O house of Israel, declares the Lord GOD.” 
+<sup>45</sup>  And the word of the LORD came to me: <sup>46</sup> “Son of man, set your face toward the southland; preach against the south, and prophesy against the forest land in the Negeb. <sup>47</sup> Say to the forest of the Negeb, Hear the word of the LORD: Thus says the Lord GOD, Behold, I will kindle a fire in you, and it shall devour every green tree in you and every dry tree. The blazing flame shall not be quenched, and all faces from south to north shall be scorched by it. <sup>48</sup> All flesh shall see that I the LORD have kindled it; it shall not be quenched.” <sup>49</sup> Then I said, “Ah, Lord GOD! They are saying of me, ‘Is he not a maker of parables?’ ”

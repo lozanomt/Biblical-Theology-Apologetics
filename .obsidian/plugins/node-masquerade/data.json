@@ -1,0 +1,10 @@
+{
+  "numberOfCharacters": null,
+  "ellipsis": "…",
+  "showOnlyFileName": false,
+  "noExtension": false,
+  "usePropertiesForName": [
+    "id"
+  ],
+  "enable": true
+}

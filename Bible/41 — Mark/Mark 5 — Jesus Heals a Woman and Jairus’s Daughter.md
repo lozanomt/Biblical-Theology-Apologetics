@@ -1,0 +1,15 @@
+---
+id: "Jesus Heals a Woman and Jairus’s Daughter"
+type: passage
+book: "[[Mark]]"
+translation: ESV
+aliases:
+  - "Mark 5:21-43"
+  - "Jesus Heals a Woman and Jairus’s Daughter"
+  - "Mark 5:21-43 (Jesus Heals a Woman and Jairus’s Daughter)"
+status: draft
+---
+#### Jesus Heals a Woman and Jairus’s Daughter
+<sup>21</sup> And when Jesus had crossed again in the boat to the other side, a great crowd gathered about him, and he was beside the sea. <sup>22</sup> Then came one of the rulers of the synagogue, Jairus by name, and seeing him, he fell at his feet <sup>23</sup> and implored him earnestly, saying, “My little daughter is at the point of death. Come and lay your hands on her, so that she may be made well and live.” <sup>24</sup> And he went with him. 
+And a great crowd followed him and thronged about him. <sup>25</sup> And there was a woman who had had a discharge of blood for twelve years, <sup>26</sup> and who had suffered much under many physicians, and had spent all that she had, and was no better but rather grew worse. <sup>27</sup> She had heard the reports about Jesus and came up behind him in the crowd and touched his garment. <sup>28</sup> For she said, “If I touch even his garments, I will be made well.” <sup>29</sup> And immediately the flow of blood dried up, and she felt in her body that she was healed of her disease. <sup>30</sup> And Jesus, perceiving in himself that power had gone out from him, immediately turned about in the crowd and said, “Who touched my garments?” <sup>31</sup> And his disciples said to him, “You see the crowd pressing around you, and yet you say, ‘Who touched me?’ ” <sup>32</sup> And he looked around to see who had done it. <sup>33</sup> But the woman, knowing what had happened to her, came in fear and trembling and fell down before him and told him the whole truth. <sup>34</sup> And he said to her, “Daughter, your faith has made you well; go in peace, and be healed of your disease.” 
+<sup>35</sup> While he was still speaking, there came from the ruler’s house some who said, “Your daughter is dead. Why trouble the Teacher any further?” <sup>36</sup> But overhearing what they said, Jesus said to the ruler of the synagogue, “Do not fear, only believe.” <sup>37</sup> And he allowed no one to follow him except Peter and James and John the brother of James. <sup>38</sup> They came to the house of the ruler of the synagogue, and Jesus saw a commotion, people weeping and wailing loudly. <sup>39</sup> And when he had entered, he said to them, “Why are you making a commotion and weeping? The child is not dead but sleeping.” <sup>40</sup> And they laughed at him. But he put them all outside and took the child’s father and mother and those who were with him and went in where the child was. <sup>41</sup> Taking her by the hand he said to her, “Talitha cumi,” which means, “Little girl, I say to you, arise.” <sup>42</sup> And immediately the girl got up and began walking (for she was twelve years of age), and they were immediately overcome with amazement. <sup>43</sup> And he strictly charged them that no one should know this, and told them to give her something to eat.

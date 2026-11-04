@@ -1,17 +1,24 @@
+---
+id: Hebrews
+translation: ESV
+type: scripture
+aliases:
+status: draft
+---
 #### Introduction
 The letter to the Hebrews was written to encourage Christians in a time of trial. It does so by focusing on the absolute supremacy and sufficiency of Jesus Christ. While God spoke in the past “many times and in many ways,” he has now spoken to us “by his Son,” Jesus Christ, who is the “exact imprint” of God’s nature and who “upholds the universe by the word of his power” (1:1–3). Jesus accomplished complete salvation for all who trust in him (1:1–10:18). We dare not “neglect such a great salvation” (2:3; 5:12–6:20; 10:19–39). Rather, in our faith and in our everyday living, we should imitate the example of Christ and of those on the honor roll of faith (chs. 11–13). This letter, whose author is unknown, was probably written between A.D. 60 and 70.
 
 #### The Supremacy of God’s Son
-**1** <sup>1 </sup>Long ago, at many times and in many ways, God spoke to our fathers by the prophets, <sup>2</sup> but in these last days he has spoken to us by his Son, whom he appointed the heir of all things, through whom also he created the world. <sup>3</sup> He is the radiance of the glory of God and the exact imprint of his nature, and he upholds the universe by the word of his power. After making purification for sins, he sat down at the right hand of the Majesty on high, <sup>4</sup> having become as much superior to angels as the name he has inherited is more excellent than theirs. 
+**1** <sup>1</sup>Long ago, at many times and in many ways, God spoke to our fathers by the prophets, <sup>2</sup> but in these last days he has spoken to us by his Son, whom he appointed the heir of all things, through whom also he created the world. <sup>3</sup> He is the radiance of the glory of God and the exact imprint of his nature, and he upholds the universe by the word of his power. After making purification for sins, he sat down at the right hand of the Majesty on high, <sup>4</sup> having become as much superior to angels as the name he has inherited is more excellent than theirs. 
 <sup>5</sup> For to which of the angels did God ever say, 
 
         “You are my Son, 
-		      today I have begotten you”? 
+        today I have begotten you”? 
 
 Or again, 
 
         “I will be to him a father, 
-		      and he shall be to me a son”? 
+        and he shall be to me a son”? 
 
 <sup>6</sup> And again, when he brings the firstborn into the world, he says, 
 
@@ -20,31 +27,31 @@ Or again,
 <sup>7</sup> Of the angels he says, 
 
         “He makes his angels winds, 
-		      and his ministers a flame of fire.” 
+        and his ministers a flame of fire.” 
 
 <sup>8</sup> But of the Son he says, 
 
         “Your throne, O God, is forever and ever, 
-		      the scepter of uprightness is the scepter of your kingdom. 
-        <sup>9</sup> You have loved righteousness and hated wickedness; 
-              therefore God, your God, has anointed you 
-		      with the oil of gladness beyond your companions.” 
+        the scepter of uprightness is the scepter of your kingdom. 
+<sup>9</sup>    You have loved righteousness and hated wickedness; 
+        therefore God, your God, has anointed you 
+        with the oil of gladness beyond your companions.” 
 
 <sup>10</sup> And, 
 
         “You, Lord, laid the foundation of the earth in the beginning, 
-		      and the heavens are the work of your hands; 
-        <sup>11</sup> they will perish, but you remain; 
-		      they will all wear out like a garment, 
-        <sup>12</sup> like a robe you will roll them up, 
-		      like a garment they will be changed. 
+        and the heavens are the work of your hands; 
+<sup>11</sup>    they will perish, but you remain; 
+        they will all wear out like a garment, 
+<sup>12</sup>    like a robe you will roll them up, 
+        like a garment they will be changed. 
         But you are the same, 
-		      and your years will have no end.” 
+        and your years will have no end.” 
 
 <sup>13</sup> And to which of the angels has he ever said, 
 
         “Sit at my right hand 
-		      until I make your enemies a footstool for your feet”? 
+        until I make your enemies a footstool for your feet”? 
 
 <sup>14</sup> Are they not all ministering spirits sent out to serve for the sake of those who are to inherit salvation? 
 
@@ -55,16 +62,16 @@ Or again,
 <sup>5</sup> For it was not to angels that God subjected the world to come, of which we are speaking. <sup>6</sup> It has been testified somewhere, 
 
         “What is man, that you are mindful of him, 
-		      or the son of man, that you care for him? 
-        <sup>7</sup> You made him for a little while lower than the angels; 
-		      you have crowned him with glory and honor, 
-        <sup>8</sup> putting everything in subjection under his feet.” 
+        or the son of man, that you care for him? 
+<sup>7</sup>    You made him for a little while lower than the angels; 
+        you have crowned him with glory and honor, 
+<sup>8</sup>    putting everything in subjection under his feet.” 
 
 Now in putting everything in subjection to him, he left nothing outside his control. At present, we do not yet see everything in subjection to him. <sup>9</sup> But we see him who for a little while was made lower than the angels, namely Jesus, crowned with glory and honor because of the suffering of death, so that by the grace of God he might taste death for everyone. 
 <sup>10</sup> For it was fitting that he, for whom and by whom all things exist, in bringing many sons to glory, should make the founder of their salvation perfect through suffering. <sup>11</sup> For he who sanctifies and those who are sanctified all have one source. That is why he is not ashamed to call them brothers, <sup>12</sup> saying, 
 
         “I will tell of your name to my brothers; 
-		      in the midst of the congregation I will sing your praise.” 
+        in the midst of the congregation I will sing your praise.” 
 
 <sup>13</sup> And again, 
 
@@ -83,22 +90,22 @@ And again,
 <sup>7</sup> Therefore, as the Holy Spirit says, 
 
         “Today, if you hear his voice, 
-        <sup>8</sup> do not harden your hearts as in the rebellion, 
-		      on the day of testing in the wilderness, 
-        <sup>9</sup> where your fathers put me to the test 
-		      and saw my works for forty years. 
-        <sup>10</sup> Therefore I was provoked with that generation, 
+<sup>8</sup>    do not harden your hearts as in the rebellion, 
+        on the day of testing in the wilderness, 
+<sup>9</sup>    where your fathers put me to the test 
+        and saw my works for forty years. 
+<sup>10</sup>    Therefore I was provoked with that generation, 
         and said, ‘They always go astray in their heart; 
-		      they have not known my ways.’ 
-        <sup>11</sup> As I swore in my wrath, 
-		      ‘They shall not enter my rest.’ ” 
+        they have not known my ways.’ 
+<sup>11</sup>    As I swore in my wrath, 
+        ‘They shall not enter my rest.’ ” 
 
 <sup>12</sup> Take care, brothers, lest there be in any of you an evil, unbelieving heart, leading you to fall away from the living God. <sup>13</sup> But exhort one another every day, as long as it is called “today,” that none of you may be hardened by the deceitfulness of sin. <sup>14</sup> For we have come to share in Christ, if indeed we hold our original confidence firm to the end. <sup>15</sup> As it is said, 
 
         “Today, if you hear his voice, 
         do not harden your hearts as in the rebellion.” 
 
-<sup>16</sup> For who were those who heard and yet rebelled? Was it not all those who left Egypt led by Moses? <sup>17</sup> And with whom was he provoked for forty years? Was it not with those who sinned, whose bodies fell in the wilderness? 18 And to whom did he swear that they would not enter his rest, but to those who were disobedient? 19 So we see that they were unable to enter because of unbelief. 
+<sup>16</sup> For who were those who heard and yet rebelled? Was it not all those who left Egypt led by Moses? <sup>17</sup> And with whom was he provoked for forty years? Was it not with those who sinned, whose bodies fell in the wilderness? <sup>18</sup> And to whom did he swear that they would not enter his rest, but to those who were disobedient? <sup>19</sup> So we see that they were unable to enter because of unbelief. 
 **4** <sup>1</sup> Therefore, while the promise of entering his rest still stands, let us fear lest any of you should seem to have failed to reach it. <sup>2</sup> For good news came to us just as to them, but the message they heard did not benefit them, because they were not united by faith with those who listened. <sup>3</sup> For we who have believed enter that rest, as he has said, 
 
         “As I swore in my wrath, 
@@ -122,12 +129,12 @@ although his works were finished from the foundation of the world. <sup>4</sup>�
 <sup>5</sup> So also Christ did not exalt himself to be made a high priest, but was appointed by him who said to him, 
 
         “You are my Son, 
-		      today I have begotten you”; 
+        today I have begotten you”; 
 
 <sup>6</sup> as he says also in another place, 
 
-	    “You are a priest forever, 
-		      after the order of Melchizedek.” 
+        “You are a priest forever, 
+        after the order of Melchizedek.” 
 
 <sup>7</sup> In the days of his flesh, Jesus offered up prayers and supplications, with loud cries and tears, to him who was able to save him from death, and he was heard because of his reverence. <sup>8</sup> Although he was a son, he learned obedience through what he suffered. <sup>9</sup> And being made perfect, he became the source of eternal salvation to all who obey him, <sup>10</sup> being designated by God a high priest after the order of Melchizedek. 
 
@@ -148,13 +155,13 @@ although his works were finished from the foundation of the world. <sup>4</sup>�
 <sup>15</sup> This becomes even more evident when another priest arises in the likeness of Melchizedek, <sup>16</sup> who has become a priest, not on the basis of a legal requirement concerning bodily descent, but by the power of an indestructible life. <sup>17</sup> For it is witnessed of him, 
 
         “You are a priest forever, 
-		      after the order of Melchizedek.” 
+        after the order of Melchizedek.” 
 
 <sup>18</sup> For on the one hand, a former commandment is set aside because of its weakness and uselessness <sup>19</sup> (for the law made nothing perfect); but on the other hand, a better hope is introduced, through which we draw near to God. 
 <sup>20</sup> And it was not without an oath. For those who formerly became priests were made such without an oath, <sup>21</sup> but this one was made a priest with an oath by the one who said to him: 
 
         “The Lord has sworn 
-		      and will not change his mind, 
+        and will not change his mind, 
         ‘You are a priest forever.’ ” 
 
 <sup>22</sup> This makes Jesus the guarantor of a better covenant. 
@@ -166,25 +173,25 @@ although his works were finished from the foundation of the world. <sup>4</sup>�
 <sup>8</sup> For he finds fault with them when he says: 
 
         “Behold, the days are coming, declares the Lord, 
-		      when I will establish a new covenant with the house of Israel 
-		      and with the house of Judah, 
-        <sup>9</sup> not like the covenant that I made with their fathers 
-		      on the day when I took them by the hand 
-		      to bring them out of the land of Egypt. 
+        when I will establish a new covenant with the house of Israel 
+        and with the house of Judah, 
+<sup>9</sup>    not like the covenant that I made with their fathers 
+        on the day when I took them by the hand 
+        to bring them out of the land of Egypt. 
         For they did not continue in my covenant, 
-		      and so I showed no concern for them, declares the Lord. 
-        <sup>10</sup> For this is the covenant that I will make with the house of Israel 
-		      after those days, declares the Lord: 
+        and so I showed no concern for them, declares the Lord. 
+<sup>10</sup>    For this is the covenant that I will make with the house of Israel 
+        after those days, declares the Lord: 
         I will put my laws into their minds, 
-		      and write them on their hearts, 
+        and write them on their hearts, 
         and I will be their God, 
-		      and they shall be my people. 
-        <sup>11</sup> And they shall not teach, each one his neighbor 
-		      and each one his brother, saying, ‘Know the Lord,’ 
+        and they shall be my people. 
+<sup>11</sup>    And they shall not teach, each one his neighbor 
+        and each one his brother, saying, ‘Know the Lord,’ 
         for they shall all know me, 
-		      from the least of them to the greatest. 
-        <sup>12</sup> For I will be merciful toward their iniquities, 
-		      and I will remember their sins no more.” 
+        from the least of them to the greatest. 
+<sup>12</sup>    For I will be merciful toward their iniquities, 
+        and I will remember their sins no more.” 
 
 <sup>13</sup> In speaking of a new covenant, he makes the first one obsolete. And what is becoming obsolete and growing old is ready to vanish away. 
 
@@ -202,20 +209,20 @@ although his works were finished from the foundation of the world. <sup>4</sup>�
 <sup>5</sup> Consequently, when Christ came into the world, he said, 
 
         “Sacrifices and offerings you have not desired, 
-		      but a body have you prepared for me; 
-        <sup>6</sup> in burnt offerings and sin offerings 
-		      you have taken no pleasure. 
-        <sup>7</sup> Then I said, ‘Behold, I have come to do your will, O God, 
-		      as it is written of me in the scroll of the book.’ ” 
+        but a body have you prepared for me; 
+<sup>6</sup>    in burnt offerings and sin offerings 
+        you have taken no pleasure. 
+<sup>7</sup>    Then I said, ‘Behold, I have come to do your will, O God, 
+        as it is written of me in the scroll of the book.’ ” 
 
 <sup>8</sup> When he said above, “You have neither desired nor taken pleasure in sacrifices and offerings and burnt offerings and sin offerings” (these are offered according to the law), <sup>9</sup> then he added, “Behold, I have come to do your will.” He does away with the first in order to establish the second. <sup>10</sup> And by that will we have been sanctified through the offering of the body of Jesus Christ once for all. 
 <sup>11</sup> And every priest stands daily at his service, offering repeatedly the same sacrifices, which can never take away sins. <sup>12</sup> But when Christ had offered for all time a single sacrifice for sins, he sat down at the right hand of God, <sup>13</sup> waiting from that time until his enemies should be made a footstool for his feet. <sup>14</sup> For by a single offering he has perfected for all time those who are being sanctified. 
 <sup>15</sup> And the Holy Spirit also bears witness to us; for after saying, 
 
-        <sup>16</sup> “This is the covenant that I will make with them 
-		      after those days, declares the Lord: 
+<sup>16</sup>    “This is the covenant that I will make with them 
+        after those days, declares the Lord: 
         I will put my laws on their hearts, 
-		      and write them on their minds,” 
+        and write them on their minds,” 
 
 <sup>17</sup> then he adds, 
 
@@ -229,9 +236,9 @@ although his works were finished from the foundation of the world. <sup>4</sup>�
 <sup>32</sup> But recall the former days when, after you were enlightened, you endured a hard struggle with sufferings, <sup>33</sup> sometimes being publicly exposed to reproach and affliction, and sometimes being partners with those so treated. <sup>34</sup> For you had compassion on those in prison, and you joyfully accepted the plundering of your property, since you knew that you yourselves had a better possession and an abiding one. <sup>35</sup> Therefore do not throw away your confidence, which has a great reward. <sup>36</sup> For you have need of endurance, so that when you have done the will of God you may receive what is promised. <sup>37</sup> For, 
 
         “Yet a little while, 
-		      and the coming one will come and will not delay; 
-        <sup>38</sup> but my righteous one shall live by faith, 
-		      and if he shrinks back, 
+        and the coming one will come and will not delay; 
+<sup>38</sup>    but my righteous one shall live by faith, 
+        and if he shrinks back, 
         my soul has no pleasure in him.” 
 
 <sup>39</sup> But we are not of those who shrink back and are destroyed, but of those who have faith and preserve their souls. 
@@ -254,25 +261,25 @@ although his works were finished from the foundation of the world. <sup>4</sup>�
 <sup>3</sup> Consider him who endured from sinners such hostility against himself, so that you may not grow weary or fainthearted. <sup>4</sup> In your struggle against sin you have not yet resisted to the point of shedding your blood. <sup>5</sup> And have you forgotten the exhortation that addresses you as sons? 
 
         “My son, do not regard lightly the discipline of the Lord, 
-		      nor be weary when reproved by him. 
-        <sup>6</sup> For the Lord disciplines the one he loves, 
-		      and chastises every son whom he receives.” 
+        nor be weary when reproved by him. 
+<sup>6</sup>    For the Lord disciplines the one he loves, 
+        and chastises every son whom he receives.” 
 
-<sup>7</sup> It is for discipline that you have to endure. God is treating you as sons. For what son is there whom his father does not discipline? <sup>8</sup> If you are left without discipline, in which all have participated, then you are illegitimate children and not sons. <sup>9</sup> Besides this, we have had earthly fathers who disciplined us and we respected them. Shall we not much more be subject to the Father of spirits and live? 10 For they disciplined us for a short time as it seemed best to them, but he disciplines us for our good, that we may share his holiness. <sup>11</sup> For the moment all discipline seems painful rather than pleasant, but later it yields the peaceful fruit of righteousness to those who have been trained by it. 
+<sup>7</sup> It is for discipline that you have to endure. God is treating you as sons. For what son is there whom his father does not discipline? <sup>8</sup> If you are left without discipline, in which all have participated, then you are illegitimate children and not sons. <sup>9</sup> Besides this, we have had earthly fathers who disciplined us and we respected them. Shall we not much more be subject to the Father of spirits and live? <sup>10</sup> For they disciplined us for a short time as it seemed best to them, but he disciplines us for our good, that we may share his holiness. <sup>11</sup> For the moment all discipline seems painful rather than pleasant, but later it yields the peaceful fruit of righteousness to those who have been trained by it. 
 <sup>12</sup> Therefore lift your drooping hands and strengthen your weak knees, <sup>13</sup> and make straight paths for your feet, so that what is lame may not be put out of joint but rather be healed. <sup>14</sup> Strive for peace with everyone, and for the holiness without which no one will see the Lord. <sup>15</sup> See to it that no one fails to obtain the grace of God; that no “root of bitterness” springs up and causes trouble, and by it many become defiled; <sup>16</sup> that no one is sexually immoral or unholy like Esau, who sold his birthright for a single meal. <sup>17</sup> For you know that afterward, when he desired to inherit the blessing, he was rejected, for he found no chance to repent, though he sought it with tears. 
 
 #### A Kingdom That Cannot Be Shaken
-<sup>18</sup> For you have not come to what may be touched, a blazing fire and darkness and gloom and a tempest <sup>19</sup> and the sound of a trumpet and a voice whose words made the hearers beg that no further messages be spoken to them. <sup>20</sup> For they could not endure the order that was given, “If even a beast touches the mountain, it shall be stoned.” 21 Indeed, so terrifying was the sight that Moses said, “I tremble with fear.” <sup>22</sup> But you have come to Mount Zion and to the city of the living God, the heavenly Jerusalem, and to innumerable angels in festal gathering, <sup>23</sup> and to the assembly of the firstborn who are enrolled in heaven, and to God, the judge of all, and to the spirits of the righteous made perfect, <sup>24</sup> and to Jesus, the mediator of a new covenant, and to the sprinkled blood that speaks a better word than the blood of Abel. 
+<sup>18</sup> For you have not come to what may be touched, a blazing fire and darkness and gloom and a tempest <sup>19</sup> and the sound of a trumpet and a voice whose words made the hearers beg that no further messages be spoken to them. <sup>20</sup> For they could not endure the order that was given, “If even a beast touches the mountain, it shall be stoned.” <sup>21</sup> Indeed, so terrifying was the sight that Moses said, “I tremble with fear.” <sup>22</sup> But you have come to Mount Zion and to the city of the living God, the heavenly Jerusalem, and to innumerable angels in festal gathering, <sup>23</sup> and to the assembly of the firstborn who are enrolled in heaven, and to God, the judge of all, and to the spirits of the righteous made perfect, <sup>24</sup> and to Jesus, the mediator of a new covenant, and to the sprinkled blood that speaks a better word than the blood of Abel. 
 <sup>25</sup> See that you do not refuse him who is speaking. For if they did not escape when they refused him who warned them on earth, much less will we escape if we reject him who warns from heaven. <sup>26</sup> At that time his voice shook the earth, but now he has promised, “Yet once more I will shake not only the earth but also the heavens.” <sup>27</sup> This phrase, “Yet once more,” indicates the removal of things that are shaken—that is, things that have been made—in order that the things that cannot be shaken may remain. <sup>28</sup> Therefore let us be grateful for receiving a kingdom that cannot be shaken, and thus let us offer to God acceptable worship, with reverence and awe, <sup>29</sup> for our God is a consuming fire. 
 
 #### Sacrifices Pleasing to God
 **13** <sup>1</sup> Let brotherly love continue. <sup>2</sup> Do not neglect to show hospitality to strangers, for thereby some have entertained angels unawares. <sup>3</sup> Remember those who are in prison, as though in prison with them, and those who are mistreated, since you also are in the body. <sup>4</sup> Let marriage be held in honor among all, and let the marriage bed be undefiled, for God will judge the sexually immoral and adulterous. <sup>5</sup> Keep your life free from love of money, and be content with what you have, for he has said, “I will never leave you nor forsake you.” <sup>6</sup> So we can confidently say, 
 
         “The Lord is my helper; 
-		      I will not fear; 
+        I will not fear; 
         what can man do to me?” 
 
-<sup>7</sup> Remember your leaders, those who spoke to you the word of God. Consider the outcome of their way of life, and imitate their faith. 8 Jesus Christ is the same yesterday and today and forever. <sup>9</sup> Do not be led away by diverse and strange teachings, for it is good for the heart to be strengthened by grace, not by foods, which have not benefited those devoted to them. <sup>10</sup> We have an altar from which those who serve the tent have no right to eat. <sup>11</sup> For the bodies of those animals whose blood is brought into the holy places by the high priest as a sacrifice for sin are burned outside the camp. <sup>12</sup> So Jesus also suffered outside the gate in order to sanctify the people through his own blood. <sup>13</sup> Therefore let us go to him outside the camp and bear the reproach he endured. <sup>14</sup> For here we have no lasting city, but we seek the city that is to come. <sup>15</sup> Through him then let us continually offer up a sacrifice of praise to God, that is, the fruit of lips that acknowledge his name. <sup>16</sup> Do not neglect to do good and to share what you have, for such sacrifices are pleasing to God. 
+<sup>7</sup> Remember your leaders, those who spoke to you the word of God. Consider the outcome of their way of life, and imitate their faith. <sup>8</sup> Jesus Christ is the same yesterday and today and forever. <sup>9</sup> Do not be led away by diverse and strange teachings, for it is good for the heart to be strengthened by grace, not by foods, which have not benefited those devoted to them. <sup>10</sup> We have an altar from which those who serve the tent have no right to eat. <sup>11</sup> For the bodies of those animals whose blood is brought into the holy places by the high priest as a sacrifice for sin are burned outside the camp. <sup>12</sup> So Jesus also suffered outside the gate in order to sanctify the people through his own blood. <sup>13</sup> Therefore let us go to him outside the camp and bear the reproach he endured. <sup>14</sup> For here we have no lasting city, but we seek the city that is to come. <sup>15</sup> Through him then let us continually offer up a sacrifice of praise to God, that is, the fruit of lips that acknowledge his name. <sup>16</sup> Do not neglect to do good and to share what you have, for such sacrifices are pleasing to God. 
 <sup>17</sup> Obey your leaders and submit to them, for they are keeping watch over your souls, as those who will have to give an account. Let them do this with joy and not with groaning, for that would be of no advantage to you. 
 <sup>18</sup> Pray for us, for we are sure that we have a clear conscience, desiring to act honorably in all things. <sup>19</sup> I urge you the more earnestly to do this in order that I may be restored to you the sooner. 
 

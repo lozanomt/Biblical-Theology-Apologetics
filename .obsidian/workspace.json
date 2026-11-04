@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "9b0fe99103c0c1b3",
+        "id": "a624d1160cabe4c0",
         "type": "tabs",
         "children": [
           {
-            "id": "f6281d6936cbdca4",
+            "id": "87050d7a8b97d819",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Ontology/17 — Biblical Persons and Groups/Human Individuals/Egypt (person - Genesis 10.6).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Egypt (person - Genesis 10.6)"
             }
           }
         ]
@@ -79,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 465.5
   },
   "right": {
     "id": "65eac3c11a2ff56b",
@@ -192,47 +196,83 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "open-vscode:VS Code": false
+      "open-vscode:VS Code": false,
+      "obsidian42-brat:BRAT": false
     }
   },
-  "active": "f6281d6936cbdca4",
+  "floating": {
+    "id": "367fd54b17b95817",
+    "type": "floating",
+    "children": [
+      {
+        "id": "1f77467c2842b798",
+        "type": "window",
+        "children": [
+          {
+            "id": "59df5fd66aa57534",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "60f8995d735ffc5c",
+                "type": "leaf",
+                "state": {
+                  "type": "graph",
+                  "state": {},
+                  "icon": "lucide-git-fork",
+                  "title": "Graph view"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 333,
+        "y": 20,
+        "width": 1332,
+        "height": 1040,
+        "maximize": true,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "60f8995d735ffc5c",
   "lastOpenFiles": [
-    "Bible/29 — Joel/Passage Studies/The Day of the LORD.md",
-    "Bible/29 — Joel/Joel.md",
-    "Bible/29 — Joel/Passage Studies",
-    "Lessons/Lesson 1 - Priesthood of Believers/Lesson 1 - The Priesthood of Believers.md",
-    "Bible/26 — Ezekiel/Passage Studies/I Will Put My Spirit Within You.md",
-    "Sources/Alton Garrison/A Spirit Empowered Church/Untitled.md",
+    "Ontology/17 — Biblical Persons and Groups/Human Individuals/Egypt (person - Genesis 10.6).md",
+    "Ontology/17 — Biblical Persons and Groups/Human Individuals/Eber (person - Genesis 10.21).md",
+    "Ontology/17 — Biblical Persons and Groups/Human Individuals/Ehi.md",
+    "Ontology/17 — Biblical Persons and Groups/Human Individuals/Ammishaddai.md",
+    "Ontology/17 — Biblical Persons and Groups/Human Individuals/Abimelech (person - Genesis 20.2).md",
+    "Ontology/17 — Biblical Persons and Groups/Human Individuals/Abimael.md",
+    "Ontology/17 — Biblical Persons and Groups/Human Individuals/Abihu.md",
+    "Ontology/17 — Biblical Persons and Groups/Human Individuals/Abidan.md",
+    "Ontology/17 — Biblical Persons and Groups/Human Individuals/Abida.md",
+    "Ontology/17 — Biblical Persons and Groups/Human Individuals/Abiasaph.md",
+    "Ontology/17 — Biblical Persons and Groups/Human Individuals/Abel.md",
+    "Ontology/17 — Biblical Persons and Groups/Human Individuals/Aaron.md",
+    "Ontology/17 — Biblical Persons and Groups/Human Individuals/Abraham.md",
+    "Bible/29 — Joel/Passage Studies/The LORD Will Pour Out His Spirit.md",
+    "Bible/01 — Genesis/Genesis 48 — Jacob Blesses Ephraim and Manasseh.md",
+    "Ontology/17 — Biblical Persons and Groups/Human Individuals/Abiram (person - Numbers 16.1).md",
+    "Bible/01 — Genesis/Genesis 14 — Abram Rescues Lot.md",
+    "Bible/01 — Genesis/Genesis 3 — The Fall.md",
+    "Bible/01 — Genesis/Genesis 2 — The Seventh Day, God Rests.md",
+    "Bible/01 — Genesis/Genesis 2 — The Creation of Man and Woman.md",
+    "Bible/01 — Genesis/Genesis 1 — The Creation of the World.md",
+    "Bible/01 — Genesis/Genesis 4 — Cain and Abel.md",
+    "Bible/01 — Genesis/Genesis 11 — Shem’s Descendants.md",
     "Bible/01 — Genesis/Genesis.md",
-    "Vault Guide.md",
+    "Bible/01 — Genesis/Genesis 28 — Jacob’s Dream.md",
+    "Bible/01 — Genesis/Genesis 30 — Jacob’s Prosperity.md",
+    "Ontology/18 — Biblical Geography and Sites/Named Sites and Landmarks",
+    "Lessons/Lesson 1 - Priesthood of Believers/Lesson 1 - Priesthood of Believers.canvas",
+    "Bible/29 — Joel/Passage Studies",
     "Sources/Dr. Michael S. Heiser/naked_bible_heiser_transcripts/NB-016-Heisers-Laws-for-Bible-Study-Learning-to-Study-the-Bible-Part-1.pdf",
-    "Bible/03 — Leviticus/Passage Studies/Consecration of Aaron and His Sons.md",
-    "Bible/03 — Leviticus/Passage Studies/The Death of Nadab and Abihu.md",
-    "Bible/24 — Jeremiah/Passage Studies/The New Covenant.md",
-    "Bible/26 — Ezekiel/Ezekiel.md",
     "Bible/26 — Ezekiel/Passage Studies",
-    "Templates/Passage Study.md",
-    "Bible/04 — Numbers/Passage Studies/The Sons of Aaron.md",
-    "Bible/24 — Jeremiah/Jeremiah.md",
     "Bible/24 — Jeremiah/Passage Studies",
     "Bible/04 — Numbers/Passage Studies",
-    "Bible/04 — Numbers/Numbers.md",
-    "Bible/03 — Leviticus/Leviticus.md",
-    "Bible/02 — Exodus/Exodus.md",
-    "Bible/02 — Exodus/Passage Studies/Consecration of the Priests.md",
-    "Bible/03 — Leviticus/Passage Studies/The Day of Atonement.md",
-    "Bible/03 — Leviticus/Passage Studies/The LORD Accepts Aaron’s Offering.md",
-    "Bible/02 — Exodus/Passage Studies/The Priests’ Garments.md",
-    "Bible/02 — Exodus/Passage Studies/The Glory of the LORD.md",
-    "Bible/02 — Exodus/Passage Studies/Israel at Mount Sinai.md",
-    "Bible/02 — Exodus/Passage Studies/Contributions for the Sanctuary.md",
-    "Bible/01 — Genesis/Passage Studies/The Seventh Day, God Rests.md",
-    "Bible/01 — Genesis/Passage Studies/The Fall.md",
     "Bible/03 — Leviticus/Passage Studies/Untitled",
     "Biblical Exegesis",
     "Bible/01 — Genesis/Passage Studies",
-    "Bible/58 — Hebrews/Passage Studies",
-    "Bible/03 — Leviticus/Passage Studies",
-    "Lessons/Lesson 1 - Priesthood of Believers/Lesson 1 - Priesthood of Believers.canvas"
+    "Bible/58 — Hebrews/Passage Studies"
   ]
 }

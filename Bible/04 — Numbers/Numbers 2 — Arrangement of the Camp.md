@@ -1,0 +1,19 @@
+---
+id: "Arrangement of the Camp"
+type: passage
+book: "[[Numbers]]"
+translation: ESV
+aliases:
+  - "Numbers 2:1-34"
+  - "Arrangement of the Camp"
+  - "Numbers 2:1-34 (Arrangement of the Camp)"
+status: draft
+---
+### Arrangement of the Camp
+**2** <sup>1</sup> The LORD spoke to Moses and Aaron, saying, <sup>2</sup> “The people of Israel shall camp each by his own standard, with the banners of their fathers’ houses. They shall camp facing the tent of meeting on every side. <sup>3</sup> Those to camp on the east side toward the sunrise shall be of the standard of the camp of Judah by their companies, the chief of the people of Judah being Nahshon the son of Amminadab, <sup>4</sup> his company as listed being 74,600. <sup>5</sup> Those to camp next to him shall be the tribe of Issachar, the chief of the people of Issachar being Nethanel the son of Zuar, <sup>6</sup> his company as listed being 54,400. <sup>7</sup> Then the tribe of Zebulun, the chief of the people of Zebulun being Eliab the son of Helon, <sup>8</sup> his company as listed being 57,400. <sup>9</sup> All those listed of the camp of Judah, by their companies, were 186,400. They shall set out first on the march. 
+<sup>10</sup> “On the south side shall be the standard of the camp of Reuben by their companies, the chief of the people of Reuben being Elizur the son of Shedeur, <sup>11</sup> his company as listed being 46,500. <sup>12</sup> And those to camp next to him shall be the tribe of Simeon, the chief of the people of Simeon being Shelumiel the son of Zurishaddai, <sup>13</sup> his company as listed being 59,300. <sup>14</sup> Then the tribe of Gad, the chief of the people of Gad being Eliasaph the son of Reuel, <sup>15</sup> his company as listed being 45,650. <sup>16</sup> All those listed of the camp of Reuben, by their companies, were 151,450. They shall set out second. 
+<sup>17</sup> “Then the tent of meeting shall set out, with the camp of the Levites in the midst of the camps; as they camp, so shall they set out, each in position, standard by standard. 
+<sup>18</sup> “On the west side shall be the standard of the camp of Ephraim by their companies, the chief of the people of Ephraim being Elishama the son of Ammihud, <sup>19</sup> his company as listed being 40,500. <sup>20</sup> And next to him shall be the tribe of Manasseh, the chief of the people of Manasseh being Gamaliel the son of Pedahzur, <sup>21</sup> his company as listed being 32,200. <sup>22</sup> Then the tribe of Benjamin, the chief of the people of Benjamin being Abidan the son of Gideoni, <sup>23</sup> his company as listed being 35,400. <sup>24</sup> All those listed of the camp of Ephraim, by their companies, were 108,100. They shall set out third on the march. 
+<sup>25</sup> “On the north side shall be the standard of the camp of Dan by their companies, the chief of the people of Dan being Ahiezer the son of Ammishaddai, <sup>26</sup> his company as listed being 62,700. <sup>27</sup> And those to camp next to him shall be the tribe of Asher, the chief of the people of Asher being Pagiel the son of Ochran, <sup>28</sup> his company as listed being 41,500. <sup>29</sup> Then the tribe of Naphtali, the chief of the people of Naphtali being Ahira the son of Enan, <sup>30</sup> his company as listed being 53,400. <sup>31</sup> All those listed of the camp of Dan were 157,600. They shall set out last, standard by standard.” 
+<sup>32</sup> These are the people of Israel as listed by their fathers’ houses. All those listed in the camps by their companies were 603,550. <sup>33</sup> But the Levites were not listed among the people of Israel, as the LORD commanded Moses. 
+<sup>34</sup> Thus did the people of Israel. According to all that the LORD commanded Moses, so they camped by their standards, and so they set out, each one in his clan, according to his fathers’ house.

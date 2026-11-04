@@ -1,0 +1,18 @@
+---
+id: "The Portion for the Prince"
+type: passage
+book: "[[Ezekiel]]"
+translation: ESV
+aliases:
+  - "Ezekiel 45:7-25"
+  - "The Portion for the Prince"
+  - "Ezekiel 45:7-25 (The Portion for the Prince)"
+status: draft
+---
+#### The Portion for the Prince
+<sup>7</sup> “And to the prince shall belong the land on both sides of the holy district and the property of the city, alongside the holy district and the property of the city, on the west and on the east, corresponding in length to one of the tribal portions, and extending from the western to the eastern boundary <sup>8</sup> of the land. It is to be his property in Israel. And my princes shall no more oppress my people, but they shall let the house of Israel have the land according to their tribes. 
+<sup>9</sup> “Thus says the Lord GOD: Enough, O princes of Israel! Put away violence and oppression, and execute justice and righteousness. Cease your evictions of my people, declares the Lord GOD. 
+<sup>10</sup> “You shall have just balances, a just ephah, and a just bath. <sup>11</sup> The ephah and the bath shall be of the same measure, the bath containing one tenth of a homer, and the ephah one tenth of a homer; the homer shall be the standard measure. <sup>12</sup> The shekel shall be twenty gerahs; twenty shekels plus twenty-five shekels plus fifteen shekels shall be your mina. 
+<sup>13</sup> “This is the offering that you shall make: one sixth of an ephah from each homer of wheat, and one sixth of an ephah from each homer of barley, <sup>14</sup> and as the fixed portion of oil, measured in baths, one tenth of a bath from each cor (the cor, like the homer, contains ten baths). <sup>15</sup> And one sheep from every flock of two hundred, from the watering places of Israel for grain offering, burnt offering, and peace offerings, to make atonement for them, declares the Lord GOD. <sup>16</sup> All the people of the land shall be obliged to give this offering to the prince in Israel. <sup>17</sup> It shall be the prince’s duty to furnish the burnt offerings, grain offerings, and drink offerings, at the feasts, the new moons, and the Sabbaths, all the appointed feasts of the house of Israel: he shall provide the sin offerings, grain offerings, burnt offerings, and peace offerings, to make atonement on behalf of the house of Israel. 
+<sup>18</sup> “Thus says the Lord GOD: In the first month, on the first day of the month, you shall take a bull from the herd without blemish, and purify the sanctuary. <sup>19</sup> The priest shall take some of the blood of the sin offering and put it on the doorposts of the temple, the four corners of the ledge of the altar, and the posts of the gate of the inner court. <sup>20</sup> You shall do the same on the seventh day of the month for anyone who has sinned through error or ignorance; so you shall make atonement for the temple. 
+<sup>21</sup> “In the first month, on the fourteenth day of the month, you shall celebrate the Feast of the Passover, and for seven days unleavened bread shall be eaten. <sup>22</sup> On that day the prince shall provide for himself and all the people of the land a young bull for a sin offering. <sup>23</sup> And on the seven days of the festival he shall provide as a burnt offering to the LORD seven young bulls and seven rams without blemish, on each of the seven days; and a male goat daily for a sin offering. <sup>24</sup> And he shall provide as a grain offering an ephah for each bull, an ephah for each ram, and a hin of oil to each ephah. <sup>25</sup> In the seventh month, on the fifteenth day of the month and for the seven days of the feast, he shall make the same provision for sin offerings, burnt offerings, and grain offerings, and for the oil.

@@ -1,733 +1,740 @@
-Introduction
+---
+id: Hosea
+translation: ESV
+type: scripture
+aliases:
+status: draft
+---
+#### Introduction
 Hosea has been called the “death-bed prophet of Israel” because he was the last to prophesy before the northern kingdom fell to Assyria (about 722 B.C.). His ministry followed a golden age in the northern kingdom, with a peace and prosperity not seen since the days of Solomon. Unfortunately, with this prosperity came moral decay, and Israel forsook God to worship idols. So God instructed Hosea to marry a “wife of whoredom” (1:2), whose unfaithfulness to her husband would serve as an example of Israel’s unfaithfulness to God. Hosea then explained God’s complaint against Israel and warned of the punishment that would come unless the people returned to the Lord and remained faithful to him. The book shows the depth of God’s love for his people, a love that tolerates no rivals.
-1 The word of the LORD that came to Hosea, the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel. 
+**1** <sup>1</sup> The word of the LORD that came to Hosea, the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel. 
 
-Hosea’s Wife and Children
-2 When the LORD first spoke through Hosea, the LORD said to Hosea, “Go, take to yourself a wife of whoredom and have children of whoredom, for the land commits great whoredom by forsaking the LORD.” 3 So he went and took Gomer, the daughter of Diblaim, and she conceived and bore him a son. 
-4 And the LORD said to him, “Call his name Jezreel, for in just a little while I will punish the house of Jehu for the blood of Jezreel, and I will put an end to the kingdom of the house of Israel. 5 And on that day I will break the bow of Israel in the Valley of Jezreel.” 
-6 She conceived again and bore a daughter. And the LORD said to him, “Call her name No Mercy, for I will no more have mercy on the house of Israel, to forgive them at all. 7 But I will have mercy on the house of Judah, and I will save them by the LORD their God. I will not save them by bow or by sword or by war or by horses or by horsemen.” 
-8 When she had weaned No Mercy, she conceived and bore a son. 9 And the LORD said, “Call his name Not My People, for you are not my people, and I am not your God.” 
-10  Yet the number of the children of Israel shall be like the sand of the sea, which cannot be measured or numbered. And in the place where it was said to them, “You are not my people,” it shall be said to them, “Children of the living God.” 11 And the children of Judah and the children of Israel shall be gathered together, and they shall appoint for themselves one head. And they shall go up from the land, for great shall be the day of Jezreel. 
+#### Hosea’s Wife and Children
+<sup>2</sup> When the LORD first spoke through Hosea, the LORD said to Hosea, “Go, take to yourself a wife of whoredom and have children of whoredom, for the land commits great whoredom by forsaking the LORD.” <sup>3</sup> So he went and took Gomer, the daughter of Diblaim, and she conceived and bore him a son. 
+<sup>4</sup> And the LORD said to him, “Call his name Jezreel, for in just a little while I will punish the house of Jehu for the blood of Jezreel, and I will put an end to the kingdom of the house of Israel. <sup>5</sup> And on that day I will break the bow of Israel in the Valley of Jezreel.” 
+<sup>6</sup> She conceived again and bore a daughter. And the LORD said to him, “Call her name No Mercy, for I will no more have mercy on the house of Israel, to forgive them at all. <sup>7</sup> But I will have mercy on the house of Judah, and I will save them by the LORD their God. I will not save them by bow or by sword or by war or by horses or by horsemen.” 
+<sup>8</sup> When she had weaned No Mercy, she conceived and bore a son. <sup>9</sup> And the LORD said, “Call his name Not My People, for you are not my people, and I am not your God.” 
+<sup>10</sup>  Yet the number of the children of Israel shall be like the sand of the sea, which cannot be measured or numbered. And in the place where it was said to them, “You are not my people,” it shall be said to them, “Children of the living God.” <sup>11</sup> And the children of Judah and the children of Israel shall be gathered together, and they shall appoint for themselves one head. And they shall go up from the land, for great shall be the day of Jezreel. 
 
-Israel’s Unfaithfulness Punished
-2  Say to your brothers, “You are my people,” and to your sisters, “You have received mercy.” 
+#### Israel’s Unfaithfulness Punished
+**2** <sup>1</sup>  Say to your brothers, “You are my people,” and to your sisters, “You have received mercy.” 
 
-            2       “Plead with your mother, plead— 
+<sup>2</sup>    “Plead with your mother, plead— 
       for she is not my wife, 
       and I am not her husband— 
-                  that she put away her whoring from her face, 
+        that she put away her whoring from her face, 
       and her adultery from between her breasts; 
-            3       lest I strip her naked 
+<sup>3</sup>    lest I strip her naked 
       and make her as in the day she was born, 
-                  and make her like a wilderness, 
+        and make her like a wilderness, 
       and make her like a parched land, 
       and kill her with thirst. 
-            4       Upon her children also I will have no mercy, 
+<sup>4</sup>    Upon her children also I will have no mercy, 
       because they are children of whoredom. 
-            5       For their mother has played the whore; 
+<sup>5</sup>    For their mother has played the whore; 
       she who conceived them has acted shamefully. 
-                  For she said, ‘I will go after my lovers, 
+        For she said, ‘I will go after my lovers, 
       who give me my bread and my water, 
       my wool and my flax, my oil and my drink.’ 
-            6       Therefore I will hedge up her way with thorns, 
+<sup>6</sup>    Therefore I will hedge up her way with thorns, 
       and I will build a wall against her, 
       so that she cannot find her paths. 
-            7       She shall pursue her lovers 
+<sup>7</sup>    She shall pursue her lovers 
       but not overtake them, 
-                  and she shall seek them 
+        and she shall seek them 
       but shall not find them. 
-                  Then she shall say, 
+        Then she shall say, 
       ‘I will go and return to my first husband, 
       for it was better for me then than now.’ 
-            8       And she did not know 
+<sup>8</sup>    And she did not know 
       that it was I who gave her 
       the grain, the wine, and the oil, 
-                  and who lavished on her silver and gold, 
+        and who lavished on her silver and gold, 
       which they used for Baal. 
-            9       Therefore I will take back 
+<sup>9</sup>    Therefore I will take back 
       my grain in its time, 
       and my wine in its season, 
-                  and I will take away my wool and my flax, 
+        and I will take away my wool and my flax, 
       which were to cover her nakedness. 
-            10       Now I will uncover her lewdness 
+<sup>10</sup>    Now I will uncover her lewdness 
       in the sight of her lovers, 
       and no one shall rescue her out of my hand. 
-            11       And I will put an end to all her mirth, 
+<sup>11</sup>    And I will put an end to all her mirth, 
       her feasts, her new moons, her Sabbaths, 
       and all her appointed feasts. 
-            12       And I will lay waste her vines and her fig trees, 
+<sup>12</sup>    And I will lay waste her vines and her fig trees, 
       of which she said, 
-                  ‘These are my wages, 
+        ‘These are my wages, 
       which my lovers have given me.’ 
-                  I will make them a forest, 
+        I will make them a forest, 
       and the beasts of the field shall devour them. 
-            13       And I will punish her for the feast days of the Baals 
+<sup>13</sup>    And I will punish her for the feast days of the Baals 
       when she burned offerings to them 
-                  and adorned herself with her ring and jewelry, 
+        and adorned herself with her ring and jewelry, 
       and went after her lovers 
       and forgot me, declares the LORD. 
 
-The LORD’s Mercy on Israel
-            14       “Therefore, behold, I will allure her, 
+#### The LORD’s Mercy on Israel
+<sup>14</sup>    “Therefore, behold, I will allure her, 
       and bring her into the wilderness, 
       and speak tenderly to her. 
-            15       And there I will give her her vineyards 
+<sup>15</sup>    And there I will give her her vineyards 
       and make the Valley of Achor a door of hope. 
-                  And there she shall answer as in the days of her youth, 
+        And there she shall answer as in the days of her youth, 
       as at the time when she came out of the land of Egypt. 
 
-16 “And in that day, declares the LORD, you will call me ‘My Husband,’ and no longer will you call me ‘My Baal.’ 17 For I will remove the names of the Baals from her mouth, and they shall be remembered by name no more. 18 And I will make for them a covenant on that day with the beasts of the field, the birds of the heavens, and the creeping things of the ground. And I will abolish the bow, the sword, and war from the land, and I will make you lie down in safety. 19 And I will betroth you to me forever. I will betroth you to me in righteousness and in justice, in steadfast love and in mercy. 20 I will betroth you to me in faithfulness. And you shall know the LORD. 
+<sup>16</sup> “And in that day, declares the LORD, you will call me ‘My Husband,’ and no longer will you call me ‘My Baal.’ <sup>17</sup> For I will remove the names of the Baals from her mouth, and they shall be remembered by name no more. <sup>18</sup> And I will make for them a covenant on that day with the beasts of the field, the birds of the heavens, and the creeping things of the ground. And I will abolish the bow, the sword, and war from the land, and I will make you lie down in safety. <sup>19</sup> And I will betroth you to me forever. I will betroth you to me in righteousness and in justice, in steadfast love and in mercy. <sup>20</sup> I will betroth you to me in faithfulness. And you shall know the LORD. 
 
-            21       “And in that day I will answer, declares the LORD, 
+<sup>21</sup>    “And in that day I will answer, declares the LORD, 
       I will answer the heavens, 
       and they shall answer the earth, 
-            22       and the earth shall answer the grain, the wine, and the oil, 
+<sup>22</sup>    and the earth shall answer the grain, the wine, and the oil, 
       and they shall answer Jezreel, 
-            23       and I will sow her for myself in the land. 
-                  And I will have mercy on No Mercy, 
+<sup>23</sup>    and I will sow her for myself in the land. 
+        And I will have mercy on No Mercy, 
       and I will say to Not My People, ‘You are my people’; 
       and he shall say, ‘You are my God.’ ” 
 
-Hosea Redeems His Wife
-3 And the LORD said to me, “Go again, love a woman who is loved by another man and is an adulteress, even as the LORD loves the children of Israel, though they turn to other gods and love cakes of raisins.” 2 So I bought her for fifteen shekels of silver and a homer and a lethech of barley. 3 And I said to her, “You must dwell as mine for many days. You shall not play the whore, or belong to another man; so will I also be to you.” 4 For the children of Israel shall dwell many days without king or prince, without sacrifice or pillar, without ephod or household gods. 5 Afterward the children of Israel shall return and seek the LORD their God, and David their king, and they shall come in fear to the LORD and to his goodness in the latter days. 
+#### Hosea Redeems His Wife
+**3** <sup>1</sup> And the LORD said to me, “Go again, love a woman who is loved by another man and is an adulteress, even as the LORD loves the children of Israel, though they turn to other gods and love cakes of raisins.” <sup>2</sup> So I bought her for fifteen shekels of silver and a homer and a lethech of barley. <sup>3</sup> And I said to her, “You must dwell as mine for many days. You shall not play the whore, or belong to another man; so will I also be to you.” <sup>4</sup> For the children of Israel shall dwell many days without king or prince, without sacrifice or pillar, without ephod or household gods. <sup>5</sup> Afterward the children of Israel shall return and seek the LORD their God, and David their king, and they shall come in fear to the LORD and to his goodness in the latter days. 
 
-The LORD Accuses Israel
-4 Hear the word of the LORD, O children of Israel, 
+#### The LORD Accuses Israel
+**4** <sup>1</sup> Hear the word of the LORD, O children of Israel, 
       for the LORD has a controversy with the inhabitants of the land. 
-                  There is no faithfulness or steadfast love, 
+        There is no faithfulness or steadfast love, 
       and no knowledge of God in the land; 
-            2       there is swearing, lying, murder, stealing, and committing adultery; 
+<sup>2</sup>    there is swearing, lying, murder, stealing, and committing adultery; 
       they break all bounds, and bloodshed follows bloodshed. 
-            3       Therefore the land mourns, 
+<sup>3</sup>    Therefore the land mourns, 
       and all who dwell in it languish, 
-                  and also the beasts of the field 
+        and also the beasts of the field 
       and the birds of the heavens, 
       and even the fish of the sea are taken away. 
 
-            4       Yet let no one contend, 
+<sup>4</sup>    Yet let no one contend, 
       and let none accuse, 
       for with you is my contention, O priest. 
-            5       You shall stumble by day; 
+<sup>5</sup>    You shall stumble by day; 
       the prophet also shall stumble with you by night; 
       and I will destroy your mother. 
-            6       My people are destroyed for lack of knowledge; 
+<sup>6</sup>    My people are destroyed for lack of knowledge; 
       because you have rejected knowledge, 
       I reject you from being a priest to me. 
-                  And since you have forgotten the law of your God, 
+        And since you have forgotten the law of your God, 
       I also will forget your children. 
 
-            7       The more they increased, 
+<sup>7</sup>    The more they increased, 
       the more they sinned against me; 
       I will change their glory into shame. 
-            8       They feed on the sin of my people; 
+<sup>8</sup>    They feed on the sin of my people; 
       they are greedy for their iniquity. 
-            9       And it shall be like people, like priest; 
+<sup>9</sup>    And it shall be like people, like priest; 
       I will punish them for their ways 
       and repay them for their deeds. 
-            10       They shall eat, but not be satisfied; 
+<sup>10</sup>    They shall eat, but not be satisfied; 
       they shall play the whore, but not multiply, 
-                  because they have forsaken the LORD 
-      to cherish 11 whoredom, wine, and new wine, 
+        because they have forsaken the LORD 
+      to cherish <sup>11</sup> whoredom, wine, and new wine, 
       which take away the understanding. 
-            12       My people inquire of a piece of wood, 
+<sup>12</sup>    My people inquire of a piece of wood, 
       and their walking staff gives them oracles. 
-                  For a spirit of whoredom has led them astray, 
+        For a spirit of whoredom has led them astray, 
       and they have left their God to play the whore. 
-            13       They sacrifice on the tops of the mountains 
+<sup>13</sup>    They sacrifice on the tops of the mountains 
       and burn offerings on the hills, 
-                  under oak, poplar, and terebinth, 
+        under oak, poplar, and terebinth, 
       because their shade is good. 
-                  Therefore your daughters play the whore, 
+        Therefore your daughters play the whore, 
       and your brides commit adultery. 
-            14       I will not punish your daughters when they play the whore, 
+<sup>14</sup>    I will not punish your daughters when they play the whore, 
       nor your brides when they commit adultery; 
-                  for the men themselves go aside with prostitutes 
+        for the men themselves go aside with prostitutes 
       and sacrifice with cult prostitutes, 
-                  and a people without understanding shall come to ruin. 
+        and a people without understanding shall come to ruin. 
 
-            15       Though you play the whore, O Israel, 
+<sup>15</sup>    Though you play the whore, O Israel, 
       let not Judah become guilty. 
-                  Enter not into Gilgal, 
+        Enter not into Gilgal, 
       nor go up to Beth-aven, 
       and swear not, “As the LORD lives.” 
-            16       Like a stubborn heifer, 
+<sup>16</sup>    Like a stubborn heifer, 
       Israel is stubborn; 
-                  can the LORD now feed them 
+        can the LORD now feed them 
       like a lamb in a broad pasture? 
 
-            17       Ephraim is joined to idols; 
+<sup>17</sup>    Ephraim is joined to idols; 
       leave him alone. 
-            18       When their drink is gone, they give themselves to whoring; 
+<sup>18</sup>    When their drink is gone, they give themselves to whoring; 
       their rulers dearly love shame. 
-            19       A wind has wrapped them in its wings, 
+<sup>19</sup>    A wind has wrapped them in its wings, 
       and they shall be ashamed because of their sacrifices. 
 
-Punishment Coming for Israel and Judah
-5 Hear this, O priests! 
+#### Punishment Coming for Israel and Judah
+**5** <sup>1</sup> Hear this, O priests! 
       Pay attention, O house of Israel! 
-                  Give ear, O house of the king! 
+        Give ear, O house of the king! 
       For the judgment is for you; 
-                  for you have been a snare at Mizpah 
+        for you have been a snare at Mizpah 
       and a net spread upon Tabor. 
-            2       And the revolters have gone deep into slaughter, 
+<sup>2</sup>    And the revolters have gone deep into slaughter, 
       but I will discipline all of them. 
 
-            3       I know Ephraim, 
+<sup>3</sup>    I know Ephraim, 
       and Israel is not hidden from me; 
-                  for now, O Ephraim, you have played the whore; 
+        for now, O Ephraim, you have played the whore; 
       Israel is defiled. 
-            4       Their deeds do not permit them 
+<sup>4</sup>    Their deeds do not permit them 
       to return to their God. 
-                  For the spirit of whoredom is within them, 
+        For the spirit of whoredom is within them, 
       and they know not the LORD. 
 
-            5       The pride of Israel testifies to his face; 
+<sup>5</sup>    The pride of Israel testifies to his face; 
       Israel and Ephraim shall stumble in his guilt; 
       Judah also shall stumble with them. 
-            6       With their flocks and herds they shall go 
+<sup>6</sup>    With their flocks and herds they shall go 
       to seek the LORD, 
-                  but they will not find him; 
+        but they will not find him; 
       he has withdrawn from them. 
-            7       They have dealt faithlessly with the LORD; 
+<sup>7</sup>    They have dealt faithlessly with the LORD; 
       for they have borne alien children. 
       Now the new moon shall devour them with their fields. 
 
-            8       Blow the horn in Gibeah, 
+<sup>8</sup>    Blow the horn in Gibeah, 
       the trumpet in Ramah. 
-                  Sound the alarm at Beth-aven; 
+        Sound the alarm at Beth-aven; 
       we follow you, O Benjamin! 
-            9       Ephraim shall become a desolation 
+<sup>9</sup>    Ephraim shall become a desolation 
       in the day of punishment; 
-                  among the tribes of Israel 
+        among the tribes of Israel 
       I make known what is sure. 
-            10       The princes of Judah have become 
+<sup>10</sup>    The princes of Judah have become 
       like those who move the landmark; 
-                  upon them I will pour out 
+        upon them I will pour out 
       my wrath like water. 
-            11       Ephraim is oppressed, crushed in judgment, 
+<sup>11</sup>    Ephraim is oppressed, crushed in judgment, 
       because he was determined to go after filth. 
-            12       But I am like a moth to Ephraim, 
+<sup>12</sup>    But I am like a moth to Ephraim, 
       and like dry rot to the house of Judah. 
 
-            13       When Ephraim saw his sickness, 
+<sup>13</sup>    When Ephraim saw his sickness, 
       and Judah his wound, 
-                  then Ephraim went to Assyria, 
+        then Ephraim went to Assyria, 
       and sent to the great king. 
-                  But he is not able to cure you 
+        But he is not able to cure you 
       or heal your wound. 
-            14       For I will be like a lion to Ephraim, 
+<sup>14</sup>    For I will be like a lion to Ephraim, 
       and like a young lion to the house of Judah. 
-                  I, even I, will tear and go away; 
+        I, even I, will tear and go away; 
       I will carry off, and no one shall rescue. 
 
-            15       I will return again to my place, 
+<sup>15</sup>    I will return again to my place, 
       until they acknowledge their guilt and seek my face, 
       and in their distress earnestly seek me. 
 
-Israel and Judah Are Unrepentant
-6 “Come, let us return to the LORD; 
+#### Israel and Judah Are Unrepentant
+**6** <sup>1</sup> “Come, let us return to the LORD; 
       for he has torn us, that he may heal us; 
       he has struck us down, and he will bind us up. 
-            2       After two days he will revive us; 
+<sup>2</sup>    After two days he will revive us; 
       on the third day he will raise us up, 
       that we may live before him. 
-            3       Let us know; let us press on to know the LORD; 
+<sup>3</sup>    Let us know; let us press on to know the LORD; 
       his going out is sure as the dawn; 
-                  he will come to us as the showers, 
+        he will come to us as the showers, 
       as the spring rains that water the earth.” 
 
-            4       What shall I do with you, O Ephraim? 
+<sup>4</sup>    What shall I do with you, O Ephraim? 
       What shall I do with you, O Judah? 
-                  Your love is like a morning cloud, 
+        Your love is like a morning cloud, 
       like the dew that goes early away. 
-            5       Therefore I have hewn them by the prophets; 
+<sup>5</sup>    Therefore I have hewn them by the prophets; 
       I have slain them by the words of my mouth, 
       and my judgment goes forth as the light. 
-            6       For I desire steadfast love and not sacrifice, 
+<sup>6</sup>    For I desire steadfast love and not sacrifice, 
       the knowledge of God rather than burnt offerings. 
 
-            7       But like Adam they transgressed the covenant; 
+<sup>7</sup>    But like Adam they transgressed the covenant; 
       there they dealt faithlessly with me. 
-            8       Gilead is a city of evildoers, 
+<sup>8</sup>    Gilead is a city of evildoers, 
       tracked with blood. 
-            9       As robbers lie in wait for a man, 
+<sup>9</sup>    As robbers lie in wait for a man, 
       so the priests band together; 
-                  they murder on the way to Shechem; 
+        they murder on the way to Shechem; 
       they commit villainy. 
-            10       In the house of Israel I have seen a horrible thing; 
+<sup>10</sup>    In the house of Israel I have seen a horrible thing; 
       Ephraim’s whoredom is there; Israel is defiled. 
 
-            11       For you also, O Judah, a harvest is appointed. 
+<sup>11</sup>    For you also, O Judah, a harvest is appointed. 
 
       When I restore the fortunes of my people, 
-7 when I would heal Israel, 
+**7** <sup>1</sup> when I would heal Israel, 
       the iniquity of Ephraim is revealed, 
       and the evil deeds of Samaria, 
-                  for they deal falsely; 
+        for they deal falsely; 
       the thief breaks in, 
       and the bandits raid outside. 
-            2       But they do not consider 
+<sup>2</sup>    But they do not consider 
       that I remember all their evil. 
-                  Now their deeds surround them; 
+        Now their deeds surround them; 
       they are before my face. 
-            3       By their evil they make the king glad, 
+<sup>3</sup>    By their evil they make the king glad, 
       and the princes by their treachery. 
-            4       They are all adulterers; 
+<sup>4</sup>    They are all adulterers; 
       they are like a heated oven 
-                  whose baker ceases to stir the fire, 
+        whose baker ceases to stir the fire, 
       from the kneading of the dough 
       until it is leavened. 
-            5       On the day of our king, the princes 
+<sup>5</sup>    On the day of our king, the princes 
       became sick with the heat of wine; 
       he stretched out his hand with mockers. 
-            6       For with hearts like an oven they approach their intrigue; 
+<sup>6</sup>    For with hearts like an oven they approach their intrigue; 
       all night their anger smolders; 
       in the morning it blazes like a flaming fire. 
-            7       All of them are hot as an oven, 
+<sup>7</sup>    All of them are hot as an oven, 
       and they devour their rulers. 
-                  All their kings have fallen, 
+        All their kings have fallen, 
       and none of them calls upon me. 
 
-            8       Ephraim mixes himself with the peoples; 
+<sup>8</sup>    Ephraim mixes himself with the peoples; 
       Ephraim is a cake not turned. 
-            9       Strangers devour his strength, 
+<sup>9</sup>    Strangers devour his strength, 
       and he knows it not; 
-                  gray hairs are sprinkled upon him, 
+        gray hairs are sprinkled upon him, 
       and he knows it not. 
-            10       The pride of Israel testifies to his face; 
+<sup>10</sup>    The pride of Israel testifies to his face; 
       yet they do not return to the LORD their God, 
       nor seek him, for all this. 
 
-            11       Ephraim is like a dove, 
+<sup>11</sup>    Ephraim is like a dove, 
       silly and without sense, 
       calling to Egypt, going to Assyria. 
-            12       As they go, I will spread over them my net; 
+<sup>12</sup>    As they go, I will spread over them my net; 
       I will bring them down like birds of the heavens; 
       I will discipline them according to the report made to their congregation. 
-            13       Woe to them, for they have strayed from me! 
+<sup>13</sup>    Woe to them, for they have strayed from me! 
       Destruction to them, for they have rebelled against me! 
-                  I would redeem them, 
+        I would redeem them, 
       but they speak lies against me. 
 
-            14       They do not cry to me from the heart, 
+<sup>14</sup>    They do not cry to me from the heart, 
       but they wail upon their beds; 
-                  for grain and wine they gash themselves; 
+        for grain and wine they gash themselves; 
       they rebel against me. 
-            15       Although I trained and strengthened their arms, 
+<sup>15</sup>    Although I trained and strengthened their arms, 
       yet they devise evil against me. 
-            16       They return, but not upward; 
+<sup>16</sup>    They return, but not upward; 
       they are like a treacherous bow; 
-                  their princes shall fall by the sword 
+        their princes shall fall by the sword 
       because of the insolence of their tongue. 
-                  This shall be their derision in the land of Egypt. 
+        This shall be their derision in the land of Egypt. 
 
-Israel Will Reap the Whirlwind
-8 Set the trumpet to your lips! 
+#### Israel Will Reap the Whirlwind
+**8** <sup>1</sup> Set the trumpet to your lips! 
       One like a vulture is over the house of the LORD, 
-                  because they have transgressed my covenant 
+        because they have transgressed my covenant 
       and rebelled against my law. 
-            2       To me they cry, 
+<sup>2</sup>    To me they cry, 
       “My God, we—Israel—know you.” 
-            3       Israel has spurned the good; 
+<sup>3</sup>    Israel has spurned the good; 
       the enemy shall pursue him. 
 
-            4       They made kings, but not through me. 
+<sup>4</sup>    They made kings, but not through me. 
       They set up princes, but I knew it not. 
-                  With their silver and gold they made idols 
+        With their silver and gold they made idols 
       for their own destruction. 
-            5       I have spurned your calf, O Samaria. 
+<sup>5</sup>    I have spurned your calf, O Samaria. 
       My anger burns against them. 
-                  How long will they be incapable of innocence? 
-            6       For it is from Israel; 
-                  a craftsman made it; 
+        How long will they be incapable of innocence? 
+<sup>6</sup>    For it is from Israel; 
+        a craftsman made it; 
       it is not God. 
-                  The calf of Samaria 
+        The calf of Samaria 
       shall be broken to pieces. 
 
-            7       For they sow the wind, 
+<sup>7</sup>    For they sow the wind, 
       and they shall reap the whirlwind. 
-                  The standing grain has no heads; 
+        The standing grain has no heads; 
       it shall yield no flour; 
-                  if it were to yield, 
+        if it were to yield, 
       strangers would devour it. 
-            8       Israel is swallowed up; 
+<sup>8</sup>    Israel is swallowed up; 
       already they are among the nations 
       as a useless vessel. 
-            9       For they have gone up to Assyria, 
+<sup>9</sup>    For they have gone up to Assyria, 
       a wild donkey wandering alone; 
       Ephraim has hired lovers. 
-            10       Though they hire allies among the nations, 
+<sup>10</sup>    Though they hire allies among the nations, 
       I will soon gather them up. 
-                  And the king and princes shall soon writhe 
+        And the king and princes shall soon writhe 
       because of the tribute. 
 
-            11       Because Ephraim has multiplied altars for sinning, 
+<sup>11</sup>    Because Ephraim has multiplied altars for sinning, 
       they have become to him altars for sinning. 
-            12       Were I to write for him my laws by the ten thousands, 
+<sup>12</sup>    Were I to write for him my laws by the ten thousands, 
       they would be regarded as a strange thing. 
-            13       As for my sacrificial offerings, 
+<sup>13</sup>    As for my sacrificial offerings, 
       they sacrifice meat and eat it, 
       but the LORD does not accept them. 
-                  Now he will remember their iniquity 
+        Now he will remember their iniquity 
       and punish their sins; 
       they shall return to Egypt. 
-            14       For Israel has forgotten his Maker 
+<sup>14</sup>    For Israel has forgotten his Maker 
       and built palaces, 
-                  and Judah has multiplied fortified cities; 
+        and Judah has multiplied fortified cities; 
       so I will send a fire upon his cities, 
       and it shall devour her strongholds. 
 
-The LORD Will Punish Israel
-9 Rejoice not, O Israel! 
+#### The LORD Will Punish Israel
+**9** <sup>1</sup> Rejoice not, O Israel! 
       Exult not like the peoples; 
-                  for you have played the whore, forsaking your God. 
+        for you have played the whore, forsaking your God. 
       You have loved a prostitute’s wages 
       on all threshing floors. 
-            2       Threshing floor and wine vat shall not feed them, 
+<sup>2</sup>    Threshing floor and wine vat shall not feed them, 
       and the new wine shall fail them. 
-            3       They shall not remain in the land of the LORD, 
+<sup>3</sup>    They shall not remain in the land of the LORD, 
       but Ephraim shall return to Egypt, 
       and they shall eat unclean food in Assyria. 
 
-            4       They shall not pour drink offerings of wine to the LORD, 
+<sup>4</sup>    They shall not pour drink offerings of wine to the LORD, 
       and their sacrifices shall not please him. 
-                  It shall be like mourners’ bread to them; 
+        It shall be like mourners’ bread to them; 
       all who eat of it shall be defiled; 
-                  for their bread shall be for their hunger only; 
+        for their bread shall be for their hunger only; 
       it shall not come to the house of the LORD. 
 
-            5       What will you do on the day of the appointed festival, 
+<sup>5</sup>    What will you do on the day of the appointed festival, 
       and on the day of the feast of the LORD? 
-            6       For behold, they are going away from destruction; 
+<sup>6</sup>    For behold, they are going away from destruction; 
       but Egypt shall gather them; 
       Memphis shall bury them. 
-                  Nettles shall possess their precious things of silver; 
+        Nettles shall possess their precious things of silver; 
       thorns shall be in their tents. 
 
-            7       The days of punishment have come; 
+<sup>7</sup>    The days of punishment have come; 
       the days of recompense have come; 
       Israel shall know it. 
-                  The prophet is a fool; 
+        The prophet is a fool; 
       the man of the spirit is mad, 
-                  because of your great iniquity 
+        because of your great iniquity 
       and great hatred. 
-            8       The prophet is the watchman of Ephraim with my God; 
-                  yet a fowler’s snare is on all his ways, 
+<sup>8</sup>    The prophet is the watchman of Ephraim with my God; 
+        yet a fowler’s snare is on all his ways, 
       and hatred in the house of his God. 
-            9       They have deeply corrupted themselves 
+<sup>9</sup>    They have deeply corrupted themselves 
       as in the days of Gibeah: 
-                  he will remember their iniquity; 
+        he will remember their iniquity; 
       he will punish their sins. 
 
-            10       Like grapes in the wilderness, 
+<sup>10</sup>    Like grapes in the wilderness, 
       I found Israel. 
-                  Like the first fruit on the fig tree 
+        Like the first fruit on the fig tree 
       in its first season, 
       I saw your fathers. 
-                  But they came to Baal-peor 
+        But they came to Baal-peor 
       and consecrated themselves to the thing of shame, 
       and became detestable like the thing they loved. 
-            11       Ephraim’s glory shall fly away like a bird— 
+<sup>11</sup>    Ephraim’s glory shall fly away like a bird— 
       no birth, no pregnancy, no conception! 
-            12       Even if they bring up children, 
+<sup>12</sup>    Even if they bring up children, 
       I will bereave them till none is left. 
-                  Woe to them 
+        Woe to them 
       when I depart from them! 
-            13       Ephraim, as I have seen, was like a young palm planted in a meadow; 
+<sup>13</sup>    Ephraim, as I have seen, was like a young palm planted in a meadow; 
       but Ephraim must lead his children out to slaughter. 
-            14       Give them, O LORD— 
+<sup>14</sup>    Give them, O LORD— 
       what will you give? 
-                  Give them a miscarrying womb 
+        Give them a miscarrying womb 
       and dry breasts. 
 
-            15       Every evil of theirs is in Gilgal; 
+<sup>15</sup>    Every evil of theirs is in Gilgal; 
       there I began to hate them. 
-                  Because of the wickedness of their deeds 
+        Because of the wickedness of their deeds 
       I will drive them out of my house. 
-                  I will love them no more; 
+        I will love them no more; 
       all their princes are rebels. 
 
-            16       Ephraim is stricken; 
+<sup>16</sup>    Ephraim is stricken; 
       their root is dried up; 
       they shall bear no fruit. 
-                  Even though they give birth, 
+        Even though they give birth, 
       I will put their beloved children to death. 
-            17       My God will reject them 
+<sup>17</sup>    My God will reject them 
       because they have not listened to him; 
       they shall be wanderers among the nations. 
 
-10 Israel is a luxuriant vine 
+**10** <sup>1</sup> Israel is a luxuriant vine 
       that yields its fruit. 
-                  The more his fruit increased, 
+        The more his fruit increased, 
       the more altars he built; 
-                  as his country improved, 
+        as his country improved, 
       he improved his pillars. 
-            2       Their heart is false; 
+<sup>2</sup>    Their heart is false; 
       now they must bear their guilt. 
-                  The LORD will break down their altars 
+        The LORD will break down their altars 
       and destroy their pillars. 
 
-            3       For now they will say: 
+<sup>3</sup>    For now they will say: 
       “We have no king, 
-                  for we do not fear the LORD; 
+        for we do not fear the LORD; 
       and a king—what could he do for us?” 
-            4       They utter mere words; 
+<sup>4</sup>    They utter mere words; 
       with empty oaths they make covenants; 
-                  so judgment springs up like poisonous weeds 
+        so judgment springs up like poisonous weeds 
       in the furrows of the field. 
-            5       The inhabitants of Samaria tremble 
+<sup>5</sup>    The inhabitants of Samaria tremble 
       for the calf of Beth-aven. 
-                  Its people mourn for it, and so do its idolatrous priests— 
+        Its people mourn for it, and so do its idolatrous priests— 
       those who rejoiced over it and over its glory— 
       for it has departed from them. 
-            6       The thing itself shall be carried to Assyria 
+<sup>6</sup>    The thing itself shall be carried to Assyria 
       as tribute to the great king. 
-                  Ephraim shall be put to shame, 
+        Ephraim shall be put to shame, 
       and Israel shall be ashamed of his idol. 
 
-            7       Samaria’s king shall perish 
+<sup>7</sup>    Samaria’s king shall perish 
       like a twig on the face of the waters. 
-            8       The high places of Aven, the sin of Israel, 
+<sup>8</sup>    The high places of Aven, the sin of Israel, 
       shall be destroyed. 
-                  Thorn and thistle shall grow up 
+        Thorn and thistle shall grow up 
       on their altars, 
-                  and they shall say to the mountains, “Cover us,” 
+        and they shall say to the mountains, “Cover us,” 
       and to the hills, “Fall on us.” 
 
-            9       From the days of Gibeah, you have sinned, O Israel; 
+<sup>9</sup>    From the days of Gibeah, you have sinned, O Israel; 
       there they have continued. 
       Shall not the war against the unjust overtake them in Gibeah? 
-            10       When I please, I will discipline them, 
+<sup>10</sup>    When I please, I will discipline them, 
       and nations shall be gathered against them 
       when they are bound up for their double iniquity. 
 
-            11       Ephraim was a trained calf 
+<sup>11</sup>    Ephraim was a trained calf 
       that loved to thresh, 
       and I spared her fair neck; 
-                  but I will put Ephraim to the yoke; 
+        but I will put Ephraim to the yoke; 
       Judah must plow; 
       Jacob must harrow for himself. 
-            12       Sow for yourselves righteousness; 
+<sup>12</sup>    Sow for yourselves righteousness; 
       reap steadfast love; 
       break up your fallow ground, 
-                  for it is the time to seek the LORD, 
+        for it is the time to seek the LORD, 
       that he may come and rain righteousness upon you. 
 
-            13       You have plowed iniquity; 
+<sup>13</sup>    You have plowed iniquity; 
       you have reaped injustice; 
       you have eaten the fruit of lies. 
-                  Because you have trusted in your own way 
+        Because you have trusted in your own way 
       and in the multitude of your warriors, 
-            14       therefore the tumult of war shall arise among your people, 
+<sup>14</sup>    therefore the tumult of war shall arise among your people, 
       and all your fortresses shall be destroyed, 
-                  as Shalman destroyed Beth-arbel on the day of battle; 
+        as Shalman destroyed Beth-arbel on the day of battle; 
       mothers were dashed in pieces with their children. 
-            15       Thus it shall be done to you, O Bethel, 
+<sup>15</sup>    Thus it shall be done to you, O Bethel, 
       because of your great evil. 
-                  At dawn the king of Israel 
+        At dawn the king of Israel 
       shall be utterly cut off. 
 
-The LORD’s Love for Israel
-11 When Israel was a child, I loved him, 
+#### The LORD’s Love for Israel
+**11** <sup>1</sup> When Israel was a child, I loved him, 
       and out of Egypt I called my son. 
-            2       The more they were called, 
+<sup>2</sup>    The more they were called, 
       the more they went away; 
-                  they kept sacrificing to the Baals 
+        they kept sacrificing to the Baals 
       and burning offerings to idols. 
 
-            3       Yet it was I who taught Ephraim to walk; 
+<sup>3</sup>    Yet it was I who taught Ephraim to walk; 
       I took them up by their arms, 
       but they did not know that I healed them. 
-            4       I led them with cords of kindness, 
+<sup>4</sup>    I led them with cords of kindness, 
       with the bands of love, 
-                  and I became to them as one who eases the yoke on their jaws, 
+        and I became to them as one who eases the yoke on their jaws, 
       and I bent down to them and fed them. 
 
-            5       They shall not return to the land of Egypt, 
+<sup>5</sup>    They shall not return to the land of Egypt, 
       but Assyria shall be their king, 
       because they have refused to return to me. 
-            6       The sword shall rage against their cities, 
+<sup>6</sup>    The sword shall rage against their cities, 
       consume the bars of their gates, 
       and devour them because of their own counsels. 
-            7       My people are bent on turning away from me, 
+<sup>7</sup>    My people are bent on turning away from me, 
       and though they call out to the Most High, 
       he shall not raise them up at all. 
 
-            8       How can I give you up, O Ephraim? 
+<sup>8</sup>    How can I give you up, O Ephraim? 
       How can I hand you over, O Israel? 
-                  How can I make you like Admah? 
+        How can I make you like Admah? 
       How can I treat you like Zeboiim? 
-                  My heart recoils within me; 
+        My heart recoils within me; 
       my compassion grows warm and tender. 
-            9       I will not execute my burning anger; 
+<sup>9</sup>    I will not execute my burning anger; 
       I will not again destroy Ephraim; 
-                  for I am God and not a man, 
+        for I am God and not a man, 
       the Holy One in your midst, 
       and I will not come in wrath. 
 
-            10       They shall go after the LORD; 
+<sup>10</sup>    They shall go after the LORD; 
       he will roar like a lion; 
-                  when he roars, 
+        when he roars, 
       his children shall come trembling from the west; 
-            11       they shall come trembling like birds from Egypt, 
+<sup>11</sup>    they shall come trembling like birds from Egypt, 
       and like doves from the land of Assyria, 
       and I will return them to their homes, declares the LORD. 
-            12        Ephraim has surrounded me with lies, 
+<sup>12</sup>    Ephraim has surrounded me with lies, 
       and the house of Israel with deceit, 
-                  but Judah still walks with God 
+        but Judah still walks with God 
       and is faithful to the Holy One. 
-12 Ephraim feeds on the wind 
+**12** <sup>1</sup> Ephraim feeds on the wind 
       and pursues the east wind all day long; 
-                  they multiply falsehood and violence; 
+        they multiply falsehood and violence; 
       they make a covenant with Assyria, 
       and oil is carried to Egypt. 
 
-The LORD’s Indictment of Israel and Judah
-            2       The LORD has an indictment against Judah 
+#### The LORD’s Indictment of Israel and Judah
+<sup>2</sup>    The LORD has an indictment against Judah 
       and will punish Jacob according to his ways; 
       he will repay him according to his deeds. 
-            3       In the womb he took his brother by the heel, 
+<sup>3</sup>    In the womb he took his brother by the heel, 
       and in his manhood he strove with God. 
-            4       He strove with the angel and prevailed; 
+<sup>4</sup>    He strove with the angel and prevailed; 
       he wept and sought his favor. 
-                  He met God at Bethel, 
+        He met God at Bethel, 
       and there God spoke with us— 
-            5       the LORD, the God of hosts, 
+<sup>5</sup>    the LORD, the God of hosts, 
       the LORD is his memorial name: 
-            6       “So you, by the help of your God, return, 
+<sup>6</sup>    “So you, by the help of your God, return, 
       hold fast to love and justice, 
       and wait continually for your God.” 
 
-            7       A merchant, in whose hands are false balances, 
+<sup>7</sup>    A merchant, in whose hands are false balances, 
       he loves to oppress. 
-            8       Ephraim has said, “Ah, but I am rich; 
+<sup>8</sup>    Ephraim has said, “Ah, but I am rich; 
       I have found wealth for myself; 
-                  in all my labors they cannot find in me iniquity or sin.” 
-            9       I am the LORD your God 
+        in all my labors they cannot find in me iniquity or sin.” 
+<sup>9</sup>    I am the LORD your God 
       from the land of Egypt; 
-                  I will again make you dwell in tents, 
+        I will again make you dwell in tents, 
       as in the days of the appointed feast. 
 
-            10       I spoke to the prophets; 
+<sup>10</sup>    I spoke to the prophets; 
       it was I who multiplied visions, 
       and through the prophets gave parables. 
-            11       If there is iniquity in Gilead, 
+<sup>11</sup>    If there is iniquity in Gilead, 
       they shall surely come to nothing: 
-                  in Gilgal they sacrifice bulls; 
+        in Gilgal they sacrifice bulls; 
       their altars also are like stone heaps 
       on the furrows of the field. 
-            12       Jacob fled to the land of Aram; 
+<sup>12</sup>    Jacob fled to the land of Aram; 
       there Israel served for a wife, 
       and for a wife he guarded sheep. 
-            13       By a prophet the LORD brought Israel up from Egypt, 
+<sup>13</sup>    By a prophet the LORD brought Israel up from Egypt, 
       and by a prophet he was guarded. 
-            14       Ephraim has given bitter provocation; 
+<sup>14</sup>    Ephraim has given bitter provocation; 
       so his Lord will leave his bloodguilt on him 
       and will repay him for his disgraceful deeds. 
 
-The LORD’s Relentless Judgment on Israel
-13 When Ephraim spoke, there was trembling; 
+#### The LORD’s Relentless Judgment on Israel
+**13** <sup>1</sup> When Ephraim spoke, there was trembling; 
       he was exalted in Israel, 
       but he incurred guilt through Baal and died. 
-            2       And now they sin more and more, 
+<sup>2</sup>    And now they sin more and more, 
       and make for themselves metal images, 
-                  idols skillfully made of their silver, 
+        idols skillfully made of their silver, 
       all of them the work of craftsmen. 
-                  It is said of them, 
+        It is said of them, 
       “Those who offer human sacrifice kiss calves!” 
-            3       Therefore they shall be like the morning mist 
+<sup>3</sup>    Therefore they shall be like the morning mist 
       or like the dew that goes early away, 
-                  like the chaff that swirls from the threshing floor 
+        like the chaff that swirls from the threshing floor 
       or like smoke from a window. 
 
-            4       But I am the LORD your God 
+<sup>4</sup>    But I am the LORD your God 
       from the land of Egypt; 
-                  you know no God but me, 
+        you know no God but me, 
       and besides me there is no savior. 
-            5       It was I who knew you in the wilderness, 
+<sup>5</sup>    It was I who knew you in the wilderness, 
       in the land of drought; 
-            6       but when they had grazed, they became full, 
+<sup>6</sup>    but when they had grazed, they became full, 
       they were filled, and their heart was lifted up; 
       therefore they forgot me. 
-            7       So I am to them like a lion; 
+<sup>7</sup>    So I am to them like a lion; 
       like a leopard I will lurk beside the way. 
-            8       I will fall upon them like a bear robbed of her cubs; 
+<sup>8</sup>    I will fall upon them like a bear robbed of her cubs; 
       I will tear open their breast, 
-                  and there I will devour them like a lion, 
+        and there I will devour them like a lion, 
       as a wild beast would rip them open. 
 
-            9       He destroys you, O Israel, 
+<sup>9</sup>    He destroys you, O Israel, 
       for you are against me, against your helper. 
-            10       Where now is your king, to save you in all your cities? 
+<sup>10</sup>    Where now is your king, to save you in all your cities? 
       Where are all your rulers— 
-                  those of whom you said, 
+        those of whom you said, 
       “Give me a king and princes”? 
-            11       I gave you a king in my anger, 
+<sup>11</sup>    I gave you a king in my anger, 
       and I took him away in my wrath. 
 
-            12       The iniquity of Ephraim is bound up; 
+<sup>12</sup>    The iniquity of Ephraim is bound up; 
       his sin is kept in store. 
-            13       The pangs of childbirth come for him, 
+<sup>13</sup>    The pangs of childbirth come for him, 
       but he is an unwise son, 
-                  for at the right time he does not present himself 
+        for at the right time he does not present himself 
       at the opening of the womb. 
 
-            14       I shall ransom them from the power of Sheol; 
+<sup>14</sup>    I shall ransom them from the power of Sheol; 
       I shall redeem them from Death. 
-                  O Death, where are your plagues? 
+        O Death, where are your plagues? 
       O Sheol, where is your sting? 
       Compassion is hidden from my eyes. 
 
-            15       Though he may flourish among his brothers, 
+<sup>15</sup>    Though he may flourish among his brothers, 
       the east wind, the wind of the LORD, shall come, 
       rising from the wilderness, 
-                  and his fountain shall dry up; 
+        and his fountain shall dry up; 
       his spring shall be parched; 
-                  it shall strip his treasury 
+        it shall strip his treasury 
       of every precious thing. 
-            16        Samaria shall bear her guilt, 
+<sup>16</sup>    Samaria shall bear her guilt, 
       because she has rebelled against her God; 
-                  they shall fall by the sword; 
+        they shall fall by the sword; 
       their little ones shall be dashed in pieces, 
       and their pregnant women ripped open. 
 
-A Plea to Return to the LORD
-14 Return, O Israel, to the LORD your God, 
+#### A Plea to Return to the LORD
+**14** <sup>1</sup> Return, O Israel, to the LORD your God, 
       for you have stumbled because of your iniquity. 
-            2       Take with you words 
+<sup>2</sup>    Take with you words 
       and return to the LORD; 
-                  say to him, 
+        say to him, 
       “Take away all iniquity; 
-                  accept what is good, 
+        accept what is good, 
       and we will pay with bulls 
       the vows of our lips. 
-            3       Assyria shall not save us; 
+<sup>3</sup>    Assyria shall not save us; 
       we will not ride on horses; 
-                  and we will say no more, ‘Our God,’ 
+        and we will say no more, ‘Our God,’ 
       to the work of our hands. 
-                  In you the orphan finds mercy.” 
+        In you the orphan finds mercy.” 
 
-            4       I will heal their apostasy; 
+<sup>4</sup>    I will heal their apostasy; 
       I will love them freely, 
       for my anger has turned from them. 
-            5       I will be like the dew to Israel; 
+<sup>5</sup>    I will be like the dew to Israel; 
       he shall blossom like the lily; 
       he shall take root like the trees of Lebanon; 
-            6       his shoots shall spread out; 
+<sup>6</sup>    his shoots shall spread out; 
       his beauty shall be like the olive, 
       and his fragrance like Lebanon. 
-            7       They shall return and dwell beneath my shadow; 
+<sup>7</sup>    They shall return and dwell beneath my shadow; 
       they shall flourish like the grain; 
-                  they shall blossom like the vine; 
+        they shall blossom like the vine; 
       their fame shall be like the wine of Lebanon. 
 
-            8       O Ephraim, what have I to do with idols? 
+<sup>8</sup>    O Ephraim, what have I to do with idols? 
       It is I who answer and look after you. 
-                  I am like an evergreen cypress; 
+        I am like an evergreen cypress; 
       from me comes your fruit. 
 
-            9       Whoever is wise, let him understand these things; 
+<sup>9</sup>    Whoever is wise, let him understand these things; 
       whoever is discerning, let him know them; 
-                  for the ways of the LORD are right, 
+        for the ways of the LORD are right, 
       and the upright walk in them, 
       but transgressors stumble in them. 

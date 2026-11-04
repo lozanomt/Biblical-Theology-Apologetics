@@ -1,0 +1,14 @@
+---
+id: "Nebuchadnezzar’s Dream"
+type: passage
+book: "[[Daniel]]"
+translation: ESV
+aliases:
+  - "Daniel 2:1-16"
+  - "Nebuchadnezzar’s Dream"
+  - "Daniel 2:1-16 (Nebuchadnezzar’s Dream)"
+status: draft
+---
+#### Nebuchadnezzar’s Dream
+**2** <sup>1</sup> In the second year of the reign of Nebuchadnezzar, Nebuchadnezzar had dreams; his spirit was troubled, and his sleep left him. <sup>2</sup> Then the king commanded that the magicians, the enchanters, the sorcerers, and the Chaldeans be summoned to tell the king his dreams. So they came in and stood before the king. <sup>3</sup> And the king said to them, “I had a dream, and my spirit is troubled to know the dream.” <sup>4</sup> Then the Chaldeans said to the king in Aramaic, “O king, live forever! Tell your servants the dream, and we will show the interpretation.” <sup>5</sup> The king answered and said to the Chaldeans, “The word from me is firm: if you do not make known to me the dream and its interpretation, you shall be torn limb from limb, and your houses shall be laid in ruins. <sup>6</sup> But if you show the dream and its interpretation, you shall receive from me gifts and rewards and great honor. Therefore show me the dream and its interpretation.” <sup>7</sup> They answered a second time and said, “Let the king tell his servants the dream, and we will show its interpretation.” <sup>8</sup> The king answered and said, “I know with certainty that you are trying to gain time, because you see that the word from me is firm— <sup>9</sup> if you do not make the dream known to me, there is but one sentence for you. You have agreed to speak lying and corrupt words before me till the times change. Therefore tell me the dream, and I shall know that you can show me its interpretation.” <sup>10</sup> The Chaldeans answered the king and said, “There is not a man on earth who can meet the king’s demand, for no great and powerful king has asked such a thing of any magician or enchanter or Chaldean. <sup>11</sup> The thing that the king asks is difficult, and no one can show it to the king except the gods, whose dwelling is not with flesh.” 
+<sup>12</sup> Because of this the king was angry and very furious, and commanded that all the wise men of Babylon be destroyed. <sup>13</sup> So the decree went out, and the wise men were about to be killed; and they sought Daniel and his companions, to kill them. <sup>14</sup> Then Daniel replied with prudence and discretion to Arioch, the captain of the king’s guard, who had gone out to kill the wise men of Babylon. <sup>15</sup> He declared to Arioch, the king’s captain, “Why is the decree of the king so urgent?” Then Arioch made the matter known to Daniel. <sup>16</sup> And Daniel went in and requested the king to appoint him a time, that he might show the interpretation to the king.

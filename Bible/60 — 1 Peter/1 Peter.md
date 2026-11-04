@@ -1,3 +1,10 @@
+---
+id: 1 Peter
+translation: ESV
+type: scripture
+aliases:
+status: draft
+---
 #### Introduction
 The readers of the apostle Peter’s letter were confused and discouraged by the persecution they were encountering because of their faith. Peter exhorted them to stand strong, repeatedly reminding them of Christ’s example, the riches of their inheritance in him, and the hope of his returning again to take them to heaven. Peter explained how Christians should respond when they suffer because of their beliefs. Called the “apostle of hope,” Peter’s primary message is to trust the Lord, live obediently no matter what your circumstances, and keep your hope fixed on God’s ultimate promise of deliverance. Suffering is to be expected, but it is temporary and yields great blessings for those who remain steadfast. Peter probably wrote this letter in the mid-60s A.D.
 
@@ -11,14 +18,14 @@ May grace and peace be multiplied to you.
 <sup>10</sup> Concerning this salvation, the prophets who prophesied about the grace that was to be yours searched and inquired carefully, <sup>11</sup> inquiring what person or time the Spirit of Christ in them was indicating when he predicted the sufferings of Christ and the subsequent glories. <sup>12</sup> It was revealed to them that they were serving not themselves but you, in the things that have now been announced to you through those who preached the good news to you by the Holy Spirit sent from heaven, things into which angels long to look. 
 
 ##### Called to Be Holy
-<sup>13</sup> Therefore, preparing your minds for action, and being sober-minded, set your hope fully on the grace that will be brought to you at the revelation of Jesus Christ. <sup>14</sup> As obedient children, do not be conformed to the passions of your former ignorance, <sup>15</sup> but as he who called you is holy, you also be holy in all your conduct, 16 since it is written, “You shall be holy, for I am holy.” <sup>17</sup> And if you call on him as Father who judges impartially according to each one’s deeds, conduct yourselves with fear throughout the time of your exile, <sup>18</sup> knowing that you were ransomed from the futile ways inherited from your forefathers, not with perishable things such as silver or gold, <sup>19</sup> but with the precious blood of Christ, like that of a lamb without blemish or spot. <sup>20</sup> He was foreknown before the foundation of the world but was made manifest in the last times for the sake of you <sup>21</sup> who through him are believers in God, who raised him from the dead and gave him glory, so that your faith and hope are in God. 
+<sup>13</sup> Therefore, preparing your minds for action, and being sober-minded, set your hope fully on the grace that will be brought to you at the revelation of Jesus Christ. <sup>14</sup> As obedient children, do not be conformed to the passions of your former ignorance, <sup>15</sup> but as he who called you is holy, you also be holy in all your conduct, <sup>16</sup> since it is written, “You shall be holy, for I am holy.” <sup>17</sup> And if you call on him as Father who judges impartially according to each one’s deeds, conduct yourselves with fear throughout the time of your exile, <sup>18</sup> knowing that you were ransomed from the futile ways inherited from your forefathers, not with perishable things such as silver or gold, <sup>19</sup> but with the precious blood of Christ, like that of a lamb without blemish or spot. <sup>20</sup> He was foreknown before the foundation of the world but was made manifest in the last times for the sake of you <sup>21</sup> who through him are believers in God, who raised him from the dead and gave him glory, so that your faith and hope are in God. 
 <sup>22</sup> Having purified your souls by your obedience to the truth for a sincere brotherly love, love one another earnestly from a pure heart, <sup>23</sup> since you have been born again, not of perishable seed but of imperishable, through the living and abiding word of God; <sup>24</sup> for 
 
         “All flesh is like grass 
-		      and all its glory like the flower of grass. 
+        and all its glory like the flower of grass. 
         The grass withers, 
-		      and the flower falls, 
-	    <sup>25</sup> but the word of the Lord remains forever.” 
+        and the flower falls, 
+<sup>25</sup>    but the word of the Lord remains forever.” 
 
 And this word is the good news that was preached to you. 
 
@@ -27,18 +34,18 @@ And this word is the good news that was preached to you.
 <sup>4</sup> As you come to him, a living stone rejected by men but in the sight of God chosen and precious, <sup>5</sup> you yourselves like living stones are being built up as a spiritual house, to be a holy priesthood, to offer spiritual sacrifices acceptable to God through Jesus Christ. <sup>6</sup> For it stands in Scripture: 
 
         “Behold, I am laying in Zion a stone, 
-		      a cornerstone chosen and precious, 
+        a cornerstone chosen and precious, 
         and whoever believes in him will not be put to shame.” 
 
 <sup>7</sup> So the honor is for you who believe, but for those who do not believe, 
 
         “The stone that the builders rejected 
-		      has become the cornerstone,” 
+        has become the cornerstone,” 
 
 <sup>8</sup> and 
 
         “A stone of stumbling, 
-		      and a rock of offense.” 
+        and a rock of offense.” 
 
 They stumble because they disobey the word, as they were destined to do. 
 <sup>9</sup> But you are a chosen race, a royal priesthood, a holy nation, a people for his own possession, that you may proclaim the excellencies of him who called you out of darkness into his marvelous light. <sup>10</sup> Once you were not a people, but now you are God’s people; once you had not received mercy, but now you have received mercy. 
@@ -56,13 +63,13 @@ They stumble because they disobey the word, as they were destined to do.
 <sup>8</sup> Finally, all of you, have unity of mind, sympathy, brotherly love, a tender heart, and a humble mind. <sup>9</sup> Do not repay evil for evil or reviling for reviling, but on the contrary, bless, for to this you were called, that you may obtain a blessing. <sup>10</sup> For 
 
         “Whoever desires to love life 
-		      and see good days, 
+        and see good days, 
         let him keep his tongue from evil 
-		      and his lips from speaking deceit; 
-        <sup>11</sup> let him turn away from evil and do good; 
-		      let him seek peace and pursue it. 
-        <sup>12</sup> For the eyes of the Lord are on the righteous, 
-		      and his ears are open to their prayer. 
+        and his lips from speaking deceit; 
+<sup>11</sup>    let him turn away from evil and do good; 
+        let him seek peace and pursue it. 
+<sup>12</sup>    For the eyes of the Lord are on the righteous, 
+        and his ears are open to their prayer. 
         But the face of the Lord is against those who do evil.” 
 
 <sup>13</sup> Now who is there to harm you if you are zealous for what is good? <sup>14</sup> But even if you should suffer for righteousness’ sake, you will be blessed. Have no fear of them, nor be troubled, <sup>15</sup> but in your hearts honor Christ the Lord as holy, always being prepared to make a defense to anyone who asks you for a reason for the hope that is in you; yet do it with gentleness and respect, <sup>16</sup> having a good conscience, so that, when you are slandered, those who revile your good behavior in Christ may be put to shame. <sup>17</sup> For it is better to suffer for doing good, if that should be God’s will, than for doing evil. 
@@ -76,7 +83,7 @@ They stumble because they disobey the word, as they were destined to do.
 <sup>12</sup> Beloved, do not be surprised at the fiery trial when it comes upon you to test you, as though something strange were happening to you. <sup>13</sup> But rejoice insofar as you share Christ’s sufferings, that you may also rejoice and be glad when his glory is revealed. <sup>14</sup> If you are insulted for the name of Christ, you are blessed, because the Spirit of glory and of God rests upon you. <sup>15</sup> But let none of you suffer as a murderer or a thief or an evildoer or as a meddler. <sup>16</sup> Yet if anyone suffers as a Christian, let him not be ashamed, but let him glorify God in that name. <sup>17</sup> For it is time for judgment to begin at the household of God; and if it begins with us, what will be the outcome for those who do not obey the gospel of God? <sup>18</sup> And 
 
         “If the righteous is scarcely saved, 
-		      what will become of the ungodly and the sinner?” 
+        what will become of the ungodly and the sinner?” 
 
 <sup>19</sup> Therefore let those who suffer according to God’s will entrust their souls to a faithful Creator while doing good. 
 

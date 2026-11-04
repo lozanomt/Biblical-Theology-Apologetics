@@ -1,0 +1,15 @@
+---
+id: "Saul Anointed King"
+type: passage
+book: "[[1 Samuel]]"
+translation: ESV
+aliases:
+  - "1 Samuel 10:1-16"
+  - "Saul Anointed King"
+  - "1 Samuel 10:1-16 (Saul Anointed King)"
+status: draft
+---
+#### Saul Anointed King
+**10** <sup>1</sup> Then Samuel took a flask of oil and poured it on his head and kissed him and said, “Has not the LORD anointed you to be prince over his people Israel? And you shall reign over the people of the LORD and you will save them from the hand of their surrounding enemies. And this shall be the sign to you that the LORD has anointed you to be prince over his heritage. <sup>2</sup> When you depart from me today, you will meet two men by Rachel’s tomb in the territory of Benjamin at Zelzah, and they will say to you, ‘The donkeys that you went to seek are found, and now your father has ceased to care about the donkeys and is anxious about you, saying, “What shall I do about my son?” ’ <sup>3</sup> Then you shall go on from there farther and come to the oak of Tabor. Three men going up to God at Bethel will meet you there, one carrying three young goats, another carrying three loaves of bread, and another carrying a skin of wine. <sup>4</sup> And they will greet you and give you two loaves of bread, which you shall accept from their hand. <sup>5</sup> After that you shall come to Gibeath-elohim, where there is a garrison of the Philistines. And there, as soon as you come to the city, you will meet a group of prophets coming down from the high place with harp, tambourine, flute, and lyre before them, prophesying. <sup>6</sup> Then the Spirit of the LORD will rush upon you, and you will prophesy with them and be turned into another man. <sup>7</sup> Now when these signs meet you, do what your hand finds to do, for God is with you. <sup>8</sup> Then go down before me to Gilgal. And behold, I am coming down to you to offer burnt offerings and to sacrifice peace offerings. Seven days you shall wait, until I come to you and show you what you shall do.” 
+<sup>9</sup> When he turned his back to leave Samuel, God gave him another heart. And all these signs came to pass that day. <sup>10</sup> When they came to Gibeah, behold, a group of prophets met him, and the Spirit of God rushed upon him, and he prophesied among them. <sup>11</sup> And when all who knew him previously saw how he prophesied with the prophets, the people said to one another, “What has come over the son of Kish? Is Saul also among the prophets?” <sup>12</sup> And a man of the place answered, “And who is their father?” Therefore it became a proverb, “Is Saul also among the prophets?” <sup>13</sup> When he had finished prophesying, he came to the high place. 
+<sup>14</sup> Saul’s uncle said to him and to his servant, “Where did you go?” And he said, “To seek the donkeys. And when we saw they were not to be found, we went to Samuel.” <sup>15</sup> And Saul’s uncle said, “Please tell me what Samuel said to you.” <sup>16</sup> And Saul said to his uncle, “He told us plainly that the donkeys had been found.” But about the matter of the kingdom, of which Samuel had spoken, he did not tell him anything.

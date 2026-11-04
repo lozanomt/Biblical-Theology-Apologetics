@@ -1,0 +1,15 @@
+---
+id: "Paul Speaks to the Ephesian Elders"
+type: passage
+book: "[[Acts]]"
+translation: ESV
+aliases:
+  - "Acts 20:17-38"
+  - "Paul Speaks to the Ephesian Elders"
+  - "Acts 20:17-38 (Paul Speaks to the Ephesian Elders)"
+status: draft
+---
+#### Paul Speaks to the Ephesian Elders
+<sup>17</sup> Now from Miletus he sent to Ephesus and called the elders of the church to come to him. <sup>18</sup> And when they came to him, he said to them: 
+“You yourselves know how I lived among you the whole time from the first day that I set foot in Asia, <sup>19</sup> serving the Lord with all humility and with tears and with trials that happened to me through the plots of the Jews; <sup>20</sup> how I did not shrink from declaring to you anything that was profitable, and teaching you in public and from house to house, <sup>21</sup> testifying both to Jews and to Greeks of repentance toward God and of faith in our Lord Jesus Christ. <sup>22</sup> And now, behold, I am going to Jerusalem, constrained by the Spirit, not knowing what will happen to me there, <sup>23</sup> except that the Holy Spirit testifies to me in every city that imprisonment and afflictions await me. <sup>24</sup> But I do not account my life of any value nor as precious to myself, if only I may finish my course and the ministry that I received from the Lord Jesus, to testify to the gospel of the grace of God. <sup>25</sup> And now, behold, I know that none of you among whom I have gone about proclaiming the kingdom will see my face again. <sup>26</sup> Therefore I testify to you this day that I am innocent of the blood of all, <sup>27</sup> for I did not shrink from declaring to you the whole counsel of God. <sup>28</sup> Pay careful attention to yourselves and to all the flock, in which the Holy Spirit has made you overseers, to care for the church of God, which he obtained with his own blood. <sup>29</sup> I know that after my departure fierce wolves will come in among you, not sparing the flock; <sup>30</sup> and from among your own selves will arise men speaking twisted things, to draw away the disciples after them. <sup>31</sup> Therefore be alert, remembering that for three years I did not cease night or day to admonish every one with tears. <sup>32</sup> And now I commend you to God and to the word of his grace, which is able to build you up and to give you the inheritance among all those who are sanctified. <sup>33</sup> I coveted no one’s silver or gold or apparel. <sup>34</sup> You yourselves know that these hands ministered to my necessities and to those who were with me. <sup>35</sup> In all things I have shown you that by working hard in this way we must help the weak and remember the words of the Lord Jesus, how he himself said, ‘It is more blessed to give than to receive.’ ” 
+<sup>36</sup> And when he had said these things, he knelt down and prayed with them all. <sup>37</sup> And there was much weeping on the part of all; they embraced Paul and kissed him, <sup>38</sup> being sorrowful most of all because of the word he had spoken, that they would not see his face again. And they accompanied him to the ship.
