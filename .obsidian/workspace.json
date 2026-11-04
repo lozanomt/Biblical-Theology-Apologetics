@@ -1,0 +1,238 @@
+{
+  "main": {
+    "id": "dda9b31b96784558",
+    "type": "split",
+    "children": [
+      {
+        "id": "9b0fe99103c0c1b3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f6281d6936cbdca4",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4b2c3afd02ae7cfa",
+    "type": "split",
+    "children": [
+      {
+        "id": "f900f435ba0ddc98",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d9e7482be095ee51",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "88a6a378c6ea0768",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "file: priest",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "367e1d76be5cf312",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "65eac3c11a2ff56b",
+    "type": "split",
+    "children": [
+      {
+        "id": "030b7b9e7916cccc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e8532848e800cc30",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "ac324545ac1e4334",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "d9291d322922d760",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b825e4b820a01958",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "4af00082067f8e94",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "55c6efe7033fa70d",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "Bible/29 — Joel/Passage Studies/The Day of the LORD.md"
+              },
+              "icon": "lucide-ghost",
+              "title": "footnotes"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 645.8671264648438,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "open-vscode:VS Code": false
+    }
+  },
+  "active": "f6281d6936cbdca4",
+  "lastOpenFiles": [
+    "Bible/29 — Joel/Passage Studies/The Day of the LORD.md",
+    "Bible/29 — Joel/Joel.md",
+    "Bible/29 — Joel/Passage Studies",
+    "Lessons/Lesson 1 - Priesthood of Believers/Lesson 1 - The Priesthood of Believers.md",
+    "Bible/26 — Ezekiel/Passage Studies/I Will Put My Spirit Within You.md",
+    "Sources/Alton Garrison/A Spirit Empowered Church/Untitled.md",
+    "Bible/01 — Genesis/Genesis.md",
+    "Vault Guide.md",
+    "Sources/Dr. Michael S. Heiser/naked_bible_heiser_transcripts/NB-016-Heisers-Laws-for-Bible-Study-Learning-to-Study-the-Bible-Part-1.pdf",
+    "Bible/03 — Leviticus/Passage Studies/Consecration of Aaron and His Sons.md",
+    "Bible/03 — Leviticus/Passage Studies/The Death of Nadab and Abihu.md",
+    "Bible/24 — Jeremiah/Passage Studies/The New Covenant.md",
+    "Bible/26 — Ezekiel/Ezekiel.md",
+    "Bible/26 — Ezekiel/Passage Studies",
+    "Templates/Passage Study.md",
+    "Bible/04 — Numbers/Passage Studies/The Sons of Aaron.md",
+    "Bible/24 — Jeremiah/Jeremiah.md",
+    "Bible/24 — Jeremiah/Passage Studies",
+    "Bible/04 — Numbers/Passage Studies",
+    "Bible/04 — Numbers/Numbers.md",
+    "Bible/03 — Leviticus/Leviticus.md",
+    "Bible/02 — Exodus/Exodus.md",
+    "Bible/02 — Exodus/Passage Studies/Consecration of the Priests.md",
+    "Bible/03 — Leviticus/Passage Studies/The Day of Atonement.md",
+    "Bible/03 — Leviticus/Passage Studies/The LORD Accepts Aaron’s Offering.md",
+    "Bible/02 — Exodus/Passage Studies/The Priests’ Garments.md",
+    "Bible/02 — Exodus/Passage Studies/The Glory of the LORD.md",
+    "Bible/02 — Exodus/Passage Studies/Israel at Mount Sinai.md",
+    "Bible/02 — Exodus/Passage Studies/Contributions for the Sanctuary.md",
+    "Bible/01 — Genesis/Passage Studies/The Seventh Day, God Rests.md",
+    "Bible/01 — Genesis/Passage Studies/The Fall.md",
+    "Bible/03 — Leviticus/Passage Studies/Untitled",
+    "Biblical Exegesis",
+    "Bible/01 — Genesis/Passage Studies",
+    "Bible/58 — Hebrews/Passage Studies",
+    "Bible/03 — Leviticus/Passage Studies",
+    "Lessons/Lesson 1 - Priesthood of Believers/Lesson 1 - Priesthood of Believers.canvas"
+  ]
+}
