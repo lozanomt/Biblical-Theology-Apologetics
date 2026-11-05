@@ -6,8 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Numbers | 13 | 1-24 | [[Numbers 13 — Spies Sent into Canaan\|Spies Sent into Canaan]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Raphu. | Existing record metadata; not independently re-audited |
+| Names | Raphu | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | [[Palti (person - Numbers 13.9)\|Palti]] | Numbers 13:9 (BSB): “… the tribe of Benjamin, Palti son of Raphu;” |
+| Siblings | Not yet researched |  |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

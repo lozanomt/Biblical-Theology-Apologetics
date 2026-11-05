@@ -7,25 +7,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Exodus | 6 | 14-30 | [[Exodus 6 — The Genealogy of Moses and Aaron\|The Genealogy of Moses and Aaron]] |
-| Exodus | 28 | 1-43 | [[Exodus 28 — The Priests’ Garments\|The Priests’ Garments]] |
-| Leviticus | 10 | 1-20 | [[Leviticus 10 — The Death of Nadab and Abihu\|The Death of Nadab and Abihu]] |
-| Numbers | 3 | 1-4 | [[Numbers 3 — The Sons of Aaron\|The Sons of Aaron]] |
-| Numbers | 3 | 5-39 | [[Numbers 3 — Duties of the Levites\|Duties of the Levites]] |
-| Numbers | 4 | 1-49 | [[Numbers 4 — Duties of the Kohathites, Gershonites, and Merarites\|Duties of the Kohathites, Gershonites, and Merarites]] |
-| Numbers | 16 | 1-50 | [[Numbers 16 — Korah’s Rebellion\|Korah’s Rebellion]] |
-| Numbers | 19 | 1-22 | [[Numbers 19 — Laws for Purification\|Laws for Purification]] |
-| Numbers | 20 | 22-29 | [[Numbers 20 — The Death of Aaron\|The Death of Aaron]] |
-| Numbers | 25 | 1-9 | [[Numbers 25 — Baal Worship at Peor\|Baal Worship at Peor]] |
-| Numbers | 25 | 10-18 | [[Numbers 25 — The Zeal of Phinehas\|The Zeal of Phinehas]] |
-| Numbers | 26 | 1-65 | [[Numbers 26 — Census of the New Generation\|Census of the New Generation]] |
-| Numbers | 27 | 1-11 | [[Numbers 27 — The Daughters of Zelophehad\|The Daughters of Zelophehad]] |
-| Numbers | 27 | 12-23 | [[Numbers 27 — Joshua to Succeed Moses\|Joshua to Succeed Moses]] |
-| Numbers | 31 | 1-54 | [[Numbers 31 — Vengeance on Midian\|Vengeance on Midian]] |
-| Numbers | 32 | 1-42 | [[Numbers 32 — Reuben and Gad Settle in Gilead\|Reuben and Gad Settle in Gilead]] |
-| Numbers | 34 | 16-29 | [[Numbers 34 — List of Tribal Chiefs\|List of Tribal Chiefs]] |
-| Deuteronomy | 10 | 1-11 | [[Deuteronomy 10 — New Tablets of Stone\|New Tablets of Stone]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Eleazar (person — Exodus 6:23). | Existing record metadata; not independently re-audited |
+| Names | Eleazar | Existing name and aliases; not independently re-audited |
+| Father | [[Aaron]] | Exodus 6:23; Exodus 6:25 (BSB): “Aaron’s son Eleazar married one of the daug…” |
+| Mother | [[Elisheba]] | Exodus 6:23; Exodus 6:23 (BSB): “And Aaron married Elisheba, the daughter of Amminadab and sister of Nahshon, and she bore him Nadab and Abihu, Eleazar and Ithamar.” |
+| Spouses | Not yet researched |  |
+| Children | [[Phinehas (person - Exodus 6.25)\|Phinehas]] | Exodus 6:25 |
+| Siblings | [[Nadab (person - Exodus 6.23)\|Nadab]] (same recorded parents); [[Abihu]] (same recorded parents); [[Ithamar]] (same recorded parents) | Exodus 6:23; Exodus 6:23 (BSB): “And Aaron married Elisheba, the daughter of Amminadab and sister of Nahshon, and she bore him Nadab and Abihu, Eleazar and Ithamar. / And Aaron married Elisheba, the daughter of Amminadab and sister of Nahshon, and she bore him Nadab and Abihu, Eleazar and Ithamar.”; Exodus 6:23 (BSB): “And Aaron married Elisheba, the daughter of Amminadab and sister of Nahshon, and she bore him Nadab and Abihu, Eleazar and Ithamar. / And Aaron married Elisheba, the daughter of Amminadab and sister of Nahshon, and she bore him Nadab and Abihu, Eleazar and …”; Exodus 6:25; Exodus 38:21 (BSB): “Aaron’s son Eleazar married one of the daug… / … under the direction of Ithamar son of Aaron the priest.” |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | [[Levites]] | Exodus 6:16–25 |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

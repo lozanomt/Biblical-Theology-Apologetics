@@ -6,10 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Exodus | 31 | 1-11 | [[Exodus 31 — Oholiab and Bezalel\|Oholiab and Bezalel]] |
-| Exodus | 35-36 | 35:30-35; 36:1-38 | [[Exodus 35 & 36 — Construction of the Tabernacle\|Construction of the Tabernacle]] |
-| Exodus | 38 | 21-31 | [[Exodus 38 — Materials for the Tabernacle\|Materials for the Tabernacle]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Oholiab. | Existing record metadata; not independently re-audited |
+| Names | Oholiab | Existing name and aliases; not independently re-audited |
+| Father | [[Ahisamach]] | Exodus 31:6 (BSB): “…reover, I have selected Oholiab son of Ahisamach, of the tribe of Dan, a…” |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | Not yet researched |  |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

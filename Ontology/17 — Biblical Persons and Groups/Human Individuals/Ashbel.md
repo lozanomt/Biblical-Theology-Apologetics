@@ -6,9 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 46 | 1-27 | [[Genesis 46 — Joseph Brings His Family to Egypt\|Joseph Brings His Family to Egypt]] |
-| Numbers | 26 | 1-65 | [[Numbers 26 — Census of the New Generation\|Census of the New Generation]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Ashbel. | Existing record metadata; not independently re-audited |
+| Names | Ashbel | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | Not yet researched |  |
+| Ancestry | [[Benjamin (person - Genesis 35.18)\|Benjamin]] (named as father in the genealogy; immediate generation not asserted) | Genesis 46:21 (BSB): “The sons of Benjamin: Bela, Becher, Ashbel, Gera, Naaman, Ehi, Rosh, Muppim, Huppim, and Ard.” |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

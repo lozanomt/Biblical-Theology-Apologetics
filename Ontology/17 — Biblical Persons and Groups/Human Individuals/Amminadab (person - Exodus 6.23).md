@@ -7,12 +7,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Exodus | 6 | 14-30 | [[Exodus 6 — The Genealogy of Moses and Aaron\|The Genealogy of Moses and Aaron]] |
-| Numbers | 1 | 1-46 | [[Numbers 1 — A Census of Israel’s Warriors\|A Census of Israel’s Warriors]] |
-| Numbers | 2 | 1-34 | [[Numbers 2 — Arrangement of the Camp\|Arrangement of the Camp]] |
-| Numbers | 7 | 1-89 | [[Numbers 7 — Offerings at the Tabernacle’s Consecration\|Offerings at the Tabernacle’s Consecration]] |
-| Numbers | 10 | 11-36 | [[Numbers 10 — Israel Leaves Sinai\|Israel Leaves Sinai]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Amminadab (person — Exodus 6:23). | Existing record metadata; not independently re-audited |
+| Names | Amminadab | Existing name and aliases; not independently re-audited |
+| Father | [[Ram (person - Ruth 4.19)\|Ram]] | Ruth 4:19 (BSB): “… was the father of Ram, Ram was the father of Amminadab,” |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | [[Elisheba]]; [[Nahshon]] | Exodus 6:23; Exodus 6:23 (BSB): “And Aaron married Elisheba, the daughter of Amminadab and sister of Nahshon, …”; Numbers 1:7 (BSB): “from Judah, Nahshon son of Amminadab;” |
+| Siblings | Not yet researched |  |
+| Ancestry | [[Ram (person - Ruth 4.19)\|Ram]] (listed as father in this genealogy; immediate biological parentage not independently established); Genealogical offspring: [[Nahshon]] (generation relationship follows the cited genealogy) | Ruth 4:18–21 |
+| Clan | Not yet researched |  |
+| Tribe | [[Tribe of Judah]] (explicit tribal affiliation) | Numbers 7:12 (BSB): “…irst day Nahshon son of Amminadab from the tribe of Judah drew near with his offe…” |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

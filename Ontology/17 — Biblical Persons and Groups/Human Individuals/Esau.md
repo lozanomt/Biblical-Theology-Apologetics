@@ -7,19 +7,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 25 | 19-28 | [[Genesis 25 — The Birth of Esau and Jacob\|The Birth of Esau and Jacob]] |
-| Genesis | 25 | 29-34 | [[Genesis 25 — Esau Sells His Birthright\|Esau Sells His Birthright]] |
-| Genesis | 26 | 6-35 | [[Genesis 26 — Isaac and Abimelech\|Isaac and Abimelech]] |
-| Genesis | 27 | 1-46 | [[Genesis 27 — Isaac Blesses Jacob\|Isaac Blesses Jacob]] |
-| Genesis | 28 | 1-5 | [[Genesis 28 — Jacob Sent to Laban\|Jacob Sent to Laban]] |
-| Genesis | 28 | 6-9 | [[Genesis 28 — Esau Marries an Ishmaelite\|Esau Marries an Ishmaelite]] |
-| Genesis | 32 | 1-21 | [[Genesis 32 — Jacob Fears Esau\|Jacob Fears Esau]] |
-| Genesis | 33 | 1-20 | [[Genesis 33 — Jacob Meets Esau\|Jacob Meets Esau]] |
-| Genesis | 35 | 1-15 | [[Genesis 35 — God Blesses and Renames Jacob\|God Blesses and Renames Jacob]] |
-| Genesis | 35 | 16-29 | [[Genesis 35 — The Deaths of Rachel and Isaac\|The Deaths of Rachel and Isaac]] |
-| Genesis | 36 | 1-43 | [[Genesis 36 — Esau’s Descendants\|Esau’s Descendants]] |
-| Deuteronomy | 2 | 1-25 | [[Deuteronomy 2 — The Wilderness Years\|The Wilderness Years]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Esau. | Existing record metadata; not independently re-audited |
+| Names | Esau; Edom | Existing name and aliases; not independently re-audited |
+| Father | [[Isaac]] | Genesis 25:19–26; 1 Chronicles 1:34 (BSB): “…he father of Isaac. The sons of Isaac: Esau and Israel.” |
+| Mother | [[Rebekah]] | Genesis 25:19–26 |
+| Spouses | [[Oholibamah]] | Genesis 36:14 (BSB): “These are the sons of Esau’s wife Oholibamah (daughter of Anah and g…” |
+| Children | Not yet researched |  |
+| Siblings | [[Jacob]] (same recorded parents) | Genesis 25:19–26 |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | [[Edomites]] (ancestral association; Esau distinguished from the people) | Genesis 36:1, 8–9 |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

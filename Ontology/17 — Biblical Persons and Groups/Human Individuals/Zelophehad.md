@@ -6,10 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Numbers | 26 | 1-65 | [[Numbers 26 — Census of the New Generation\|Census of the New Generation]] |
-| Numbers | 27 | 1-11 | [[Numbers 27 — The Daughters of Zelophehad\|The Daughters of Zelophehad]] |
-| Numbers | 36 | 1-13 | [[Numbers 36 — Marriage of Female Heirs\|Marriage of Female Heirs]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Zelophehad. | Existing record metadata; not independently re-audited |
+| Names | Zelophehad | Existing name and aliases; not independently re-audited |
+| Father | [[Hepher (person - Numbers 26.32)\|Hepher]] | Numbers 26:33 (BSB): “Now Zelophehad son of Hepher had no sons but only da…” |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | Not yet researched |  |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

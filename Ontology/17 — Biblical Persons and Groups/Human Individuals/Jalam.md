@@ -6,8 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 36 | 1-43 | [[Genesis 36 — Esau’s Descendants\|Esau’s Descendants]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Jalam. | Existing record metadata; not independently re-audited |
+| Names | Jalam | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | [[Oholibamah]] | Genesis 36:5 (BSB): “and Oholibamah gave birth to Jeush, Jalam, and Korah. These were the sons of…” |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | [[Jeush (person - Genesis 36.5)\|Jeush]] (shared mother: Oholibamah; other parentage not established here); [[Korah (person - Genesis 36.5)\|Korah]] (shared mother: Oholibamah; other parentage not established here) | Genesis 36:5 (BSB): “and Oholibamah gave birth to Jeush, Jalam, and Korah. These were the sons of… / and Oholibamah gave birth to Jeush, Jalam, and Korah. Thes…”; Genesis 36:5 (BSB): “and Oholibamah gave birth to Jeush, Jalam, and Korah. These were the sons of… / and Oholibamah gave birth to Jeush, Jalam, and Korah. These were the sons of…” |
+| Ancestry | [[Esau]] (named as father in the genealogy; immediate generation not asserted) | 1 Chronicles 1:35 (BSB): “The sons of Esau: Eliphaz, Reuel, Jeush, Jalam, and Korah.” |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

@@ -1,8 +1,8 @@
 ---
-id:
-type:
+id: "Philippi"
+type: "subject"
 aliases: []
-status:
-kind:
-passages:
+status: "references-indexed"
+kind: "place"
 ---
+

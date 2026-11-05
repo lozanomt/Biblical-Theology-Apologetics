@@ -6,8 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Numbers | 34 | 16-29 | [[Numbers 34 — List of Tribal Chiefs\|List of Tribal Chiefs]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Shemuel (person — Numbers 34:20). | Existing record metadata; not independently re-audited |
+| Names | Shemuel | Existing name and aliases; not independently re-audited |
+| Father | [[Ammihud (person - Numbers 34.20)\|Ammihud]] | Numbers 34:20 (BSB): “Shemuel son of Ammihud from the tribe of Simeo…” |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | Not yet researched |  |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

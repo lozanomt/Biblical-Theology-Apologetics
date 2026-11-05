@@ -1,8 +1,8 @@
 ---
-id:
-type:
+id: "Babylonians"
+type: "subject"
 aliases: []
-status:
-kind:
-passages:
+status: "references-indexed"
+kind: "people group"
 ---
+

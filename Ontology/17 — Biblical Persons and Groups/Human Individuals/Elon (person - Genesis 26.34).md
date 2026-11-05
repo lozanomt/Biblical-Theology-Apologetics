@@ -6,9 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 26 | 6-35 | [[Genesis 26 — Isaac and Abimelech\|Isaac and Abimelech]] |
-| Genesis | 36 | 1-43 | [[Genesis 36 — Esau’s Descendants\|Esau’s Descendants]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Elon (person — Genesis 26:34). | Existing record metadata; not independently re-audited |
+| Names | Elon | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | Not yet researched |  |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | [[Hittites]] (explicit ethnic/cultural designation) | Genesis 26:34 (BSB): “…nd Basemath daughter of Elon the Hittite.” |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

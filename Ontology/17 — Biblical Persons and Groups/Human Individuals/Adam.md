@@ -6,11 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 2 | 4-25 | [[Genesis 2 — The Creation of Man and Woman\|The Creation of Man and Woman]] |
-| Genesis | 3 | 1-24 | [[Genesis 3 — The Fall\|The Fall]] |
-| Genesis | 4 | 1-26 | [[Genesis 4 — Cain and Abel\|Cain and Abel]] |
-| Genesis | 5 | 1-32 | [[Genesis 5 — Adam's Descendants to Noah\|Adam's Descendants to Noah]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Adam. | Existing record metadata; not independently re-audited |
+| Names | Adam | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | [[Eve]] | Genesis 4:1 |
+| Children | [[Cain]]; [[Abel]]; [[Seth]] | Genesis 4:1–2, 25 |
+| Siblings | Not yet researched |  |
+| Ancestry | Genealogical offspring: [[Seth]] (generation relationship follows the cited genealogy) | Genesis 5:3 |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

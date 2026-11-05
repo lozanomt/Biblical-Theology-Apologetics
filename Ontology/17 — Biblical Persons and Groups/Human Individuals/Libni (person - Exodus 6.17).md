@@ -3,13 +3,29 @@ id: "Libni (person — Exodus 6:17)"
 type: "subject"
 aliases:
   - "Libni"
+  - "Ladan"
 status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Exodus | 6 | 14-30 | [[Exodus 6 — The Genealogy of Moses and Aaron\|The Genealogy of Moses and Aaron]] |
-| Numbers | 3 | 5-39 | [[Numbers 3 — Duties of the Levites\|Duties of the Levites]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Libni (person — Exodus 6:17). | Existing record metadata; not independently re-audited |
+| Names | Libni; Ladan | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | Not yet researched |  |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

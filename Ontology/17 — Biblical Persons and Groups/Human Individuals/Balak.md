@@ -6,13 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Numbers | 22 | 1-21 | [[Numbers 22 — Balak Summons Balaam\|Balak Summons Balaam]] |
-| Numbers | 22 | 22-41 | [[Numbers 22 — Balaam’s Donkey and the Angel\|Balaam’s Donkey and the Angel]] |
-| Numbers | 23 | 1-12 | [[Numbers 23 — Balaam’s First Oracle\|Balaam’s First Oracle]] |
-| Numbers | 23 | 13-30 | [[Numbers 23 — Balaam’s Second Oracle\|Balaam’s Second Oracle]] |
-| Numbers | 24 | 1-14 | [[Numbers 24 — Balaam’s Third Oracle\|Balaam’s Third Oracle]] |
-| Numbers | 24 | 15-25 | [[Numbers 24 — Balaam’s Final Oracle\|Balaam’s Final Oracle]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Balak. | Existing record metadata; not independently re-audited |
+| Names | Balak | Existing name and aliases; not independently re-audited |
+| Father | [[Zippor]] | Numbers 22:2 (BSB): “Now Balak son of Zippor saw all that Israel had…” |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | Not yet researched |  |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

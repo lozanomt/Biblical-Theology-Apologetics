@@ -7,12 +7,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Numbers | 22 | 1-21 | [[Numbers 22 — Balak Summons Balaam\|Balak Summons Balaam]] |
-| Numbers | 24 | 1-14 | [[Numbers 24 — Balaam’s Third Oracle\|Balaam’s Third Oracle]] |
-| Numbers | 24 | 15-25 | [[Numbers 24 — Balaam’s Final Oracle\|Balaam’s Final Oracle]] |
-| Numbers | 31 | 1-54 | [[Numbers 31 — Vengeance on Midian\|Vengeance on Midian]] |
-| Deuteronomy | 23 | 1-8 | [[Deuteronomy 23 — Those Excluded from the Assembly\|Those Excluded from the Assembly]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Beor (person — Numbers 22:5). | Existing record metadata; not independently re-audited |
+| Names | Beor | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | [[Balaam]] | Numbers 22:5 (BSB): “…nt messengers to summon Balaam son of Beor at Pethor, which is by …” |
+| Siblings | Not yet researched |  |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

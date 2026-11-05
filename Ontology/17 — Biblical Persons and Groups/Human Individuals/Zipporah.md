@@ -6,10 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Exodus | 2 | 11-22 | [[Exodus 2 — Moses Flees to Midian\|Moses Flees to Midian]] |
-| Exodus | 4 | 18-31 | [[Exodus 4 — Moses Returns to Egypt\|Moses Returns to Egypt]] |
-| Exodus | 18 | 1-27 | [[Exodus 18 — Jethro’s Advice\|Jethro’s Advice]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Zipporah. | Existing record metadata; not independently re-audited |
+| Names | Zipporah | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | [[Moses]] | Exodus 2:21; 18:2; Exodus 2:21 (BSB): “Moses agreed to stay with the man, and he gave his daughter Zipporah to Moses in marriage.” |
+| Children | [[Gershom (person - Exodus 2.22)\|Gershom]]; [[Eliezer (person - Exodus 18.4)\|Eliezer]] | Exodus 18:2–4 |
+| Siblings | Not yet researched |  |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

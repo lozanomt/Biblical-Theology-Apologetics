@@ -6,9 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 37 | 12-36 | [[Genesis 37 — Joseph Sold by His Brothers\|Joseph Sold by His Brothers]] |
-| Genesis | 39 | 1-23 | [[Genesis 39 — Joseph and Potiphar’s Wife\|Joseph and Potiphar’s Wife]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Potiphar. | Existing record metadata; not independently re-audited |
+| Names | Potiphar | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | Not yet researched |  |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

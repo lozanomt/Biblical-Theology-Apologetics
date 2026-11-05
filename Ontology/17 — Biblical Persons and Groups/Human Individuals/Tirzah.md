@@ -6,10 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Numbers | 26 | 1-65 | [[Numbers 26 — Census of the New Generation\|Census of the New Generation]] |
-| Numbers | 27 | 1-11 | [[Numbers 27 — The Daughters of Zelophehad\|The Daughters of Zelophehad]] |
-| Numbers | 36 | 1-13 | [[Numbers 36 — Marriage of Female Heirs\|Marriage of Female Heirs]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Tirzah. | Existing record metadata; not independently re-audited |
+| Names | Tirzah | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | Not yet researched |  |
+| Ancestry | [[Zelophehad]] (named as father in the genealogy; immediate generation not asserted) | Numbers 36:11 (BSB): “Mahlah, Tirzah, Hoglah, Milcah, and Noah, the daughters of Zelophehad, were married to cousin…” |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

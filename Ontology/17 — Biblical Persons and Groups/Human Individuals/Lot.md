@@ -6,15 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 11 | 27-32 | [[Genesis 11 — Terah's Descendants\|Terah's Descendants]] |
-| Genesis | 12 | 1-9 | [[Genesis 12 — The Call of Abram\|The Call of Abram]] |
-| Genesis | 13 | 1-18 | [[Genesis 13 — Abram and Lot Separate\|Abram and Lot Separate]] |
-| Genesis | 14 | 1-16 | [[Genesis 14 — Abram Rescues Lot\|Abram Rescues Lot]] |
-| Genesis | 19 | 1-22 | [[Genesis 19 — God Rescues Lot\|God Rescues Lot]] |
-| Genesis | 19 | 23-29 | [[Genesis 19 — God Destroys Sodom\|God Destroys Sodom]] |
-| Genesis | 19 | 30-38 | [[Genesis 19 — Lot and His Daughters\|Lot and His Daughters]] |
-| Deuteronomy | 2 | 1-25 | [[Deuteronomy 2 — The Wilderness Years\|The Wilderness Years]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Lot. | Existing record metadata; not independently re-audited |
+| Names | Lot | Existing name and aliases; not independently re-audited |
+| Father | [[Haran (person - Genesis 11.26)\|Haran]] | Genesis 11:27–29; Genesis 11:27 (BSB): “…, Nahor, and Haran. And Haran became the father of Lot.” |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | [[Milcah (person - Genesis 11.29)\|Milcah]] (shared father; other parentage not established here); [[Iscah]] (shared father; other parentage not established here) | Genesis 11:27–29 |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

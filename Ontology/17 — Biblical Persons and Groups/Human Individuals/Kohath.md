@@ -1,17 +1,30 @@
 ---
 id: "Kohath"
 type: "subject"
-aliases: []
+aliases:
+  - "Kohathite"
 status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 46 | 1-27 | [[Genesis 46 — Joseph Brings His Family to Egypt\|Joseph Brings His Family to Egypt]] |
-| Exodus | 6 | 14-30 | [[Exodus 6 — The Genealogy of Moses and Aaron\|The Genealogy of Moses and Aaron]] |
-| Numbers | 3 | 5-39 | [[Numbers 3 — Duties of the Levites\|Duties of the Levites]] |
-| Numbers | 16 | 1-50 | [[Numbers 16 — Korah’s Rebellion\|Korah’s Rebellion]] |
-| Numbers | 26 | 1-65 | [[Numbers 26 — Census of the New Generation\|Census of the New Generation]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Kohath. | Existing record metadata; not independently re-audited |
+| Names | Kohath; Kohathite | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | [[Amram (person - Exodus 6.18)\|Amram]] | Numbers 26:58 (BSB): “… the Korahite clan. Now Kohath was the father of Amram,” |
+| Siblings | Not yet researched |  |
+| Ancestry | [[Levi (person - Genesis 29.34)\|Levi]] (listed as father in this genealogy; immediate biological parentage not independently established); Genealogical offspring: [[Amram (person - Exodus 6.18)\|Amram]] (generation relationship follows the cited genealogy); Genealogical offspring: [[Izhar (person - Exodus 6.18)\|Izhar]] (generation relationship follows the cited genealogy); Genealogical offspring: [[Hebron (person - Exodus 6.18)\|Hebron]] (generation relationship follows the cited genealogy); Genealogical offspring: [[Uzziel (person - Exodus 6.18)\|Uzziel]] (generation relationship follows the cited genealogy) | Exodus 6:16; Exodus 6:18; Genesis 46:11 (BSB): “The sons of Levi: Gershon, Kohath, and Merari.” |
+| Clan | Not yet researched |  |
+| Tribe | [[Levites]] | Exodus 6:16–20; Numbers 26:57–59; 1 Chronicles 23:14–17 |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

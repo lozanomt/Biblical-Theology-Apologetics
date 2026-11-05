@@ -6,15 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 29 | 1-30 | [[Genesis 29 — Jacob Marries Leah and Rachel\|Jacob Marries Leah and Rachel]] |
-| Genesis | 29-30 | 29:31-35; 30:1-24 | [[Genesis 29 & 30 — Jacob’s Children\|Jacob’s Children]] |
-| Genesis | 30 | 25-43 | [[Genesis 30 — Jacob’s Prosperity\|Jacob’s Prosperity]] |
-| Genesis | 31 | 1-55 | [[Genesis 31 — Jacob Flees from Laban\|Jacob Flees from Laban]] |
-| Genesis | 33 | 1-20 | [[Genesis 33 — Jacob Meets Esau\|Jacob Meets Esau]] |
-| Genesis | 35 | 16-29 | [[Genesis 35 — The Deaths of Rachel and Isaac\|The Deaths of Rachel and Isaac]] |
-| Genesis | 46 | 1-27 | [[Genesis 46 — Joseph Brings His Family to Egypt\|Joseph Brings His Family to Egypt]] |
-| Genesis | 48 | 1-22 | [[Genesis 48 — Jacob Blesses Ephraim and Manasseh\|Jacob Blesses Ephraim and Manasseh]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Rachel. | Existing record metadata; not independently re-audited |
+| Names | Rachel | Existing name and aliases; not independently re-audited |
+| Father | [[Laban]] | Genesis 29:16 |
+| Mother | Not yet researched |  |
+| Spouses | [[Jacob]] | Genesis 29:28–30 |
+| Children | [[Joseph son of Jacob]]; [[Benjamin (person - Genesis 35.18)\|Benjamin]] | Genesis 35:24 |
+| Siblings | [[Leah]] (shared father; other parentage not established here) | Genesis 29:16 |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

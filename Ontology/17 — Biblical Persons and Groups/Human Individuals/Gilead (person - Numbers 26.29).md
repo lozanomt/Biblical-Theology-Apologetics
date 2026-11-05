@@ -1,15 +1,30 @@
 ---
 id: "Gilead (person — Numbers 26:29)"
 type: "subject"
-aliases: []
+aliases:
+  - "Gilead"
 status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Numbers | 26 | 1-65 | [[Numbers 26 — Census of the New Generation\|Census of the New Generation]] |
-| Numbers | 27 | 1-11 | [[Numbers 27 — The Daughters of Zelophehad\|The Daughters of Zelophehad]] |
-| Numbers | 36 | 1-13 | [[Numbers 36 — Marriage of Female Heirs\|Marriage of Female Heirs]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Gilead (person — Numbers 26:29). | Existing record metadata; not independently re-audited |
+| Names | Gilead | Existing name and aliases; not independently re-audited |
+| Father | [[Machir (person - Genesis 50.23)\|Machir]] | Numbers 26:29 (BSB): “…The Machirite clan from Machir, the father of Gilead, and the Gileadite clan…” |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | Not yet researched |  |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

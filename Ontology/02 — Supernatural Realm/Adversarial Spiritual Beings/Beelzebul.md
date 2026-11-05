@@ -1,8 +1,8 @@
 ---
-id:
-type:
+id: "Beelzebul"
+type: "subject"
 aliases: []
-status:
-kind:
-passages:
+status: "references-indexed"
+kind: "named entity"
 ---
+

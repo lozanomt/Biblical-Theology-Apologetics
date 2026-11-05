@@ -1,13 +1,30 @@
 ---
 id: "Sheba (person — Genesis 25:3)"
 type: "subject"
-aliases: []
+aliases:
+  - "Sheba"
 status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 25 | 1-18 | [[Genesis 25 — Abraham’s Death and His Descendants\|Abraham’s Death and His Descendants]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Sheba (person — Genesis 25:3). | Existing record metadata; not independently re-audited |
+| Names | Sheba | Existing name and aliases; not independently re-audited |
+| Father | [[Jokshan]] | Genesis 25:3 (BSB): “Jokshan was the father of Sheba and Dedan. And the sons…” |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | Not yet researched |  |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

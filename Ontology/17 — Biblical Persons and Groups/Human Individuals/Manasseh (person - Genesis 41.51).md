@@ -7,15 +7,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 41 | 37-57 | [[Genesis 41 — Joseph Rises to Power\|Joseph Rises to Power]] |
-| Genesis | 46 | 1-27 | [[Genesis 46 — Joseph Brings His Family to Egypt\|Joseph Brings His Family to Egypt]] |
-| Genesis | 48 | 1-22 | [[Genesis 48 — Jacob Blesses Ephraim and Manasseh\|Jacob Blesses Ephraim and Manasseh]] |
-| Genesis | 50 | 22-26 | [[Genesis 50 — The Death of Joseph\|The Death of Joseph]] |
-| Numbers | 26 | 1-65 | [[Numbers 26 — Census of the New Generation\|Census of the New Generation]] |
-| Numbers | 27 | 1-11 | [[Numbers 27 — The Daughters of Zelophehad\|The Daughters of Zelophehad]] |
-| Numbers | 32 | 1-42 | [[Numbers 32 — Reuben and Gad Settle in Gilead\|Reuben and Gad Settle in Gilead]] |
-| Numbers | 36 | 1-13 | [[Numbers 36 — Marriage of Female Heirs\|Marriage of Female Heirs]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Manasseh (person — Genesis 41:51). | Existing record metadata; not independently re-audited |
+| Names | Manasseh | Existing name and aliases; not independently re-audited |
+| Father | [[Joseph son of Jacob]] | Genesis 41:50–52; Numbers 1:10 (BSB): “from the sons of Joseph: from Ephraim, Elishama son of Ammihud, and from Manasseh, Gamaliel son of Pedahzur;” |
+| Mother | [[Asenath]] | Genesis 41:50–52 |
+| Spouses | Not yet researched |  |
+| Children | [[Machir (person - Genesis 50.23)\|Machir]] | Genesis 50:23 (BSB): “… and indeed the sons of Machir son of Manasseh were brought up on Jose…” |
+| Siblings | [[Ephraim]] (same recorded parents) | Genesis 41:50–52 |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | [[Tribe of Manasseh]] (eponymous ancestor; person distinguished from the later tribe) | Genesis 48:5; Numbers 26:28–34 |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

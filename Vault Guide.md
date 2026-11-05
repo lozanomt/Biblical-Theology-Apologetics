@@ -1,6 +1,6 @@
 # Vault Guide
 
-Last updated: November 4, 2026.
+Last updated: November 5, 2026.
 
 This is the working reference for continuing development of Biblical Theology & Apologetics. Read it before proposing or applying vault changes. The owner's current instructions take precedence over older plans, generated tools, templates, and audit recommendations.
 
@@ -13,16 +13,18 @@ This is the working reference for continuing development of Biblical Theology & 
 5. **No Theology hierarchy.** The owner removed Theology because theological understanding should emerge from study. Do not recreate it or replace it with another doctrine-first hierarchy. Existing subject labels are things to investigate, not required beliefs or conclusions.
 6. Preserve existing user work. Do not overwrite content, rename/move records, delete directories, clear trash, change application settings, install plugins, or commit changes unless the task authorizes those actions. In any ambiguity, prepare a concrete proposal within the permitted scope before applying it.
 
+7. **Ontology passage references and links are curated manually by the owner.** Do not automatically add passage tables, passage sections, or Bible passage links to ontology notes. The owner searches the Bible text for keywords and creates links manually. This supersedes earlier instructions to generate linked or plain-text Passages tables; add them only when expressly requested.
+
 ## Current verified research structure
 
 | Collection | Directories, including root | Markdown files | Current intended contents |
 |---|---:|---:|---|
-| Ontology | 151 | 1370 | Properties-only notes; populate only as requested |
+| Ontology | 151 | 5024 | Naming records retain their properties; passage tables removed; links are curated by the owner |
 | Lexicon | 36 | 139 | Properties-only notes; populate only as requested |
 | Other Literature | 118 | 210 | Properties-only notes; populate only as requested |
-| **Total** | **305** | **1719** | **Properties-only notes** |
+| **Total** | **305** | **5373** | **Research scaffolds and indexed naming records** |
 
-Verified November 4, 2026, within these three collections only, after the Deuteronomy indexing pass. Earlier counts below are historical. Preserve subsequent owner additions.
+Ontology was recounted and verified November 5, 2026, after the Joshua–Revelation naming pass. Lexicon and Other Literature counts are carried forward from the November 4 inventory. Earlier counts below are historical. Preserve subsequent owner additions.
 
 The standard block is YAML frontmatter, displayed by Obsidian as Properties:
 
@@ -39,11 +41,29 @@ passages:
 
 There is no heading or body below it by default. `aliases: []` is an empty list, not a populated alias. The other blank values are intentional. A properties-only note is a research scaffold; it is no longer a zero-byte file. Empty properties do not establish a classification or a conclusion.
 
+## Person tables authorized November 5, 2026
+
+The owner requested the standard **Bibliography** table in person records, with links only to existing ontology subjects for clear family relationships and ontological affiliations. This is an explicit exception to the default properties-only scaffold for these records. Preserve the existing metadata; biographical facts belong in the body rather than additional Obsidian properties.
+
+Use three columns: **Field**, **Information**, and **Evidence**. The standard rows are Identity, Names, Father, Mother, Spouses, Children, Siblings, Ancestry, Clan, Tribe, People, Nation, Roles, Titles, Period, Locations, and Death. The reusable form is `Templates/Person.md`.
+
+The **Nation** row can record political affiliation and citizenship, explicitly labelled as legal status and kept distinct from **People** (ethnic/cultural affiliation), **Tribe**, and **Locations**. Citizenship does not establish ethnicity or residence in the capital. Paul's Roman citizenship by birth is recorded here with an ontology link to `Roman Citizenship` and plain-text evidence, Acts 22:25-29.
+
+Use **Not yet researched** for fields not examined. Use **Not stated** only after checking the relevant evidence, and **Uncertain** or **Disputed** when warranted. Names and identity initially copied from existing metadata are labelled as such, rather than presented as a new identity audit. Family lists may be partial; a populated row does not establish completeness. Distinguish biological, legal, concubine, genealogical, and ancestral relationships. Shared parentage alone does not establish both parents. Genealogical eponyms must remain distinct from similarly named peoples, tribes, nations, territories, and titles; label ancestral affiliations explicitly.
+
+Scripture evidence remains plain text. Do not create passage links or passage tables. Do not infer relationships from name co-occurrence or automatically merge same-name records. The initial implementation added this table to 2,987 existing person records and populated a conservative initial set of family/affiliation facts in 134 records. Unresearched fields remain for the owner's study. Other ontology subjects retain their existing format.
+
+### Person relationship text review, November 5, 2026
+
+The owner requested a review of all person records to establish confident ontology links from text evidence and leave uncertain links for personal research. Reviewed 2987 person notes; updated 1427 and added 1636 ontology wikilink occurrences. Additions cite the external **Berean Standard Bible (BSB)** with supporting wording and plain-text references. The local Bible folder remains excluded. See `Sources/Person-Relationship-Audit-2026-11-05/README.md` for methods, evidence, deferred proposals, and limits. A conservative text check is not a complete biography or a complete identity audit. Preserve unresearched fields; do not infer relationships from name co-occurrence, automatic synonym harmonizations, or shared political geography.
+
+Genealogical relationships with unestablished generation distance belong in **Ancestry** with a qualification. Direct-parent and child rows require evidence supporting immediate parentage. Siblings may be established by explicit wording or a verified shared immediate parent; identify which parent is shared rather than assuming full sibling status. Spouse and affiliation links should identify concubine relationships, ancestral associations, or legal citizenship when relevant. No passage links or passage tables are authorized.
+
 ## Collection responsibilities
 
 | Location | Purpose | Scope rule |
 |---|---|---|
-| Ontology | Canonical records for entities, concepts, events, places, practices, traditions, and methods | One record per distinct subject, with a clear scope when developed |
+| Ontology | 151 | 5024 | Naming records retain their properties; passage tables removed; links are curated by the owner |
 | Lexicon | Language-specific lexemes, roots, lexical methods, and disputed linguistic readings | Distinguish language, grammatical identity, senses, and corpus |
 | Other Literature | Ancient works, components, and existing corpus-specific textual witnesses | Distinguish a work, a part, a witness, an edition, and a modern study |
 | Sources | Original PDFs and records for modern sources actually consulted | Preserve attachments; attribute claims to the actual speaker/author |
@@ -310,3 +330,25 @@ Passage metadata was read under the owner's scoped authorization to resolve refe
 The owner authorized the same passage-table format for Deuteronomy-indexed ontology notes. Converted the remaining 34 notes, mapping all 62 existing verse associations into 51 unique passage rows. Other metadata and unrelated content were preserved; notes already converted in preceding book passes were unchanged. All Deuteronomy-linked ontology notes now use the four-column Passages table, canonical ordering, and passage-title links, without the duplicate `passages` frontmatter property. This is a conversion of existing indexed references, not a new name audit.
 
 Passage metadata was read under the owner's scoped authorization to resolve these references; no Bible files were modified. All converted reference mappings, saved metadata, and row counts were checked, and no Deuteronomy references remain in ontology passages properties. Other books require their own request.
+
+## Joshua–Revelation proper-name indexing - November 5, 2026
+
+The owner explicitly authorized finding proper nouns throughout the 61 remaining Bible books, completing the corresponding ontology properties, and adding linked Passages tables. Read 2,038 local ESV passage notes from Joshua through Revelation. Created 3,654 ontology notes and updated 562 existing notes, including 46 previously blank scaffolds. The affected 4,216 notes contain 21,306 passage rows, including preserved references from earlier passes. A total of 34,691 note–verse/fragment associations were verified against literal name forms. These are scoped naming records, not a verified count of distinct historical people or sites.
+
+Use id, type, aliases, status, and kind properties for these indexed notes, with no duplicate passages property. Empty aliases lists are valid when no additional verified form is available. Preserve owner-populated metadata. Put the Book / Chapter / Verses / Passage link table under `## Passages`, order it canonically, and display passage titles while targeting their actual filenames. Fifteen profiles retain `identity-review` status. Do not merge unresolved genealogy correspondences, same-named people, or disputed place identifications solely because an auxiliary index groups them together.
+
+Candidate aid: STEPBible TIPNR, STEPBible.org, CC BY 4.0, commit `5de0a47f35f0fc13dfe1430d104e5db8a4285f9c`. Naming records and reference candidates were checked against the local ESV text. Generic translations, ordinary capitalized words, editorial headings, and absent textual variants were excluded. A final coverage audit added 154 explicit ESV name occurrences not captured by the initial candidate matching, with narrative/genealogy context used for identification. Source AI-generated biographical descriptions were not imported. Ancestors, tribes/peoples, places, royal titles, named deities and divine designations, named objects, textual sources, and uncertain profiles have separately scoped records. The literal-reference index does not complete biographical, historical, or theological research.
+
+This request expressly authorized the Bible-folder reads necessary for the remaining-book name search and passage validation. No Bible files were modified. Every new association was checked for a literal name form; every saved note and table row count was verified; all 808 pre-existing ontology notes outside the change plan were verified unchanged. Final Ontology inventory: 151 directories and 5,024 Markdown files, with 4,619 notes containing Passages tables.
+
+Audit, attribution, scope decisions, per-book totals, original copies of updated notes, and verification results are saved in `Sources/Name-Index-Joshua-Revelation-2026-11-05/`. Its `index.json` maps source keys to canonical paths and literal references for future work. Reuse this mapping, preserve existing tables, and reassess unresolved identities before merging records. Source: https://github.com/STEPBible/STEPBible-Data ; license: https://creativecommons.org/licenses/by/4.0/ .
+
+## Removal of generated ontology passage links - November 5, 2026
+
+The owner requested removal of all generated passage links from Ontology and will make connections manually. Removed 21,950 passage wikilinks from 4,619 notes, retaining their displayed passage titles as plain text and renaming the table column to Passage. All 5,024 ontology Markdown files and their property values were preserved. Other content and non-passage links were preserved. Only Ontology notes and this guide were changed; the Bible folder was not accessed for this removal.
+
+The complete ontology scan verified that no Bible passage wikilinks remain. Keep reference tables as plain text and let the owner decide which connections deserve graph links. Earlier linked-index descriptions above are historical and do not authorize recreating those links.
+
+## Removal of ontology passage tables - November 5, 2026
+
+The owner requested removal of all passage tables and will use keyword searches to find passages. Removed the generated Passages headings and tables from 4,619 ontology notes. All 5,024 Markdown files, their frontmatter property values, and other content were preserved. Saved files were checked and no passage tables remain. Do not recreate passage tables, sections, or links without an explicit request. Earlier indexing and table-format instructions are historical and are superseded by this preference. The Bible folder was not accessed or modified.

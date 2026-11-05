@@ -6,16 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 24 | 1-67 | [[Genesis 24 — Isaac and Rebekah\|Isaac and Rebekah]] |
-| Genesis | 25 | 19-28 | [[Genesis 25 — The Birth of Esau and Jacob\|The Birth of Esau and Jacob]] |
-| Genesis | 27 | 1-46 | [[Genesis 27 — Isaac Blesses Jacob\|Isaac Blesses Jacob]] |
-| Genesis | 28 | 1-5 | [[Genesis 28 — Jacob Sent to Laban\|Jacob Sent to Laban]] |
-| Genesis | 29 | 1-30 | [[Genesis 29 — Jacob Marries Leah and Rachel\|Jacob Marries Leah and Rachel]] |
-| Genesis | 30 | 25-43 | [[Genesis 30 — Jacob’s Prosperity\|Jacob’s Prosperity]] |
-| Genesis | 31 | 1-55 | [[Genesis 31 — Jacob Flees from Laban\|Jacob Flees from Laban]] |
-| Genesis | 32 | 1-21 | [[Genesis 32 — Jacob Fears Esau\|Jacob Fears Esau]] |
-| Genesis | 46 | 1-27 | [[Genesis 46 — Joseph Brings His Family to Egypt\|Joseph Brings His Family to Egypt]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Laban. | Existing record metadata; not independently re-audited |
+| Names | Laban | Existing name and aliases; not independently re-audited |
+| Father | [[Bethuel]] | Genesis 24:15, 24, 29; 25:20; 28:5; Genesis 28:5 (BSB): “…acob to Paddan-aram, to Laban son of Bethuel the Aramean, the brothe…” |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | [[Leah]]; [[Rachel]] | Genesis 29:16 |
+| Siblings | [[Rebekah]] (shared father; other parentage not established here) | Genesis 24:15, 24, 29; 25:20; 28:5; Genesis 28:5; Genesis 22:23 (BSB): “…acob to Paddan-aram, to Laban son of Bethuel the Aramean, the brothe… / And Bethuel became the father of Rebekah. Milcah bore these eigh…” |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | [[Arameans]] | Genesis 25:20; 28:5; Genesis 25:20 (BSB): “…-aram and the sister of Laban the Aramean.” |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

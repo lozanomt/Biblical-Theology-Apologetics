@@ -1,8 +1,9 @@
 ---
-id:
-type:
-aliases: []
-status:
-kind:
-passages:
+id: "Mount of Olives"
+type: "subject"
+aliases:
+  - "Olivet"
+status: "references-indexed"
+kind: "place"
 ---
+

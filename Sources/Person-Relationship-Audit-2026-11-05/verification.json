@@ -1,0 +1,22 @@
+{
+  "personFilesReviewed": 2987,
+  "sourceProfiles": 3054,
+  "unambiguouslyMappedProfiles": 2923,
+  "scriptureBooks": 66,
+  "scriptureVerses": 31086,
+  "relationshipCandidates": 6688,
+  "acceptedRelationshipProofs": 1313,
+  "notesChanged": 1427,
+  "newOntologyLinks": 1636,
+  "verifiedExistingLinkOccurrences": 160,
+  "notesWithNoAcceptedNewEvidence": 1560,
+  "deferredCandidates": 5996,
+  "rowsUpdated": 1679,
+  "ontologyFilesChecked": 5024,
+  "frontmatterPreserved": true,
+  "otherOntologyNotesPreserved": true,
+  "allTargetsExistingOntologyNotes": true,
+  "passageLinksAdded": 0,
+  "localBibleFolderAccessed": false,
+  "verified": true
+}

@@ -1,0 +1,30 @@
+---
+id: "Abdon (person - 1 Chronicles 8.23)"
+type: "subject"
+aliases:
+  - "Abdon"
+status: "references-indexed"
+kind: "person"
+---
+
+## Bibliography
+
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Abdon (person - 1 Chronicles 8.23). | Existing record metadata; not independently re-audited |
+| Names | Abdon | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | Not yet researched |  |
+| Ancestry | [[Shashak]] (named as father in the genealogy; immediate generation not asserted) | 1 Chronicles 8:23; 1 Chronicles 8:25 (BSB): “Abdon, Zichri, Hanan, Iphdeiah, and Penuel were the sons of Shashak.” |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

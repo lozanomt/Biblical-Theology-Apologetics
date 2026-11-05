@@ -6,13 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 11 | 10-26 | [[Genesis 11 — Shem’s Descendants\|Shem’s Descendants]] |
-| Genesis | 11 | 27-32 | [[Genesis 11 — Terah's Descendants\|Terah's Descendants]] |
-| Genesis | 22 | 1-24 | [[Genesis 22 — The Sacrifice of Isaac\|The Sacrifice of Isaac]] |
-| Genesis | 24 | 1-67 | [[Genesis 24 — Isaac and Rebekah\|Isaac and Rebekah]] |
-| Genesis | 29 | 1-30 | [[Genesis 29 — Jacob Marries Leah and Rachel\|Jacob Marries Leah and Rachel]] |
-| Genesis | 31 | 1-55 | [[Genesis 31 — Jacob Flees from Laban\|Jacob Flees from Laban]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Nahor (person — Genesis 11:26). | Existing record metadata; not independently re-audited |
+| Names | Nahor | Existing name and aliases; not independently re-audited |
+| Father | [[Terah]] | Genesis 11:26–27; Genesis 11:27 (BSB): “…s the account of Terah. Terah became the father of Abram, Nahor, and Haran. And Haran became the f…” |
+| Mother | Not yet researched |  |
+| Spouses | [[Milcah (person - Genesis 11.29)\|Milcah]] | Genesis 11:29; Genesis 11:29 (BSB): “…fe was named Sarai, and Nahor’s wife was named Milcah; she was the daughter o…” |
+| Children | [[Bethuel]] | Genesis 22:20–23; Genesis 24:47 (BSB): “…plied, ‘The daughter of Bethuel son of Nahor, whom Milcah bore to hi…” |
+| Siblings | [[Abraham]] (shared father; other parentage not established here); [[Haran (person - Genesis 11.26)\|Haran]] (shared father; other parentage not established here) | Genesis 11:26–27; Genesis 22:23 (BSB): “…ore these eight sons to Abraham’s brother Nahor.” |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

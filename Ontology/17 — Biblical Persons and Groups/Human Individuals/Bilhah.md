@@ -6,12 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 29 | 1-30 | [[Genesis 29 — Jacob Marries Leah and Rachel\|Jacob Marries Leah and Rachel]] |
-| Genesis | 29-30 | 29:31-35; 30:1-24 | [[Genesis 29 & 30 — Jacob’s Children\|Jacob’s Children]] |
-| Genesis | 35 | 16-29 | [[Genesis 35 — The Deaths of Rachel and Isaac\|The Deaths of Rachel and Isaac]] |
-| Genesis | 37 | 1-11 | [[Genesis 37 — Joseph’s Dreams\|Joseph’s Dreams]] |
-| Genesis | 46 | 1-27 | [[Genesis 46 — Joseph Brings His Family to Egypt\|Joseph Brings His Family to Egypt]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Bilhah. | Existing record metadata; not independently re-audited |
+| Names | Bilhah | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | [[Jacob]] (given as wife; also called concubine) | Genesis 30:4; 35:22 |
+| Children | [[Dan (person - Genesis 30.6)\|Dan]]; [[Naphtali]] | Genesis 35:25 |
+| Siblings | Not yet researched |  |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

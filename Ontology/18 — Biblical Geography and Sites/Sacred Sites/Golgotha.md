@@ -1,8 +1,8 @@
 ---
-id:
-type:
+id: "Golgotha"
+type: "subject"
 aliases: []
-status:
-kind:
-passages:
+status: "references-indexed"
+kind: "place"
 ---
+

@@ -7,13 +7,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Exodus | 6 | 14-30 | [[Exodus 6 — The Genealogy of Moses and Aaron\|The Genealogy of Moses and Aaron]] |
-| Exodus | 24 | 1-18 | [[Exodus 24 — The Covenant Confirmed\|The Covenant Confirmed]] |
-| Exodus | 28 | 1-43 | [[Exodus 28 — The Priests’ Garments\|The Priests’ Garments]] |
-| Leviticus | 10 | 1-20 | [[Leviticus 10 — The Death of Nadab and Abihu\|The Death of Nadab and Abihu]] |
-| Numbers | 3 | 1-4 | [[Numbers 3 — The Sons of Aaron\|The Sons of Aaron]] |
-| Numbers | 26 | 1-65 | [[Numbers 26 — Census of the New Generation\|Census of the New Generation]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Nadab (person — Exodus 6:23). | Existing record metadata; not independently re-audited |
+| Names | Nadab | Existing name and aliases; not independently re-audited |
+| Father | [[Aaron]] | Exodus 6:23; Leviticus 10:1 (BSB): “Now Aaron’s sons Nadab and Abihu took their censers, put fire in them and added incense, and offered unauthorized fire before the LORD, contrary to His command.” |
+| Mother | [[Elisheba]] | Exodus 6:23; Exodus 6:23 (BSB): “And Aaron married Elisheba, the daughter of Amminadab and sister of Nahshon, and she bore him Nadab and Abihu, Eleazar and …” |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | [[Abihu]] (same recorded parents); [[Eleazar (person - Exodus 6.23)\|Eleazar]] (same recorded parents); [[Ithamar]] (same recorded parents) | Exodus 6:23; Exodus 6:23 (BSB): “And Aaron married Elisheba, the daughter of Amminadab and sister of Nahshon, and she bore him Nadab and Abihu, Eleazar and Ithamar. / And Aaron married Elisheba, the daughter of Amminadab and sister of Nahshon, and she bore him Nadab and Abihu, Eleazar and …”; Exodus 6:23 (BSB): “And Aaron married Elisheba, the daughter of Amminadab and sister of Nahshon, and she bore him Nadab and Abihu, Eleazar and Ithamar. / And Aaron married Elisheba, the daughter of Amminadab and sister of Nahshon, and she bore him Nadab and Abihu, Eleazar and …”; Exodus 6:23 (BSB): “And Aaron married Elisheba, the daughter of Amminadab and sister of Nahshon, and she bore him Nadab and Abihu, Eleazar and Ithamar. / And Aaron married Elisheba, the daughter of Amminadab and sister of Nahshon, and she bore him Nadab and Abihu, Eleazar and …” |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | [[Levites]] | Exodus 6:16–25 |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

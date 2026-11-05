@@ -1,8 +1,8 @@
 ---
-id:
-type:
+id: "Hermes"
+type: "subject"
 aliases: []
-status:
-kind:
-passages:
+status: "references-indexed"
+kind: "named entity"
 ---
+

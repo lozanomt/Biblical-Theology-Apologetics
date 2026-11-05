@@ -6,11 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 10 | 1-32 | [[Genesis 10 — Nations Descended from Noah\|Nations Descended from Noah]] |
-| Genesis | 24 | 1-67 | [[Genesis 24 — Isaac and Rebekah\|Isaac and Rebekah]] |
-| Genesis | 35 | 1-15 | [[Genesis 35 — God Blesses and Renames Jacob\|God Blesses and Renames Jacob]] |
-| Genesis | 42 | 1-38 | [[Genesis 42 — Joseph’s Brothers Go to Egypt\|Joseph’s Brothers Go to Egypt]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Put. | Existing record metadata; not independently re-audited |
+| Names | Put | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | Not yet researched |  |
+| Ancestry | [[Ham (person - Genesis 5.32)\|Ham]] (listed as father in this genealogy; immediate biological parentage not independently established) | Genesis 10:6; Genesis 10:6 (BSB): “The sons of Ham: Cush, Mizraim, Put, and Canaan.” |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

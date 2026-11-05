@@ -1,8 +1,8 @@
 ---
-id:
-type:
+id: "Shiloh"
+type: "subject"
 aliases: []
-status:
-kind:
-passages:
+status: "references-indexed"
+kind: "place"
 ---
+

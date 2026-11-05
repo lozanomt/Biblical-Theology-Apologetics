@@ -6,8 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 22 | 1-24 | [[Genesis 22 — The Sacrifice of Isaac\|The Sacrifice of Isaac]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Gaham. | Existing record metadata; not independently re-audited |
+| Names | Gaham | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | [[Reumah]] | Genesis 22:24 (BSB): “…ncubine, whose name was Reumah, bore Tebah, Gaham, Tahash, and Maacah.” |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | [[Tebah]] (shared mother: Reumah; other parentage not established here); [[Tahash]] (shared mother: Reumah; other parentage not established here); [[Maacah (person - Genesis 22.24)\|Maacah]] (shared mother: Reumah; other parentage not established here) | Genesis 22:24 (BSB): “…ncubine, whose name was Reumah, bore Tebah, Gaham, Tahash, and Maacah. / …ncubine, whose name was Reumah, bore Tebah, Gaham, Tahash, and Maa…”; Genesis 22:24 (BSB): “…ncubine, whose name was Reumah, bore Tebah, Gaham, Tahash, and Maacah. / …ncubine, whose name was Reumah, bore Tebah, Gaham, Tahash, and Maacah.”; Genesis 22:24 (BSB): “…ncubine, whose name was Reumah, bore Tebah, Gaham, Tahash, and Maacah. / …ncubine, whose name was Reumah, bore Tebah, Gaham, Tahash, and Maacah.” |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

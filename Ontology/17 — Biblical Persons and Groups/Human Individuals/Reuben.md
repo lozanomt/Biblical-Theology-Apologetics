@@ -6,17 +6,24 @@ status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 29-30 | 29:31-35; 30:1-24 | [[Genesis 29 & 30 — Jacob’s Children\|Jacob’s Children]] |
-| Genesis | 35 | 16-29 | [[Genesis 35 — The Deaths of Rachel and Isaac\|The Deaths of Rachel and Isaac]] |
-| Genesis | 37 | 12-36 | [[Genesis 37 — Joseph Sold by His Brothers\|Joseph Sold by His Brothers]] |
-| Genesis | 42 | 1-38 | [[Genesis 42 — Joseph’s Brothers Go to Egypt\|Joseph’s Brothers Go to Egypt]] |
-| Genesis | 46 | 1-27 | [[Genesis 46 — Joseph Brings His Family to Egypt\|Joseph Brings His Family to Egypt]] |
-| Genesis | 48 | 1-22 | [[Genesis 48 — Jacob Blesses Ephraim and Manasseh\|Jacob Blesses Ephraim and Manasseh]] |
-| Genesis | 49 | 1-27 | [[Genesis 49 — Jacob Blesses His Sons\|Jacob Blesses His Sons]] |
-| Exodus | 1 | 1-7 | [[Exodus 1 — Israel Increases Greatly in Egypt\|Israel Increases Greatly in Egypt]] |
-| Exodus | 6 | 14-30 | [[Exodus 6 — The Genealogy of Moses and Aaron\|The Genealogy of Moses and Aaron]] |
-| Numbers | 26 | 1-65 | [[Numbers 26 — Census of the New Generation\|Census of the New Generation]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Reuben. | Existing record metadata; not independently re-audited |
+| Names | Reuben | Existing name and aliases; not independently re-audited |
+| Father | [[Jacob]] | Genesis 35:23 |
+| Mother | [[Leah]] | Genesis 35:23; Genesis 29:32 (BSB): “And Leah conceived and gave birth to a son, and she named him Reuben, for she said, "The LORD has seen my affliction. Surely my husband will…” |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | [[Simeon (person - Genesis 29.33)\|Simeon]] (same recorded parents); [[Levi (person - Genesis 29.34)\|Levi]] (same recorded parents); [[Judah (person - Genesis 29.35)\|Judah]] (same recorded parents); [[Issachar (person - Genesis 30.18)\|Issachar]] (same recorded parents); [[Zebulun]] (same recorded parents); [[Dinah]] (same recorded parents); [[Joseph son of Jacob]] (half-sibling; shared father); [[Benjamin (person - Genesis 35.18)\|Benjamin]] (half-sibling; shared father); [[Dan (person - Genesis 30.6)\|Dan]] (half-sibling; shared father); [[Naphtali]] (half-sibling; shared father); [[Gad (person - Genesis 30.11)\|Gad]] (half-sibling; shared father); [[Asher]] (half-sibling; shared father) | Genesis 35:23; Genesis 35:23; Genesis 30:21; 34:1; Genesis 35:23; Genesis 35:24; Genesis 35:23; Genesis 35:25; Genesis 35:23; Genesis 35:26; Genesis 30:21; Genesis 29:32 (BSB): “After that, Leah gave birth to a daughter and named her Dinah. / And Leah conceived and gave birth to a son, and she named him Reuben, for she said, "The LORD has seen my affliction. Surely my husband will…” |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | [[Tribe of Reuben]] (eponymous ancestor; person distinguished from the later tribe) | Genesis 49:1–28 |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

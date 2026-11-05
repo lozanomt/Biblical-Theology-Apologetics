@@ -1,16 +1,30 @@
 ---
 id: "Merari"
 type: "subject"
-aliases: []
+aliases:
+  - "Merarite"
 status: "references-indexed"
 kind: "person"
 ---
 
-## Passages
+## Bibliography
 
-| Book | Chapter | Verses | Passage link |
-| --- | --- | --- | --- |
-| Genesis | 46 | 1-27 | [[Genesis 46 — Joseph Brings His Family to Egypt\|Joseph Brings His Family to Egypt]] |
-| Exodus | 6 | 14-30 | [[Exodus 6 — The Genealogy of Moses and Aaron\|The Genealogy of Moses and Aaron]] |
-| Numbers | 3 | 5-39 | [[Numbers 3 — Duties of the Levites\|Duties of the Levites]] |
-| Numbers | 26 | 1-65 | [[Numbers 26 — Census of the New Generation\|Census of the New Generation]] |
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Merari. | Existing record metadata; not independently re-audited |
+| Names | Merari; Merarite | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | Not yet researched |  |
+| Ancestry | [[Levi (person - Genesis 29.34)\|Levi]] (listed as father in this genealogy; immediate biological parentage not independently established) | Exodus 6:16; Genesis 46:11 (BSB): “The sons of Levi: Gershon, Kohath, and Merari.” |
+| Clan | Not yet researched |  |
+| Tribe | [[Levites]] | Exodus 6:16–20; Numbers 26:57–59; 1 Chronicles 23:14–17 |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |
