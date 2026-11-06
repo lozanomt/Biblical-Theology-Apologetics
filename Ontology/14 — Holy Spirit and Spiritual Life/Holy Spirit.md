@@ -1,8 +1,9 @@
 ---
-id: "Holy Spirit"
-type: "subject"
+id: Holy Spirit
+type: subject
 aliases:
-  - "Holy Ghost"
-status: "draft"
-kind: "entity"
+  - Holy Ghost
+  - Spirit of God
+status: draft
+kind: entity
 ---

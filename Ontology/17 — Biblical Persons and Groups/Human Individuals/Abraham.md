@@ -6,7 +6,6 @@ aliases:
 status: references-indexed
 kind: "person"
 ---
-
 ## Bibliography
 
 | Field | Information | Evidence |

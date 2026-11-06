@@ -1,10 +1,10 @@
 {
   "collapse-filter": false,
-  "search": "file: Jesus",
+  "search": "File: Abraham OR Abram",
   "showTags": false,
-  "showAttachments": false,
+  "showAttachments": true,
   "hideUnresolved": false,
-  "showOrphans": false,
+  "showOrphans": true,
   "collapse-color-groups": false,
   "colorGroups": [],
   "collapse-display": false,
@@ -13,10 +13,10 @@
   "nodeSizeMultiplier": 0.716682926829268,
   "lineSizeMultiplier": 0.716682926829268,
   "collapse-forces": false,
-  "centerStrength": 0.350634146341463,
+  "centerStrength": 0.488,
   "repelStrength": 14.645444342414,
   "linkStrength": 0.750243902439024,
   "linkDistance": 235,
-  "scale": 1.2414543899483013,
+  "scale": 0.8854989543150351,
   "close": false
 }
