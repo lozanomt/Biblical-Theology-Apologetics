@@ -1,0 +1,29 @@
+---
+id: "Jada"
+type: "subject"
+aliases: []
+status: "references-indexed"
+kind: "person"
+---
+
+## Bibliography
+
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Jada. | Existing record metadata; not independently re-audited |
+| Names | Jada | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | Not yet researched |  |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | [[Shammai (person - 1 Chronicles 2.28)\|Shammai]] | 1 Chronicles 2:32 (ESV) |
+| Ancestry | [[Onam (person - 1 Chronicles 2.26)\|Onam]] (named as father in the genealogy; immediate generation not asserted) | 1 Chronicles 2:28 (ESV) |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

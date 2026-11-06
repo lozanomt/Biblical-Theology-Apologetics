@@ -1,8 +1,49 @@
 # Vault Guide
 
-Last updated: November 5, 2026.
+Last updated: November 6, 2026.
 
 This is the working reference for continuing development of Biblical Theology & Apologetics. Read it before proposing or applying vault changes. The owner's current instructions take precedence over older plans, generated tools, templates, and audit recommendations.
+
+## Current directory structure — November 6, 2026
+
+This section supersedes older directory paths, counts, and centralized-template instructions below. Historical audit sections describe earlier states and are not migration instructions.
+
+The owner authorized a shallow reorganization, preserving existing records and using local templates named `==Template Name==.md`. No notes were merged and no research claims were added. Filing is provisional organization, not a theological conclusion or identity verification.
+
+| Folder | Placement rule |
+|---|---|
+| Ontology/People | Individual humans; retain qualified names and uncertain identities |
+| Ontology/Beings | Divine and supernatural beings, kinds of beings, and existing deity-name records; disputed identities remain disputed |
+| Ontology/Groups | Peoples, nations, tribes, families, and collective bodies |
+| Ontology/Places | Geographic places, sacred spaces, and named cosmic realms |
+| Ontology/Objects | Physical objects, furnishings, and cult objects |
+| Ontology/Concepts | Themes, events, roles, titles, practices, methods, and interpretations |
+| Lexicon/Hebrew | Hebrew words, roots, and disputed readings |
+| Lexicon/Aramaic | Biblical Aramaic entries |
+| Lexicon/Greek | Greek entries from both NT and Septuagint; distinguish corpus when developing notes |
+| Lexicon/Comparative | Other ancient-language entries, including Old Aramaic; preserve language-qualified titles |
+| Lexicon/Methods | Lexical method, grammar, and cross-language methodology |
+| Literature/Ancient | Ancient works, parts, named textual sources, versions, and manuscript witnesses |
+| Literature/Sources | Modern sources and original attachments; existing author/transcript and audit folders retained |
+| Lessons | Teaching notes and the passage-study template, outside the excluded Bible folder |
+
+Use one canonical home. Put Moses in People; priesthood as a role or theme in Concepts; Hebrew kohen in Lexicon/Hebrew; a source discussing priesthood in Literature. An entity and a title are distinct research scopes. Named text records moved to Literature/Ancient without claiming that a surviving edition exists. Event notes use Concepts rather than a separate chronology hierarchy. Retain existing disambiguation; do not merge homonyms automatically.
+
+Heiser's Deuteronomy 32 worldview is the owner's current study focus. The existing Deuteronomy 32 Worldview note is in Ontology/Concepts. This focus does not authorize filling notes, automatically adding relationships, or treating an interpretation as an established lexical meaning.
+
+### Local templates
+
+The separate Templates directory has been removed. Each active research category has a local `==Name==.md` form, including `Ontology/People/==Person==.md`. Collection roots also contain a general form. Literature/Ancient retains both Ancient Work and Textual Witness forms. Sources includes Source, Heiser Source, and Podcast Episode forms in their respective working folders. Lessons contains Lesson and Passage Study forms. Audit archives are historical records, not new-note destinations, and have no templates.
+
+Copy the relevant form and give the new note its own descriptive filename. The equals-sign convention is intended for name sorting; no Obsidian settings or plugins were changed. Templates do not grant permission to bulk-populate notes. New research-category forms use the blank properties scaffold; the existing Person form preserves the Bibliography table. The Bible folder remains excluded, so no templates were added inside it and incoming links from it were not checked or rewritten.
+
+### Preservation and verification scope
+
+Moved 5,855 existing files, including source attachments and the five former templates. Added 17 local templates. Preserved subject-note contents and populated metadata. Updated the active source identity/evidence indexes to relocated paths; preserved historical before-change JSON snapshots verbatim. Removed only empty legacy directories. Verification covers Ontology, Lexicon, Literature, Lessons, and this guide. Initial discovery inadvertently read the excluded Bible folder before this guide was found; it was then removed from the working inventory and was not modified or used in subsequent verification.
+
+## ESV reference convention — November 6, 2026
+
+The owner requests ESV throughout Ontology. All Scripture citations in ontology evidence tables now designate the English Standard Version. Removed 1,796 BSB quotation fragments from 1,427 notes, retaining their chapter-and-verse references and existing relationship assertions. These are reference-only citations, not ESV quotations. Changing the designated translation does not mean that prior BSB-derived relationship claims have been independently re-verified against ESV wording; that textual validation remains outstanding. Preserve this provenance distinction when researching differences in names, genealogies, or readings. Do not label wording from another translation as ESV. Future quotations must be checked against an identified ESV source. Names, metadata, ontology links, and unresearched fields were preserved. No local Bible files were accessed.
 
 ## Owner's standing instructions
 
@@ -15,7 +56,7 @@ This is the working reference for continuing development of Biblical Theology & 
 
 7. **Ontology passage references and links are curated manually by the owner.** Do not automatically add passage tables, passage sections, or Bible passage links to ontology notes. The owner searches the Bible text for keywords and creates links manually. This supersedes earlier instructions to generate linked or plain-text Passages tables; add them only when expressly requested.
 
-## Current verified research structure
+## Historical research structure before November 6 reorganization
 
 | Collection | Directories, including root | Markdown files | Current intended contents |
 |---|---:|---:|---|
@@ -45,7 +86,7 @@ There is no heading or body below it by default. `aliases: []` is an empty list,
 
 The owner requested the standard **Bibliography** table in person records, with links only to existing ontology subjects for clear family relationships and ontological affiliations. This is an explicit exception to the default properties-only scaffold for these records. Preserve the existing metadata; biographical facts belong in the body rather than additional Obsidian properties.
 
-Use three columns: **Field**, **Information**, and **Evidence**. The standard rows are Identity, Names, Father, Mother, Spouses, Children, Siblings, Ancestry, Clan, Tribe, People, Nation, Roles, Titles, Period, Locations, and Death. The reusable form is `Templates/Person.md`.
+Use three columns: **Field**, **Information**, and **Evidence**. The standard rows are Identity, Names, Father, Mother, Spouses, Children, Siblings, Ancestry, Clan, Tribe, People, Nation, Roles, Titles, Period, Locations, and Death. The reusable form is `Ontology/People/%3D%3DPerson%3D%3D.md`.
 
 The **Nation** row can record political affiliation and citizenship, explicitly labelled as legal status and kept distinct from **People** (ethnic/cultural affiliation), **Tribe**, and **Locations**. Citizenship does not establish ethnicity or residence in the capital. Paul's Roman citizenship by birth is recorded here with an ontology link to `Roman Citizenship` and plain-text evidence, Acts 22:25-29.
 
@@ -55,7 +96,7 @@ Scripture evidence remains plain text. Do not create passage links or passage ta
 
 ### Person relationship text review, November 5, 2026
 
-The owner requested a review of all person records to establish confident ontology links from text evidence and leave uncertain links for personal research. Reviewed 2987 person notes; updated 1427 and added 1636 ontology wikilink occurrences. Additions cite the external **Berean Standard Bible (BSB)** with supporting wording and plain-text references. The local Bible folder remains excluded. See `Sources/Person-Relationship-Audit-2026-11-05/README.md` for methods, evidence, deferred proposals, and limits. A conservative text check is not a complete biography or a complete identity audit. Preserve unresearched fields; do not infer relationships from name co-occurrence, automatic synonym harmonizations, or shared political geography.
+The owner requested a review of all person records to establish confident ontology links from text evidence and leave uncertain links for personal research. Reviewed 2987 person notes; updated 1427 and added 1636 ontology wikilink occurrences. Additions cite the external **Berean Standard Bible (BSB)** with supporting wording and plain-text references. The local Bible folder remains excluded. See `Literature/Sources/Person-Relationship-Audit-2026-11-05/README.md` for methods, evidence, deferred proposals, and limits. A conservative text check is not a complete biography or a complete identity audit. Preserve unresearched fields; do not infer relationships from name co-occurrence, automatic synonym harmonizations, or shared political geography.
 
 Genealogical relationships with unestablished generation distance belong in **Ancestry** with a qualification. Direct-parent and child rows require evidence supporting immediate parentage. Siblings may be established by explicit wording or a verified shared immediate parent; identify which parent is shared rather than assuming full sibling status. Spouse and affiliation links should identify concubine relationships, ancestral associations, or legal citizenship when relevant. No passage links or passage tables are authorized.
 
@@ -68,7 +109,7 @@ Genealogical relationships with unestablished generation distance belong in **An
 | Other Literature | Ancient works, components, and existing corpus-specific textual witnesses | Distinguish a work, a part, a witness, an edition, and a modern study |
 | Sources | Original PDFs and records for modern sources actually consulted | Preserve attachments; attribute claims to the actual speaker/author |
 | Lessons | Teaching derived from research | Separate audience adaptation from the evidence and research record |
-| Templates | Reusable forms for work the owner explicitly requests | Templates are optional work aids, not permission to populate notes |
+| Local ==Name== templates | Reusable forms inside their destination folders | Optional work aids, not permission to populate notes |
 | Vault Guide.md | Instructions, architecture, conventions, and continuity information | Keep current when the owner changes the workflow |
 
 The excluded collection is outside automated scope. Its contents, formatting, counts, and integrity must not be inspected or inferred from this guide. No passage-study location inside it is authorized.

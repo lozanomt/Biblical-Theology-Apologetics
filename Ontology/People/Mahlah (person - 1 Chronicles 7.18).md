@@ -1,0 +1,30 @@
+---
+id: "Mahlah (person - 1 Chronicles 7.18)"
+type: "subject"
+aliases:
+  - "Mahlah"
+status: "references-indexed"
+kind: "person"
+---
+
+## Bibliography
+
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Mahlah (person - 1 Chronicles 7.18). | Existing record metadata; not independently re-audited |
+| Names | Mahlah | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | [[Hammolecheth]] | 1 Chronicles 7:18 (ESV) |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | [[Abiezer (person - 1 Chronicles 7.18)\|Abiezer]] (shared mother: Hammolecheth; other parentage not established here); [[Ishhod]] (shared mother: Hammolecheth; other parentage not established here) | 1 Chronicles 7:18; 1 Chronicles 7:18 (ESV) |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |

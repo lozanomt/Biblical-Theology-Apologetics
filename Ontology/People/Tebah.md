@@ -1,0 +1,29 @@
+---
+id: "Tebah"
+type: "subject"
+aliases: []
+status: "references-indexed"
+kind: "person"
+---
+
+## Bibliography
+
+| Field | Information | Evidence |
+|---|---|---|
+| Identity | Person record: Tebah. | Existing record metadata; not independently re-audited |
+| Names | Tebah | Existing name and aliases; not independently re-audited |
+| Father | Not yet researched |  |
+| Mother | [[Reumah]] | Genesis 22:24 (ESV) |
+| Spouses | Not yet researched |  |
+| Children | Not yet researched |  |
+| Siblings | [[Gaham]] (shared mother: Reumah; other parentage not established here); [[Maacah (person - Genesis 22.24)\|Maacah]] (shared mother: Reumah; other parentage not established here); [[Tahash]] (shared mother: Reumah; other parentage not established here) | Genesis 22:24; Genesis 22:24; Genesis 22:24 (ESV) |
+| Ancestry | Not yet researched |  |
+| Clan | Not yet researched |  |
+| Tribe | Not yet researched |  |
+| People | Not yet researched |  |
+| Nation | Not yet researched |  |
+| Roles | Not yet researched |  |
+| Titles | Not yet researched |  |
+| Period | Not yet researched |  |
+| Locations | Not yet researched |  |
+| Death | Not yet researched |  |
