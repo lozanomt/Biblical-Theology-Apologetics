@@ -1,8 +1,8 @@
 {
   "collapse-filter": false,
-  "search": "File: Abraham OR Abram",
+  "search": "[\"kind\":person",
   "showTags": false,
-  "showAttachments": true,
+  "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": false,
@@ -17,6 +17,6 @@
   "repelStrength": 14.645444342414,
   "linkStrength": 0.750243902439024,
   "linkDistance": 235,
-  "scale": 1.2414543899482993,
+  "scale": 0.631604676290744,
   "close": false
 }
