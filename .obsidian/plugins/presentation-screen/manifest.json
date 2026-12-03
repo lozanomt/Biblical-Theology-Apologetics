@@ -1,0 +1,11 @@
+{
+  "id": "presentation-screen",
+  "name": "Presentation Screen",
+  "version": "1.0.0",
+  "minAppVersion": "1.7.2",
+  "description": "Present vault notes and linked passages, or mirror the active workspace view in a dedicated audience window.",
+  "author": "Biblical Theology & Apologetics",
+  "authorUrl": "",
+  "isDesktopOnly": true,
+  "originalAuthor": "Jareika"
+}

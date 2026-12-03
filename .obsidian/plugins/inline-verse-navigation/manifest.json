@@ -1,0 +1,8 @@
+{
+  "id": "inline-verse-navigation",
+  "name": "Inline Verse Navigation",
+  "version": "0.2.3",
+  "minAppVersion": "1.5.0",
+  "description": "Read full-book translation cards and follow links to inline verses in a specific translation.",
+  "isDesktopOnly": true
+}

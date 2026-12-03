@@ -1,0 +1,9 @@
+{
+  "id": "table-sizing",
+  "name": "Table Sizing",
+  "version": "1.1.0",
+  "minAppVersion": "1.7.2",
+  "description": "Drag Markdown table edges to adjust column widths and row heights.",
+  "author": "Biblical Theology & Apologetics",
+  "isDesktopOnly": true
+}

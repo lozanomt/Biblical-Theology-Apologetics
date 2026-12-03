@@ -20,7 +20,7 @@ kind: "person"
 | Ancestry | Not yet researched |  |
 | Clan | Not yet researched |  |
 | Tribe | Not yet researched |  |
-| People | [[Hebrews]] (explicit designation; no modern nationality inferred) | Genesis 14:13; Genesis 14:13 (ESV) |
+| People | [[Ontology/Groups/Hebrews]] (explicit designation; no modern nationality inferred) | Genesis 14:13; Genesis 14:13 (ESV) |
 | Nation | Not yet researched |  |
 | Roles | Not yet researched |  |
 | Titles | Not yet researched |  |

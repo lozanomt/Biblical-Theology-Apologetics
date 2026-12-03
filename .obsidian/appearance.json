@@ -1,1 +1,10 @@
-{}
+{
+  "showRibbon": true,
+  "cssTheme": "Transparent",
+  "accentColor": "#d0b795",
+  "theme": "obsidian",
+  "interfaceFontFamily": "Times New Roman",
+  "enabledCssSnippets": [
+    "center-tables"
+  ]
+}

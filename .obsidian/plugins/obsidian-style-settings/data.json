@@ -1,0 +1,12 @@
+{
+  "obsidian-transparent@@bg-type": "bg-solid",
+  "obsidian-transparent@@bg-custom-url": "url('https://images2.alphacoders.com/141/thumb-1920-1417679.png')",
+  "obsidian-transparent@@background-blur": 0,
+  "obsidian-transparent@@ui-blur": 100,
+  "obsidian-transparent@@settings-blur": 100,
+  "obsidian-transparent@@bg-tint-color": "#0A0A0A",
+  "obsidian-transparent@@bg-tint-opacity": 0.3,
+  "obsidian-transparent@@bg-dim-opacity": 1,
+  "obsidian-transparent@@disable-modal-animation": false,
+  "obsidian-transparent@@accent-everywhere": false
+}

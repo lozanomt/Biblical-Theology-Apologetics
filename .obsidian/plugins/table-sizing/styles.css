@@ -1,0 +1,14 @@
+.ts-sized-column {
+  box-sizing: border-box;
+  width: var(--ts-width) !important;
+  min-width: var(--ts-width) !important;
+  max-width: var(--ts-width) !important;
+  overflow-wrap: anywhere;
+}
+.ts-sized-row { height: var(--ts-height) !important; }
+.ts-column-edge, .ts-column-edge * { cursor: col-resize !important; }
+.ts-row-edge, .ts-row-edge * { cursor: row-resize !important; }
+.ts-column-edge { box-shadow: inset -2px 0 var(--interactive-accent); }
+.ts-row-edge { box-shadow: inset 0 -2px var(--interactive-accent); }
+.canvas-node:has(.ts-column-edge) .canvas-node-content-blocker { cursor: col-resize !important; }
+.canvas-node:has(.ts-row-edge) .canvas-node-content-blocker { cursor: row-resize !important; }

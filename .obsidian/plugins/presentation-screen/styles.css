@@ -1,0 +1,10 @@
+.ps-audience.view-content { height:100%; padding:0; overflow:auto; background:var(--background-primary); }
+.ps-note { max-width:54rem; margin:auto; padding:clamp(1.2rem,5vw,5rem); padding-bottom:45vh; font-size:clamp(20px,2vw,38px); line-height:1.6; }
+.ps-destination { scroll-margin:12vh; }
+.ps-frame { position:relative; overflow:hidden; width:100%; height:100%; pointer-events:none; }
+.ps-frame > .view-content { position:absolute; top:0; left:0; }
+.workspace-leaf:has(.ps-audience) > .workspace-leaf-content > .view-header {display:none;}
+
+.ps-audience .ps-note.markdown-preview-view { height:auto; overflow:visible; }
+.ps-audience :is(.markdown-source-view,.cm-editor,.cm-content,.CodeMirror,.cm-cursorLayer,textarea,input:not([type="checkbox"]),[contenteditable="true"],[contenteditable="plaintext-only"]) { display:none !important; }
+.ps-audience .canvas-node.is-selected { outline:none; }

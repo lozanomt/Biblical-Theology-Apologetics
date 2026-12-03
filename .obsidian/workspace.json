@@ -4,24 +4,44 @@
     "type": "split",
     "children": [
       {
-        "id": "84ccc1ebe76dd945",
+        "id": "1b2b2c0f159ec45c",
         "type": "tabs",
         "children": [
           {
-            "id": "4dc488929ca3b524",
+            "id": "f551e17e7c9e6b9a",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Lessons/Lesson 1/Lesson 1.canvas",
+                "viewState": {
+                  "x": -3099.059628703368,
+                  "y": 955.2572384125033,
+                  "zoom": -0.3888888336994049
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-layout-dashboard",
+              "title": "Lesson 1"
+            }
+          },
+          {
+            "id": "59a664c3384277a0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ontology/People/Cain.md",
-                "mode": "source",
+                "file": "Bible/01 — Genesis.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cain"
+              "title": "01 — Genesis"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -33,6 +53,7 @@
       {
         "id": "f900f435ba0ddc98",
         "type": "tabs",
+        "dimension": 70.50739957716702,
         "children": [
           {
             "id": "d9e7482be095ee51",
@@ -55,7 +76,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "paul",
+                "query": "hebrews",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -80,25 +101,57 @@
             }
           }
         ]
+      },
+      {
+        "id": "844f32742b174417",
+        "type": "tabs",
+        "dimension": 29.492600422832982,
+        "children": [
+          {
+            "id": "4dc488929ca3b524",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 358.5
+    "width": 322.08374786376953
   },
   "right": {
     "id": "65eac3c11a2ff56b",
     "type": "split",
     "children": [
       {
-        "id": "030b7b9e7916cccc",
+        "id": "153693b2afe097b6",
         "type": "tabs",
         "children": [
           {
-            "id": "e8532848e800cc30",
+            "id": "26203915a48485aa",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "presentation-audience",
+              "state": {},
+              "pinned": true,
+              "icon": "presentation",
+              "title": "Presentation screen"
+            }
+          },
+          {
+            "id": "386da6bb35b92144",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Lessons/Lesson 1/Untitled.canvas",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -112,11 +165,12 @@
             }
           },
           {
-            "id": "ac324545ac1e4334",
+            "id": "a525d3c037c7b05a",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Lessons/Lesson 1/Untitled.canvas",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -125,7 +179,7 @@
             }
           },
           {
-            "id": "d9291d322922d760",
+            "id": "4b34b4b374624f6f",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -140,7 +194,7 @@
             }
           },
           {
-            "id": "b825e4b820a01958",
+            "id": "eeea2516873b956f",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -154,11 +208,12 @@
             }
           },
           {
-            "id": "4af00082067f8e94",
+            "id": "69659857126d791c",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
+                "file": "Lessons/Lesson 1/Untitled.canvas",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -166,77 +221,68 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
-          },
-          {
-            "id": "55c6efe7033fa70d",
-            "type": "leaf",
-            "state": {
-              "type": "footnotes",
-              "state": {
-                "file": "Bible/29 — Joel/Passage Studies/The Day of the LORD.md"
-              },
-              "icon": "lucide-ghost",
-              "title": "footnotes"
-            }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 645.8671264648438,
-    "collapsed": true
+    "width": 429.3333740234375
   },
   "left-ribbon": {
     "hiddenItems": {
+      "presentation-screen:Choose note to present": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
+      "canvas:Create new canvas": true,
       "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
+      "templates:Insert template": true,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "open-vscode:VS Code": false,
-      "obsidian42-brat:BRAT": false
+      "bases:Create new base": true
     }
   },
-  "active": "4dc488929ca3b524",
+  "active": "59a664c3384277a0",
   "lastOpenFiles": [
-    "Literature/Ancient/==Textual Witness==.md",
-    "Literature/Sources/Dictionary of Deities and Demons in the Bible (Van der Toom - Becking - Van der Horst).pdf",
-    "Literature/Sources/Dr. Michael S. Heiser/The unseen realm - recovering the supernatural worldview of -- Dr. Michael S. Heiser -- ( WeLib.org ).pdf",
-    "Literature/Ancient/==Ancient Work==.md",
-    "Literature/Sources/==Source==.md",
-    "Literature/Sources/Person-Relationship-Audit-2026-11-05/README.md",
-    "kingdom of God.md",
-    "Ontology/People/Abida.md",
-    "Ontology/People/Abel.md",
-    "Ontology/People/Abiel.md",
-    "Ontology/People/Abdon (person - 1 Chronicles 8.30).md",
-    "Ontology/People/Abdon (person - 1 Chronicles 8.23).md",
-    "Ontology/People/Abdon (person - Judges 12.13).md",
-    "Ontology/Groups/Gederites.md",
-    "Ontology/Groups/Gileadites.md",
-    "Ontology/Groups/Girzites.md",
-    "Ontology/Beings/Abaddon (angel of the abyss).md",
-    "Bible/01 — Genesis/Genesis 1 — The Creation of the World.md",
-    "Lessons/Lesson 1 - Priesthood of Believers/==Lesson 1==.md",
-    "Literature/Sources/Dr. Michael S. Heiser/naked_bible_heiser_transcripts/NB-456-1-Samuel-11.pdf",
-    "Literature/Sources/Dr. Michael S. Heiser/naked_bible_heiser_transcripts/NB-458-1-Samuel-13-14.pdf",
-    "Literature/Sources/Dr. Michael S. Heiser/naked_bible_heiser_transcripts/NB-457-1-Samuel-12.pdf",
-    "Literature/Sources/Dr. Michael S. Heiser/naked_bible_heiser_transcripts/NB-455-1-Samuel-8-10-Part-2.pdf",
-    "Literature/Sources/Dr. Michael S. Heiser/naked_bible_heiser_transcripts/NB-454-1-Samuel-8-10-Part-1.pdf",
-    "Literature/Sources/Dr. Michael S. Heiser/naked_bible_heiser_transcripts/NB-453-1-Samuel-7.pdf",
-    "Literature/Sources/Dr. Michael S. Heiser/naked_bible_heiser_transcripts/NB-452-Counterfeit-Kingdom.pdf",
-    "Literature/Sources/Dr. Michael S. Heiser/naked_bible_heiser_transcripts/NB-451-1-Samuel-5-6.pdf",
-    "Literature/Sources/Dr. Michael S. Heiser/naked_bible_heiser_transcripts/==Podcast Episode==.md",
-    "Literature/Sources/Dr. Michael S. Heiser/==Heiser Source==.md",
-    "Literature/Sources/Name-Index-Joshua-Revelation-2026-11-05/README.md",
-    "Literature/Ancient/XPh Daiva Inscription.md",
-    "Literature/Ancient/Xenophon Anabasis.md",
-    "Literature/Ancient/War Scroll.md",
-    "Literature/Ancient/Wisdom of Solomon.md",
-    "Literature/Ancient/Vulgate.md",
-    "Lessons/Lesson 1 - Priesthood of Believers/Lesson 1 - Priesthood of Believers.canvas"
+    "Ontology/Places/Eden (place - 2 Kings 19.12).md",
+    "Ontology/Places/Garden of Eden.md",
+    "Ontology/Places/Beth-eden.md",
+    "Ontology/Places/Eden.md",
+    "Ontology/Concepts/Eden as Sanctuary.md",
+    "Lessons/Lesson 1/Lesson 1.canvas",
+    "Bible/01 — Genesis.md",
+    "Bible/42 — Luke.md",
+    "Literature/Ancient/11Q Melchizedek (11Q13).md",
+    "Bible/03 — Leviticus.md",
+    "Bible/02 — Exodus.md",
+    "Ontology/People/Terah.md",
+    "Ontology/People/Abraham.md",
+    "Ontology/People/Isaac.md",
+    "Ontology/People/Esau.md",
+    "Ontology/People/Korah (person - Genesis 36.5).md",
+    "Ontology/People/Oholibamah.md",
+    "Ontology/People/Jacob.md",
+    "Ontology/People/Midian (person - Genesis 25.2).md",
+    "Ontology/People/Zimran.md",
+    "Ontology/People/Ishmael (person - Genesis 16.11).md",
+    "Bible/05 — Deuteronomy.md",
+    "Literature/Ancient/Book of Jubilees.md",
+    "Bible/27 — Daniel.md",
+    "Bible/58 — Hebrews.md",
+    "Ontology/People/Dinah.md",
+    "Bible/19 — Psalms.md",
+    "Lessons/Lesson 1/Untitled.canvas",
+    "file:C:/_Projects/Biblical-Theology-Apologetics/.trash/Untitled.canvas",
+    "file:C:/Users/lozan/Downloads/Emmaus-to-Acts-26/What Jesus Did/What Jesus Did.canvas",
+    "Lessons/Lesson 1/From Jubilee to Nazareth.canvas",
+    "New Canvas 1795553613394.canvas",
+    "Lessons/Lesson 1/Notes",
+    "Literature/Ancient/11Q Melchizedek",
+    "verse_block_ids.py.b2c5ce3f-56aa-4d56-a695-38b2195ef897.chatgptdownload",
+    "inline-verse-navigation/node_modules/playwright-core/lib/vite/traceViewer/assets/xtermModule-CsJ4vdCR.js",
+    "inline-verse-navigation/node_modules/moment/moment.js",
+    "inline-verse-navigation/node_modules/playwright-core/lib/utilsBundleImpl/index.js",
+    "inline-verse-navigation/tests/desktop.cjs",
+    "inline-verse-navigation/node_modules/playwright-core/lib/generated/injectedScriptSource.js",
+    "inline-verse-navigation/main.js",
+    "inline-verse-navigation/src/main.ts"
   ]
 }
