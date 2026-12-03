@@ -1,0 +1,9 @@
+{
+  "id": "local-graph-links",
+  "name": "Local Graph Links",
+  "version": "1.0.1",
+  "minAppVersion": "1.15.1",
+  "description": "Link to a note's local graph in the workspace or on Presentation Screen.",
+  "author": "Biblical Theology & Apologetics",
+  "isDesktopOnly": true
+}

@@ -5,6 +5,8 @@
   "theme": "obsidian",
   "interfaceFontFamily": "Times New Roman",
   "enabledCssSnippets": [
-    "center-tables"
+    "center-tables",
+    "center-image",
+    "canvas-export-theme"
   ]
 }

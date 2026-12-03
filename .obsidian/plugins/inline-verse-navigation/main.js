@@ -319,8 +319,42 @@ class CardReader extends Component {
         this.select.onchange = () => {
             void this.show(this.select.value, currentVerse(this)).catch(e => new Notice(String(e)));
         };
+        const numberSelect = (name) => {
+            const label = this.bar.createEl("label", { cls: "ivn-reference-field" });
+            label.createEl("span", { text: name });
+            return label.createEl("select", { cls: "dropdown" });
+        };
+        this.chapterSelect = numberSelect("Chapter");
+        this.verseSelect = numberSelect("Verse");
+        this.chapterSelect.onchange = () => this.setChapter(this.chapterSelect.value);
+        this.go = this.bar.createEl("button", { text: "Go", attr: { type: "button" } });
+        this.go.onclick = () => {
+            const verse = this.chapterSelect.value + "-" + this.verseSelect.value;
+            void this.show(this.code, verse).catch(e => new Notice(String(e)));
+        };
         this.content = host.createDiv();
         this.body = this.content;
+    }
+    setChapter(chapter) {
+        this.chapterSelect.value = chapter;
+        this.verseSelect.empty();
+        for (const verse of this.chapters.get(chapter) || []) {
+            this.verseSelect.createEl("option", { text: String(verse), value: String(verse) });
+        }
+    }
+    setNavigation(card) {
+        this.chapters = new Map();
+        for (const { chapter, verse } of card.verses.values()) {
+            const key = String(chapter);
+            if (!this.chapters.has(key)) this.chapters.set(key, []);
+            this.chapters.get(key).push(verse);
+        }
+        this.chapterSelect.empty();
+        for (const chapter of this.chapters.keys()) {
+            this.chapterSelect.createEl("option", { text: chapter, value: chapter });
+        }
+        this.setChapter(this.chapterSelect.value);
+        this.chapterSelect.disabled = this.verseSelect.disabled = this.go.disabled = !this.chapters.size;
     }
     async show(code = this.index.defaultCode, verse) {
         const card = this.index.cards.find(c => c.code === code) || this.index.cards[0];
@@ -329,6 +363,7 @@ class CardReader extends Component {
         if (this.code !== code || !this.rendering) {
             this.lastJump = null;
             this.code = code;
+            this.setNavigation(card);
             if (this.page) this.removeChild(this.page);
             this.page = this.addChild(new Component());
             this.content.empty();
@@ -339,6 +374,9 @@ class CardReader extends Component {
         if (rendering !== this.rendering || !verse || !code) return;
         const target = this.body.querySelector('sup[data-ivn-id="' + verse + '"]');
         if (!target) { new Notice("Verse " + verse + " is unavailable in " + code); return; }
+        const [chapter, number] = verse.split("-");
+        if (this.chapterSelect.value !== chapter) this.setChapter(chapter);
+        this.verseSelect.value = number;
         target.scrollIntoView({block: "center"});
         const scroller = this.host.closest(".ps-audience") || this.host;
         this.lastJump = { verse, scrollTop: scroller.scrollTop };

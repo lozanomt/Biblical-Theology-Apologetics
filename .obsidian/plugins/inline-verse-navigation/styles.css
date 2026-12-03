@@ -4,8 +4,9 @@
 .ivn-reader > div { max-width: var(--file-line-width, 720px); margin-inline: auto; }
 .ivn-card-toolbar {
   position: sticky; top: 0; z-index: 2; display: flex; justify-content: flex-end;
-  align-items: center; padding-block: .5em; background: var(--background-primary);
+  align-items: center; flex-wrap: wrap; gap: .5em; padding-block: .5em; background: var(--background-primary);
 }
+.ivn-reference-field { display: inline-flex; align-items: center; gap: .3em; }
 .ivn-book-card {
   border: 1px solid var(--text-muted); border-radius: 8px; padding: 0 1.25em 1em;
   background-color: color-mix(in srgb, var(--interactive-accent) var(--ivn-opacity, 0%), transparent);

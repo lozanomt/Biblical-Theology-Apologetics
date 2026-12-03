@@ -1,0 +1,7 @@
+.canvas-wrapper.is-screenshotting[data-export-hide-grid] > svg.canvas-background {
+  visibility: hidden !important;
+}
+
+.canvas-wrapper.is-screenshotting[data-export-custom-background] {
+  background: var(--canvas-export-picked-color) !important;
+}

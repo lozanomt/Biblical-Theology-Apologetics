@@ -1,0 +1,9 @@
+{
+  "id": "canvas-export-appearance",
+  "name": "Canvas Export Appearance",
+  "version": "1.0.0",
+  "minAppVersion": "1.15.1",
+  "description": "Choose the background color and grid visibility when exporting a canvas as a PNG.",
+  "author": "Biblical Theology & Apologetics",
+  "isDesktopOnly": true
+}

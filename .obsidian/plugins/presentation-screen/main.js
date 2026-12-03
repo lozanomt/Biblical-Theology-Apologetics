@@ -25,6 +25,7 @@ class Audience extends ItemView {
         this.contentEl.setText('Ready to present');
     }
     clear() {
+        this.plugin.closeAudienceGraph();
         if (this.page) this.removeChild(this.page);
         this.page = null;
         this.contentEl.empty();
@@ -79,15 +80,17 @@ class Presentation extends Plugin {
     onload() {
         this.serial = 0;
         this.history = [];
+        this.historyIndex = -1;
+        this.graphLeaves = new WeakSet();
         this.registerView(TYPE, leaf => {
             const view = new Audience(leaf);
             view.plugin = this;
             return view;
         });
         const actions = new Map();
-        const command = (id, name, callback) => {
+        const command = (id, name, callback, hotkeys) => {
             actions.set(id, {name, callback});
-            this.addCommand({id,name,callback});
+            this.addCommand({id,name,callback,hotkeys});
         };
         command('open','Open audience window', () => this.run(() => this.screen(true)));
         const pick = () => new NotePicker(this).open();
@@ -112,10 +115,10 @@ class Presentation extends Plugin {
             });
         }
         command('stop','Blank audience screen', () => this.blank());
-        command('back','Present previous note', () => {
-            if(this.history.length > 1) this.send(this.history.at(-2),'',true);
-            else new Notice('No previous note.');
-        });
+        command('back','Show previous presentation item', () => this.navigate(-1),
+            [{modifiers:['Alt'], key:','}]);
+        command('forward','Show next presentation item', () => this.navigate(1),
+            [{modifiers:['Alt'], key:'.'}]);
         const menus = new WeakSet();
         const presentationMenu = (menu, file, link, sourcePath) => {
             if (menus.has(menu)) return;
@@ -126,7 +129,7 @@ class Presentation extends Plugin {
                     const add = (title, callback) => list.addItem(i => i.setTitle(title).onClick(callback));
                     if (link) add('Present linked location', () => this.send(link, sourcePath));
                     if (file?.extension === 'md') add('Present note', () => this.send(file.path, ''));
-                    for (const id of ['choose','open','mirror','back','page-up','page-down','stop']) {
+                    for (const id of ['choose','open','mirror','back','forward','page-up','page-down','stop']) {
                         const {name, callback} = actions.get(id);
                         add(name, callback);
                     }
@@ -146,7 +149,7 @@ class Presentation extends Plugin {
             presentationMenu(menu,view.file,linkAtCursor(editor),view.file?.path || '');
         }));
         this.registerEvent(this.app.workspace.on('active-leaf-change',leaf=>{
-            if(leaf?.view.file && leaf.view.getViewType() !== TYPE) this.lastSource = leaf;
+            if(leaf?.view.file && !this.graphLeaves.has(leaf) && leaf.view.getViewType() !== TYPE) this.lastSource = leaf;
         }));
         const listen = doc => {
             if (this.docs.has(doc)) return;
@@ -198,12 +201,12 @@ class Presentation extends Plugin {
     }
     sourceLeaf() {
         const active=this.app.workspace.activeLeaf;
-        return active?.view.file ? active : this.lastSource?.view.containerEl.isConnected ? this.lastSource : null;
+        return active?.view.file && !this.graphLeaves.has(active) ? active : this.lastSource?.view.containerEl.isConnected ? this.lastSource : null;
     }
     async screen(reveal=false) {
         if(!this.opening) this.opening=(async()=>{
             const workspace=this.app.workspace;
-            if(workspace.activeLeaf?.view.file) this.lastSource=workspace.activeLeaf;
+            if(workspace.activeLeaf?.view.file && !this.graphLeaves.has(workspace.activeLeaf)) this.lastSource=workspace.activeLeaf;
             let leaf=workspace.getLeavesOfType(TYPE)[0];
             if(!leaf) {
                 leaf=workspace.openPopoutLeaf();
@@ -213,7 +216,7 @@ class Presentation extends Plugin {
             return leaf;
         })().finally(()=>{this.opening=null;});
         const leaf=await this.opening;
-        if(reveal) await this.app.workspace.revealLeaf(leaf);
+        if(reveal) await this.app.workspace.revealLeaf(this.audienceGraph?.containerEl.isConnected ? this.audienceGraph : leaf);
         return leaf.view;
     }
     stopMirror() {
@@ -221,7 +224,72 @@ class Presentation extends Plugin {
         this.cleanupMirror=null;
         this.mirroring=false;
     }
-    send(raw,source,back=false) {
+    remember(entry, index) {
+        if (index !== undefined) {
+            this.historyIndex = index;
+            return;
+        }
+        const current = this.history[this.historyIndex];
+        if (current?.type === entry.type && current.target === entry.target) return;
+        this.history.splice(this.historyIndex + 1, Infinity, entry);
+        this.historyIndex = this.history.length - 1;
+    }
+    navigate(direction) {
+        const index = this.historyIndex + direction;
+        const entry = this.history[index];
+        if (!entry) {
+            new Notice(direction < 0 ? 'No previous presentation item.' : 'No next presentation item.');
+            return;
+        }
+        if (entry.type === 'live') return this.run(() => this.mirror(index));
+        if (entry.type === 'blank') return this.blank(index);
+        if (entry.type === 'graph') return this.run(() =>
+            this.presentGraph(this.app.vault.getAbstractFileByPath(entry.target), index));
+        return this.send(entry.target, '', index);
+    }
+    closeAudienceGraph() {
+        const graph = this.audienceGraph;
+        this.audienceGraph = null;
+        if (graph?.containerEl.isConnected) {
+            const entry = this.history[this.historyIndex];
+            if (entry?.type === 'graph') entry.options = graph.getViewState().state?.options;
+            const audience = this.app.workspace.getLeavesOfType(TYPE)[0];
+            if (audience?.parent === graph.parent) graph.parent.selectTab(audience);
+            graph.detach();
+        }
+    }
+    async presentGraph(file, index) {
+        if (!(file instanceof TFile) || file.extension !== 'md') throw Error('Graph note is unavailable.');
+        const links = this.app.plugins.getPlugin('local-graph-links');
+        if (!links) throw Error('Enable Local Graph Links.');
+        const seq = ++this.serial;
+        const workspace = this.app.workspace;
+        const presenter = this.sourceLeaf();
+        const audience = await this.screen();
+        if (seq !== this.serial) return;
+        const tabs = audience.leaf.parent;
+        const graph = workspace.createLeafInParent(tabs, tabs.children.indexOf(audience.leaf) + 1);
+        this.graphLeaves.add(graph);
+        try {
+            await links.loadGraph(graph, file, this.history[index]?.options);
+            if (seq !== this.serial || !audience.contentEl.isConnected) return;
+            this.stopMirror();
+            audience.clear();
+            this.audienceGraph = graph;
+            this.currentPath = file.path;
+            this.remember({type:'graph', target:file.path}, index);
+            // Keep keyboard control in the lesson while selecting the graph in the pop-out.
+            if (presenter?.view.containerEl.isConnected && presenter.parent !== tabs)
+                workspace.setActiveLeaf(presenter, {focus:true});
+            tabs.selectTab(graph);
+        } finally {
+            if (this.audienceGraph !== graph && graph.containerEl.isConnected) graph.detach();
+        }
+    }
+    send(raw,source,index) {
+        const graphs = this.app.plugins.getPlugin('local-graph-links');
+        const ref = graphs?.parseGraphLink?.(raw);
+        if (ref) return this.run(() => graphs.openGraphLink(ref, source, 'audience'));
         const seq=++this.serial;
         return this.run(async()=>{
             const {file,subpath}=resolveTarget(this.app,raw,source);
@@ -250,13 +318,11 @@ class Presentation extends Plugin {
                 view.contentEl.scrollTop=0;
                 target?.scrollIntoView({block:'center'});
                 this.currentPath=file.path;
-                const key=file.path+subpath;
-                if(back) this.history.pop();
-                else if(this.history.at(-1)!==key) this.history.push(key);
+                this.remember({type:'note', target:file.path+subpath}, index);
             } finally { if(view.page!==page) view.removeChild(page); }
         });
     }
-    async mirror() {
+    async mirror(index) {
         const leaf = this.sourceLeaf();
         if (!leaf) throw Error('Open the note or canvas you want to share.');
         const seq = ++this.serial;
@@ -265,6 +331,7 @@ class Presentation extends Plugin {
         this.stopMirror();
         audience.clear();
         this.mirroring = true;
+        this.remember({type:'live'}, index);
         const panel = audience.contentEl;
         let running = true, busy = false, dirty = true;
         let lastSource, lastPath, lastText, lastTranslation, observer, pairs = [];
@@ -386,12 +453,20 @@ class Presentation extends Plugin {
             if (audience.page !== page) audience.removeChild(page);
         }
     }
-    blank() {
+    blank(index) {
         ++this.serial;
         this.stopMirror();
-        this.app.workspace.getLeavesOfType(TYPE).forEach(l=>l.view.clear?.());
+        const screens = this.app.workspace.getLeavesOfType(TYPE);
+        screens.forEach(l=>l.view.clear?.());
+        if (screens.length) this.remember({type:'blank'}, index);
     }
-    closed() { ++this.serial; this.stopMirror(); }
+    closed() {
+        ++this.serial;
+        this.closeAudienceGraph();
+        this.stopMirror();
+        this.history = [];
+        this.historyIndex = -1;
+    }
     onunload() { this.blank(); this.app.workspace.detachLeavesOfType(TYPE); }
 }
 module.exports=Presentation;
