@@ -4,9 +4,10 @@
   "obsidian-transparent@@background-blur": 0,
   "obsidian-transparent@@ui-blur": 100,
   "obsidian-transparent@@settings-blur": 100,
-  "obsidian-transparent@@bg-tint-color": "#0A0A0A",
   "obsidian-transparent@@bg-tint-opacity": 0.3,
   "obsidian-transparent@@bg-dim-opacity": 1,
   "obsidian-transparent@@disable-modal-animation": false,
-  "obsidian-transparent@@accent-everywhere": false
+  "obsidian-transparent@@accent-everywhere": false,
+  "obsidian-transparent@@preset-mode": "preset-default",
+  "obsidian-transparent@@bg-tint-color": "#0A0A0A"
 }
